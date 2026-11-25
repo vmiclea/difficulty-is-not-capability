@@ -1,0 +1,71 @@
+# Difficulty Is Not Capability — code and data
+
+Code, cached per-item outputs and frozen result tables for the article
+
+> **Difficulty Is Not Capability: A Systematic Study of Specialist–VLM Fusion under Accuracy–Cost Constraints**
+> (submitted to *Information Fusion*; authors and citation to be added).
+
+The study compares decision-level fusion policies between cheap visual specialists (frozen encoders with probes,
+OCR, depth, detection and segmentation pipelines) and vision–language models (Qwen3-VL-8B, Gemma 4 12B,
+Gemini 2.5 Flash, Gemini 2.5 Pro, Gemini 3.1 Pro) along four axes — selection, information transfer, decomposition
+and reasoning budget — on six capability types. Every model answer used in the article is cached here, so all
+tables can be regenerated without calling a model.
+
+## Contents
+
+| Path | What it holds |
+|---|---|
+| `outputs/results/` | Frozen result tables behind every number in the article and its supplementary material (CSV/JSON) |
+| `outputs/stage0/` | Specialist outputs: class probabilities, labels and image ids on the test and validation splits (`.npz`) for the linear probes, the two-encoder joint-feature probes, the OCR probe and the five classifier heads |
+| `outputs/vlm/` | Every cached VLM answer for recognition (JSONL, one line per image) with token counts, plus run metadata |
+| `outputs/cells/` | Cached answers and specialist outputs for the other tasks (ReasonSeg, D³, GroundingME, POPE, CV-Bench, fresh NYUv2 questions, hand-off study, planner, score fusion), token counts |
+| `scripts/` | Scripts that query the models, freeze the results and draw the figures |
+| `src/vfmvlm/` | Shared package (data loading, models, prompts, cached artefacts) |
+| `configs/` | Dataset and model configuration (Hugging Face ids, Vertex AI model names) |
+| `tests/` | Regression test for the group-aware cross-fitting folds |
+
+Benchmark images and annotations are **not** included (see `LICENSE-DATA.md`).
+
+## Reproducing the results
+
+```bash
+python -m venv .venv && source .venv/bin/activate
+pip install -e ".[dev]"
+./reproduce.sh                  # level 1: no data, GPU or API needed
+./reproduce.sh --with-datasets  # level 2: also needs the public benchmarks
+git diff --stat outputs/results # should be empty
+```
+
+**Level 1** re-derives, from the cached outputs alone, the recognition deferral results, the hand-off contrasts
+(including the correction/breakage terms κ and β), the learned routers and their fold-seed sensitivity, the gain
+decomposition, score-level fusion and the supplementary tables. We checked that a clean copy of this repository
+regenerates these files identically.
+
+**Level 2** additionally regenerates the results of the other tasks (`freeze_cells.py`), the planner baselines, the
+price-sensitivity analysis and the figures. It needs the public benchmarks: POPE, ReasonSeg, CV-Bench and
+GroundingME are fetched from the Hugging Face Hub on first use; the D³ annotations must be downloaded from the
+official D³ release into `$VFMVLM_D3_ROOT` (default `./dataset/d3`); the recognition datasets are configured in
+`configs/datasets.yaml` (`$VFMVLM_DATA_ROOT`, default `./dataset`).
+
+**Level 3** (re-running the models) uses `run_vlm.py`, `handoff_sweep.py` and the task scripts (`seg_cell.py`,
+`d3_cell.py`, `gme_cell.py`, `pope_cell.py`, `depth_cell.py`, `fresh_depth.py`, `planner.py`, `score_fusion.py
+--score`). Open models need a GPU (one NVIDIA L4 was used); Gemini models need a Google Cloud project with Vertex AI
+(`GOOGLE_CLOUD_PROJECT`). Closed-model versions change over time, so re-running them will not reproduce the cached
+answers exactly; the model identifiers and query dates are given in the article.
+
+## Statistical protocol (summary)
+
+Paired comparisons on identical items; 95% paired bootstrap intervals (5,000 resamples) clustered by image where an
+image has several items; out-of-fold operating points (two-fold cross-fitting, 20 random splits, halves drawn by
+image or stratified by label) with a nested bootstrap (1,000 image resamples × 5 inner splits) as a sensitivity
+check; image-level sign-flip permutation tests; Holm correction within the richer-evidence family. Seeds are fixed in
+the scripts; Supplementary Table S4 lists every setting.
+
+## Licences
+
+Code: MIT (`LICENSE`). Derived data in `outputs/`: CC BY 4.0 (`LICENSE-DATA.md`). Benchmark data: the providers'
+licences.
+
+## Citation
+
+See `CITATION.cff`. The article citation will be added on publication.

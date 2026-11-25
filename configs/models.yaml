@@ -1,0 +1,221 @@
+# Hugging Face IDs live only here.
+
+# DINOv3 as the second backbone (added at step 7, "if the pipeline is stable"), and one
+# discriminative image-text model to check that the pattern is not specific to DINO.
+# `image_size` is the default resolution (scripts accept --image-size); results are stored
+# under "<key>@<size>". `interpolation` is the resize filter (default bicubic). `native_size`
+# marks checkpoints whose learned position embeddings are interpolated at another resolution.
+vfms:
+  dinov2_vitb14:
+    hf_id: facebook/dinov2-base      # same weights as timm vit_base_patch14_dinov2.lvd142m in the pilot
+    family: dino
+    role: baseline
+    image_size: 518                  # pilot setting; 37x37 patches of 14 px
+    interpolation: bilinear          # the pilot's transforms.Resize default
+    patch_size: 14
+    mean: [0.485, 0.456, 0.406]
+    std: [0.229, 0.224, 0.225]
+    gated: false
+
+  dinov3_vitb16:
+    hf_id: facebook/dinov3-vitb16-pretrain-lvd1689m
+    family: dino
+    role: second_backbone            # same ViT-B size as the baseline, so the comparison isolates v2 vs v3
+    image_size: 512                  # closest multiple of 16 to the baseline's 518 px
+    patch_size: 16
+    mean: [0.485, 0.456, 0.406]
+    std: [0.229, 0.224, 0.225]
+    gated: true                      # accept the DINOv3 licence on the model page, then set HF_TOKEN
+
+  siglip2_so400m16:
+    hf_id: google/siglip2-so400m-patch16-384
+    family: siglip
+    role: image_text                 # "SigLIP2 or CLIP-family"
+    image_size: 384
+    native_size: 384
+    patch_size: 16
+    mean: [0.5, 0.5, 0.5]
+    std: [0.5, 0.5, 0.5]
+    gated: false
+
+# VLMs: a small tier (~2-4B) and a medium/large tier (~7-12B+), with at most
+# 3 VLMs in the main experiments; the rest stay supplementary.
+# model_class defaults to AutoModelForImageTextToText; Gemma 4 uses AutoModelForMultimodalLM.
+# `quantization` (bitsandbytes) is set only where the pilot used it, so the reproduction is exact.
+vlms:
+  qwen3vl_4b:
+    hf_id: Qwen/Qwen3-VL-4B-Instruct
+    family: qwen
+    tier: small
+    status: main
+    gated: false
+
+  qwen3vl_8b:
+    hf_id: Qwen/Qwen3-VL-8B-Instruct
+    family: qwen
+    tier: large
+    box_order: xyxy                  # grounding boxes as [x1, y1, x2, y2] in 0-1000 (Gemini: [ymin, xmin, ymax, xmax])
+    status: main                     # with qwen3vl_4b: the small -> large escalation within one family
+    gated: false
+
+  gemma4_12b:
+    hf_id: google/gemma-4-12B-it
+    family: gemma
+    tier: large
+    status: main                     # cross-family large model
+    model_class: AutoModelForMultimodalLM
+    chat_template_kwargs: {enable_thinking: false}   # thinking is opt-in; pinned off for comparable cost
+    gated: false
+    # Visual token budget: `max_soft_tokens` of the image processor (checkpoint default 280; the
+    # card lists 70, 140, 280, 560, 1120). Left at the default; set it in processor_kwargs to change it.
+
+  # Reasoning tier (the "how much reasoning" axis): same weights family, reasoning switched on.
+  # `thinking: true` raises the token limit and parses the answer after the reasoning trace.
+  qwen3vl_8b_thinking:
+    hf_id: Qwen/Qwen3-VL-8B-Thinking
+    family: qwen
+    box_order: xyxy
+    tier: large
+    status: reasoning           # reasoning variant of qwen3vl_8b, outside the 3-VLM cap
+    thinking: true
+    gated: false
+
+  gemma4_12b_thinking:
+    hf_id: google/gemma-4-12B-it
+    family: gemma
+    tier: large
+    status: supplementary
+    model_class: AutoModelForMultimodalLM
+    chat_template_kwargs: {enable_thinking: true}
+    thinking: true
+    gated: false
+
+  # API reasoning tier (Vertex AI): the same model at increasing thinking budgets gives the
+  # "more reasoning -> more cost -> more accuracy?" curve; Gemini 3.1 Pro is the strongest point.
+  # backend: gemini routes to vfmvlm.api_vlm.GeminiVLM; hf_id is the Vertex model name.
+  gemini25_flash_t0:
+    hf_id: gemini-2.5-flash
+    backend: gemini
+    family: gemini
+    tier: api
+    status: api
+    thinking_budget: 0
+    max_output_tokens: 256
+    gated: false
+
+  gemini25_flash_t1k:
+    hf_id: gemini-2.5-flash
+    backend: gemini
+    family: gemini
+    tier: api
+    status: api
+    thinking_budget: 1024
+    max_output_tokens: 1536
+    gated: false
+
+  gemini25_flash_t4k:
+    hf_id: gemini-2.5-flash
+    backend: gemini
+    family: gemini
+    tier: api
+    status: api
+    thinking_budget: 4096
+    max_output_tokens: 4608
+    gated: false
+
+  gemini25_flash_t16k:
+    hf_id: gemini-2.5-flash
+    backend: gemini
+    family: gemini
+    tier: api
+    status: api
+    thinking_budget: 16384
+    max_output_tokens: 16896
+    gated: false
+
+  gemini25_pro_t128:                  # 2.5 Pro cannot switch thinking off; 128 is its minimum budget
+    hf_id: gemini-2.5-pro
+    backend: gemini
+    family: gemini
+    tier: api
+    status: api
+    thinking_budget: 128
+    max_output_tokens: 1024
+    gated: false
+
+  gemini25_pro_t4k:
+    hf_id: gemini-2.5-pro
+    backend: gemini
+    family: gemini
+    tier: api
+    status: api
+    thinking_budget: 4096
+    max_output_tokens: 5120
+    gated: false
+
+  gemini31_pro_low:
+    hf_id: gemini-3.1-pro-preview
+    backend: gemini
+    family: gemini
+    tier: api
+    status: api
+    thinking_level: low
+    max_output_tokens: 8192
+    gated: false
+
+  gemini38_flash_low:                  # newest GA Flash at the time of the study (2026-11-20); longevity check
+    hf_id: gemini-3.8-flash
+    backend: gemini
+    family: gemini
+    tier: api
+    status: api
+    thinking_level: low
+    max_output_tokens: 8192
+    gated: false
+
+  gemini31_pro_high:
+    hf_id: gemini-3.1-pro-preview
+    backend: gemini
+    family: gemini
+    tier: api
+    status: api
+    thinking_level: high
+    max_output_tokens: 32768
+    gated: false
+
+  gemma4_e4b:
+    hf_id: google/gemma-4-E4B-it
+    family: gemma
+    tier: small
+    status: supplementary
+    model_class: AutoModelForMultimodalLM
+    chat_template_kwargs: {enable_thinking: false}
+    gated: false
+
+  gemma3_12b:
+    hf_id: google/gemma-3-12b-it
+    family: gemma
+    tier: large
+    status: reproduction
+    quantization: {load_in_4bit: true, bnb_4bit_quant_type: nf4, bnb_4bit_compute_dtype: bfloat16}
+    max_new_tokens: 16               # the notebooks' value
+    gated: true
+
+  qwen25vl_7b:
+    hf_id: Qwen/Qwen2.5-VL-7B-Instruct
+    family: qwen
+    tier: large
+    status: reproduction
+    quantization: {load_in_4bit: true, bnb_4bit_quant_type: nf4, bnb_4bit_compute_dtype: float16}
+    max_new_tokens: 16
+    gated: false
+
+# Shared inference settings for every VLM: bf16 weights (unless quantized above), greedy decoding.
+# max_new_tokens is 32 rather than the pilot's 16: some Stanford Cars names ("Bentley Continental
+# Supersports Conv. Convertible 2012") take ~16 tokens, and a truncated answer counts as invalid.
+# Greedy decoding stops at end-of-sequence, so the larger limit costs nothing on short answers.
+vlm_defaults:
+  dtype: bfloat16
+  attn_implementation: sdpa
+  max_new_tokens: 32
+  do_sample: false

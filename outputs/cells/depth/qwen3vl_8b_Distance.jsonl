@@ -1,0 +1,100 @@
+{"idx": "2560", "pred": 1, "label": 0, "raw": "(B) truck", "input_tokens": 1473, "output_tokens": 4, "reasoning_tokens": 0, "latency_s": 0.994}
+{"idx": "2447", "pred": 0, "label": 0, "raw": "(A) traffic cone", "input_tokens": 1475, "output_tokens": 5, "reasoning_tokens": 0, "latency_s": 1.056}
+{"idx": "2124", "pred": 0, "label": 0, "raw": "(A) sofa", "input_tokens": 841, "output_tokens": 4, "reasoning_tokens": 0, "latency_s": 0.608}
+{"idx": "2479", "pred": 0, "label": 1, "raw": "(A) pedestrian", "input_tokens": 1474, "output_tokens": 4, "reasoning_tokens": 0, "latency_s": 0.997}
+{"idx": "2347", "pred": 0, "label": 0, "raw": "(A) desk", "input_tokens": 464, "output_tokens": 4, "reasoning_tokens": 0, "latency_s": 0.466}
+{"idx": "2552", "pred": 0, "label": 0, "raw": "(A) trailer", "input_tokens": 1474, "output_tokens": 4, "reasoning_tokens": 0, "latency_s": 0.988}
+{"idx": "2333", "pred": 0, "label": 0, "raw": "(A) lamp", "input_tokens": 466, "output_tokens": 4, "reasoning_tokens": 0, "latency_s": 0.469}
+{"idx": "2362", "pred": 1, "label": 1, "raw": "(B) table", "input_tokens": 464, "output_tokens": 4, "reasoning_tokens": 0, "latency_s": 0.464}
+{"idx": "2497", "pred": 0, "label": 0, "raw": "(A) car", "input_tokens": 1475, "output_tokens": 4, "reasoning_tokens": 0, "latency_s": 0.997}
+{"idx": "2363", "pred": 1, "label": 1, "raw": "(B) table", "input_tokens": 464, "output_tokens": 4, "reasoning_tokens": 0, "latency_s": 0.469}
+{"idx": "2340", "pred": 1, "label": 1, "raw": "(B) cup", "input_tokens": 329, "output_tokens": 4, "reasoning_tokens": 0, "latency_s": 0.406}
+{"idx": "2263", "pred": 1, "label": 1, "raw": "(B) chair", "input_tokens": 464, "output_tokens": 4, "reasoning_tokens": 0, "latency_s": 0.462}
+{"idx": "2044", "pred": 0, "label": 0, "raw": "(A) lamp", "input_tokens": 841, "output_tokens": 4, "reasoning_tokens": 0, "latency_s": 0.614}
+{"idx": "2392", "pred": 1, "label": 1, "raw": "(B) books", "input_tokens": 327, "output_tokens": 4, "reasoning_tokens": 0, "latency_s": 0.396}
+{"idx": "2374", "pred": 1, "label": 1, "raw": "(B) bag", "input_tokens": 464, "output_tokens": 4, "reasoning_tokens": 0, "latency_s": 0.466}
+{"idx": "2251", "pred": 1, "label": 1, "raw": "(B) bed", "input_tokens": 465, "output_tokens": 4, "reasoning_tokens": 0, "latency_s": 0.471}
+{"idx": "2099", "pred": 1, "label": 1, "raw": "(B) lamp", "input_tokens": 841, "output_tokens": 4, "reasoning_tokens": 0, "latency_s": 0.613}
+{"idx": "2240", "pred": 0, "label": 0, "raw": "(A) desk", "input_tokens": 307, "output_tokens": 4, "reasoning_tokens": 0, "latency_s": 0.392}
+{"idx": "2074", "pred": 0, "label": 0, "raw": "(A) books", "input_tokens": 841, "output_tokens": 4, "reasoning_tokens": 0, "latency_s": 0.603}
+{"idx": "2561", "pred": 1, "label": 0, "raw": "(B) bus", "input_tokens": 1474, "output_tokens": 4, "reasoning_tokens": 0, "latency_s": 1.002}
+{"idx": "2610", "pred": 0, "label": 0, "raw": "(A) barrier", "input_tokens": 1473, "output_tokens": 4, "reasoning_tokens": 0, "latency_s": 0.996}
+{"idx": "2309", "pred": 1, "label": 1, "raw": "(B) night stand", "input_tokens": 466, "output_tokens": 5, "reasoning_tokens": 0, "latency_s": 0.531}
+{"idx": "2231", "pred": 1, "label": 1, "raw": "(B) shelves", "input_tokens": 841, "output_tokens": 4, "reasoning_tokens": 0, "latency_s": 0.614}
+{"idx": "2217", "pred": 0, "label": 0, "raw": "(A) lamp", "input_tokens": 841, "output_tokens": 4, "reasoning_tokens": 0, "latency_s": 0.616}
+{"idx": "2570", "pred": 0, "label": 1, "raw": "(A) bus", "input_tokens": 1473, "output_tokens": 4, "reasoning_tokens": 0, "latency_s": 0.996}
+{"idx": "2571", "pred": 0, "label": 0, "raw": "A", "input_tokens": 1473, "output_tokens": 2, "reasoning_tokens": 0, "latency_s": 0.865}
+{"idx": "2296", "pred": 0, "label": 0, "raw": "(A) monitor", "input_tokens": 464, "output_tokens": 4, "reasoning_tokens": 0, "latency_s": 0.474}
+{"idx": "2197", "pred": 0, "label": 0, "raw": "A", "input_tokens": 842, "output_tokens": 2, "reasoning_tokens": 0, "latency_s": 0.479}
+{"idx": "2467", "pred": 0, "label": 0, "raw": "(A) traffic cone", "input_tokens": 1475, "output_tokens": 5, "reasoning_tokens": 0, "latency_s": 1.068}
+{"idx": "2183", "pred": 1, "label": 1, "raw": "(B)", "input_tokens": 841, "output_tokens": 3, "reasoning_tokens": 0, "latency_s": 0.542}
+{"idx": "2067", "pred": 1, "label": 1, "raw": "(B) sofa", "input_tokens": 841, "output_tokens": 4, "reasoning_tokens": 0, "latency_s": 0.622}
+{"idx": "2089", "pred": 0, "label": 0, "raw": "(A) books", "input_tokens": 841, "output_tokens": 4, "reasoning_tokens": 0, "latency_s": 0.626}
+{"idx": "2451", "pred": 1, "label": 1, "raw": "(B) car", "input_tokens": 1474, "output_tokens": 4, "reasoning_tokens": 0, "latency_s": 0.996}
+{"idx": "2429", "pred": 0, "label": 0, "raw": "(A) mouse", "input_tokens": 307, "output_tokens": 4, "reasoning_tokens": 0, "latency_s": 0.398}
+{"idx": "2446", "pred": 0, "label": 1, "raw": "A", "input_tokens": 1475, "output_tokens": 2, "reasoning_tokens": 0, "latency_s": 0.869}
+{"idx": "2129", "pred": 0, "label": 0, "raw": "A", "input_tokens": 841, "output_tokens": 2, "reasoning_tokens": 0, "latency_s": 0.471}
+{"idx": "2093", "pred": 1, "label": 1, "raw": "B", "input_tokens": 841, "output_tokens": 2, "reasoning_tokens": 0, "latency_s": 0.477}
+{"idx": "2343", "pred": 0, "label": 0, "raw": "(A) table", "input_tokens": 464, "output_tokens": 4, "reasoning_tokens": 0, "latency_s": 0.466}
+{"idx": "2194", "pred": 0, "label": 0, "raw": "(A) books", "input_tokens": 841, "output_tokens": 4, "reasoning_tokens": 0, "latency_s": 0.613}
+{"idx": "2178", "pred": 1, "label": 1, "raw": "(B) shelves", "input_tokens": 841, "output_tokens": 4, "reasoning_tokens": 0, "latency_s": 0.619}
+{"idx": "2138", "pred": 1, "label": 1, "raw": "B", "input_tokens": 841, "output_tokens": 2, "reasoning_tokens": 0, "latency_s": 0.481}
+{"idx": "2162", "pred": 0, "label": 0, "raw": "(A) desk", "input_tokens": 841, "output_tokens": 4, "reasoning_tokens": 0, "latency_s": 0.619}
+{"idx": "2568", "pred": 0, "label": 0, "raw": "A", "input_tokens": 1473, "output_tokens": 2, "reasoning_tokens": 0, "latency_s": 0.865}
+{"idx": "2603", "pred": 0, "label": 0, "raw": "(A) pedestrian", "input_tokens": 1473, "output_tokens": 4, "reasoning_tokens": 0, "latency_s": 0.99}
+{"idx": "2058", "pred": 1, "label": 1, "raw": "(B) table", "input_tokens": 843, "output_tokens": 4, "reasoning_tokens": 0, "latency_s": 0.612}
+{"idx": "2269", "pred": 0, "label": 0, "raw": "(A) tray", "input_tokens": 307, "output_tokens": 4, "reasoning_tokens": 0, "latency_s": 0.395}
+{"idx": "2153", "pred": 1, "label": 1, "raw": "(B) table", "input_tokens": 841, "output_tokens": 4, "reasoning_tokens": 0, "latency_s": 0.614}
+{"idx": "2109", "pred": 0, "label": 0, "raw": "(A) sofa", "input_tokens": 841, "output_tokens": 4, "reasoning_tokens": 0, "latency_s": 0.619}
+{"idx": "2209", "pred": 0, "label": 0, "raw": "(A) table", "input_tokens": 841, "output_tokens": 4, "reasoning_tokens": 0, "latency_s": 0.613}
+{"idx": "2281", "pred": 0, "label": 0, "raw": "(A) monitor", "input_tokens": 464, "output_tokens": 4, "reasoning_tokens": 0, "latency_s": 0.468}
+{"idx": "2384", "pred": 1, "label": 1, "raw": "(B) stationery", "input_tokens": 327, "output_tokens": 5, "reasoning_tokens": 0, "latency_s": 0.463}
+{"idx": "2449", "pred": 1, "label": 1, "raw": "(B)", "input_tokens": 1474, "output_tokens": 3, "reasoning_tokens": 0, "latency_s": 0.936}
+{"idx": "2550", "pred": 0, "label": 0, "raw": "(A) motorcycle", "input_tokens": 1473, "output_tokens": 4, "reasoning_tokens": 0, "latency_s": 0.995}
+{"idx": "2299", "pred": 0, "label": 0, "raw": "(A) stationery", "input_tokens": 466, "output_tokens": 5, "reasoning_tokens": 0, "latency_s": 0.545}
+{"idx": "2189", "pred": 1, "label": 1, "raw": "B", "input_tokens": 841, "output_tokens": 2, "reasoning_tokens": 0, "latency_s": 0.482}
+{"idx": "2471", "pred": 1, "label": 1, "raw": "(B) truck", "input_tokens": 1473, "output_tokens": 4, "reasoning_tokens": 0, "latency_s": 1.012}
+{"idx": "2173", "pred": 1, "label": 1, "raw": "(B) table", "input_tokens": 843, "output_tokens": 4, "reasoning_tokens": 0, "latency_s": 0.609}
+{"idx": "2262", "pred": 0, "label": 0, "raw": "A", "input_tokens": 464, "output_tokens": 2, "reasoning_tokens": 0, "latency_s": 0.342}
+{"idx": "2353", "pred": 0, "label": 0, "raw": "(A) printer", "input_tokens": 326, "output_tokens": 4, "reasoning_tokens": 0, "latency_s": 0.396}
+{"idx": "2464", "pred": 0, "label": 0, "raw": "(A) motorcycle", "input_tokens": 1473, "output_tokens": 4, "reasoning_tokens": 0, "latency_s": 1.004}
+{"idx": "2283", "pred": 0, "label": 0, "raw": "(A) table", "input_tokens": 464, "output_tokens": 4, "reasoning_tokens": 0, "latency_s": 0.467}
+{"idx": "2607", "pred": 1, "label": 1, "raw": "(B)", "input_tokens": 1474, "output_tokens": 3, "reasoning_tokens": 0, "latency_s": 0.946}
+{"idx": "2218", "pred": 1, "label": 1, "raw": "(B) books", "input_tokens": 841, "output_tokens": 4, "reasoning_tokens": 0, "latency_s": 0.614}
+{"idx": "2442", "pred": 0, "label": 0, "raw": "(A) truck", "input_tokens": 1473, "output_tokens": 4, "reasoning_tokens": 0, "latency_s": 1.005}
+{"idx": "2206", "pred": 1, "label": 1, "raw": "(B)", "input_tokens": 841, "output_tokens": 3, "reasoning_tokens": 0, "latency_s": 0.545}
+{"idx": "2182", "pred": 0, "label": 0, "raw": "A", "input_tokens": 841, "output_tokens": 2, "reasoning_tokens": 0, "latency_s": 0.486}
+{"idx": "2433", "pred": 1, "label": 1, "raw": "(B) drawers", "input_tokens": 465, "output_tokens": 4, "reasoning_tokens": 0, "latency_s": 0.467}
+{"idx": "2547", "pred": 1, "label": 0, "raw": "(B) bus", "input_tokens": 1473, "output_tokens": 4, "reasoning_tokens": 0, "latency_s": 1.016}
+{"idx": "2598", "pred": 0, "label": 0, "raw": "(A) car", "input_tokens": 1474, "output_tokens": 4, "reasoning_tokens": 0, "latency_s": 0.998}
+{"idx": "2565", "pred": 1, "label": 1, "raw": "(B) car", "input_tokens": 1473, "output_tokens": 4, "reasoning_tokens": 0, "latency_s": 1.009}
+{"idx": "2633", "pred": 0, "label": 0, "raw": "(A) trailer", "input_tokens": 1473, "output_tokens": 4, "reasoning_tokens": 0, "latency_s": 1.002}
+{"idx": "2279", "pred": 1, "label": 1, "raw": "(B) stationery", "input_tokens": 327, "output_tokens": 5, "reasoning_tokens": 0, "latency_s": 0.472}
+{"idx": "2320", "pred": 0, "label": 0, "raw": "(A) bin", "input_tokens": 464, "output_tokens": 4, "reasoning_tokens": 0, "latency_s": 0.467}
+{"idx": "2381", "pred": 1, "label": 1, "raw": "(B) night stand", "input_tokens": 466, "output_tokens": 5, "reasoning_tokens": 0, "latency_s": 0.545}
+{"idx": "2188", "pred": 1, "label": 0, "raw": "B", "input_tokens": 841, "output_tokens": 2, "reasoning_tokens": 0, "latency_s": 0.483}
+{"idx": "2202", "pred": 1, "label": 1, "raw": "(B) mirror", "input_tokens": 841, "output_tokens": 4, "reasoning_tokens": 0, "latency_s": 0.623}
+{"idx": "2190", "pred": 1, "label": 1, "raw": "(B) books", "input_tokens": 841, "output_tokens": 4, "reasoning_tokens": 0, "latency_s": 0.624}
+{"idx": "2154", "pred": 1, "label": 1, "raw": "(B)", "input_tokens": 841, "output_tokens": 3, "reasoning_tokens": 0, "latency_s": 0.559}
+{"idx": "2068", "pred": 1, "label": 1, "raw": "(B) chair", "input_tokens": 843, "output_tokens": 4, "reasoning_tokens": 0, "latency_s": 0.618}
+{"idx": "2628", "pred": 1, "label": 1, "raw": "(B) truck", "input_tokens": 1473, "output_tokens": 4, "reasoning_tokens": 0, "latency_s": 1.015}
+{"idx": "2078", "pred": 1, "label": 1, "raw": "B", "input_tokens": 841, "output_tokens": 2, "reasoning_tokens": 0, "latency_s": 0.483}
+{"idx": "2291", "pred": 0, "label": 0, "raw": "(A) mouse", "input_tokens": 307, "output_tokens": 4, "reasoning_tokens": 0, "latency_s": 0.403}
+{"idx": "2597", "pred": 0, "label": 0, "raw": "(A) truck", "input_tokens": 1473, "output_tokens": 4, "reasoning_tokens": 0, "latency_s": 1.007}
+{"idx": "2625", "pred": 1, "label": 1, "raw": "(B) truck", "input_tokens": 1473, "output_tokens": 4, "reasoning_tokens": 0, "latency_s": 1.002}
+{"idx": "2437", "pred": 1, "label": 1, "raw": "(B) towel", "input_tokens": 464, "output_tokens": 4, "reasoning_tokens": 0, "latency_s": 0.475}
+{"idx": "2316", "pred": 1, "label": 1, "raw": "(B) table", "input_tokens": 465, "output_tokens": 4, "reasoning_tokens": 0, "latency_s": 0.48}
+{"idx": "2297", "pred": 0, "label": 0, "raw": "(A) tissues", "input_tokens": 307, "output_tokens": 4, "reasoning_tokens": 0, "latency_s": 0.393}
+{"idx": "2258", "pred": 0, "label": 0, "raw": "(A) stationery", "input_tokens": 466, "output_tokens": 5, "reasoning_tokens": 0, "latency_s": 0.536}
+{"idx": "2083", "pred": 0, "label": 0, "raw": "(A) table", "input_tokens": 843, "output_tokens": 4, "reasoning_tokens": 0, "latency_s": 0.628}
+{"idx": "2073", "pred": 1, "label": 1, "raw": "B", "input_tokens": 841, "output_tokens": 2, "reasoning_tokens": 0, "latency_s": 0.486}
+{"idx": "2531", "pred": 1, "label": 1, "raw": "(B) traffic cone", "input_tokens": 1475, "output_tokens": 5, "reasoning_tokens": 0, "latency_s": 1.07}
+{"idx": "2134", "pred": 1, "label": 1, "raw": "(B) lamp", "input_tokens": 841, "output_tokens": 4, "reasoning_tokens": 0, "latency_s": 0.612}
+{"idx": "2389", "pred": 0, "label": 0, "raw": "(A) potted plant", "input_tokens": 331, "output_tokens": 6, "reasoning_tokens": 0, "latency_s": 0.547}
+{"idx": "2272", "pred": 0, "label": 0, "raw": "(A) stationery", "input_tokens": 327, "output_tokens": 5, "reasoning_tokens": 0, "latency_s": 0.467}
+{"idx": "2307", "pred": 1, "label": 1, "raw": "(B) clock", "input_tokens": 307, "output_tokens": 4, "reasoning_tokens": 0, "latency_s": 0.401}
+{"idx": "2098", "pred": 0, "label": 0, "raw": "(A) books", "input_tokens": 841, "output_tokens": 4, "reasoning_tokens": 0, "latency_s": 0.615}
+{"idx": "2170", "pred": 1, "label": 1, "raw": "(B) table", "input_tokens": 843, "output_tokens": 4, "reasoning_tokens": 0, "latency_s": 0.628}
+{"idx": "2616", "pred": 0, "label": 1, "raw": "(A) trailer", "input_tokens": 1473, "output_tokens": 4, "reasoning_tokens": 0, "latency_s": 1.011}
+{"idx": "2506", "pred": 1, "label": 1, "raw": "(B) car", "input_tokens": 1473, "output_tokens": 4, "reasoning_tokens": 0, "latency_s": 1.003}
+{"idx": "2624", "pred": 0, "label": 0, "raw": "A", "input_tokens": 1473, "output_tokens": 2, "reasoning_tokens": 0, "latency_s": 0.867}

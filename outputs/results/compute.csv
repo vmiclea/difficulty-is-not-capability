@@ -1,0 +1,12 @@
+pipeline,unit,n,gpu_s_mean,gpu_s_median,usd_per_1k
+encoder siglip2_so400m16,image,50,0.0529,0.0388,0.0125
+encoder dinov2_vitb14,image,50,0.0317,0.0224,0.0075
+encoder dinov3_vitb16,image,50,0.0487,0.0325,0.0115
+Grounding DINO + SAM 2.1,query,50,1.1265,1.0644,0.266
+Grounding DINO + SigLIP 2 re-rank + SAM 2.1,query,50,1.5399,1.4617,0.3636
+Grounding DINO + SigLIP 2 scoring (no mask),query,50,1.2326,1.1091,0.291
+stage: Grounding DINO (top-5 boxes),query,50,0.8375,0.7386,0.1977
+stage: SigLIP 2 re-rank of the 5 boxes,query,50,0.415,0.4124,0.098
+stage: SAM 2.1 mask from one box,query,50,0.3378,0.334,0.0798
+Depth Pro,image,50,0.6502,0.6508,0.1535
+"Qwen3-VL-8B, one box answer",query,50,2.4961,2.5382,0.5894

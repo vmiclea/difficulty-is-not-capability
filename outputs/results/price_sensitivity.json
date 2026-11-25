@@ -1,0 +1,331 @@
+{
+ "Aircraft": {
+  "actual": [
+   "Flash deferral 0%",
+   "Qwen deferral 10%",
+   "two-encoder ensemble",
+   "Pro deferral 10%"
+  ],
+  "settings": {
+   "API x0.5, GPU x1": {
+    "front": [
+     "Flash deferral 0%",
+     "Qwen deferral 10%",
+     "two-encoder ensemble",
+     "Pro deferral 10%"
+    ],
+    "joins": [],
+    "leaves": []
+   },
+   "API x1, GPU x1": {
+    "front": [
+     "Flash deferral 0%",
+     "Qwen deferral 10%",
+     "two-encoder ensemble",
+     "Pro deferral 10%"
+    ],
+    "joins": [],
+    "leaves": []
+   },
+   "API x2, GPU x1": {
+    "front": [
+     "Flash deferral 0%",
+     "Qwen deferral 10%",
+     "two-encoder ensemble",
+     "Pro deferral 10%"
+    ],
+    "joins": [],
+    "leaves": []
+   },
+   "API x5, GPU x1": {
+    "front": [
+     "Flash deferral 0%",
+     "Qwen deferral 10%",
+     "two-encoder ensemble",
+     "Pro deferral 10%"
+    ],
+    "joins": [],
+    "leaves": []
+   },
+   "API x1, GPU x0.5": {
+    "front": [
+     "Flash deferral 0%",
+     "Qwen deferral 10%",
+     "two-encoder ensemble",
+     "Pro deferral 10%"
+    ],
+    "joins": [],
+    "leaves": []
+   },
+   "API x1, GPU x2": {
+    "front": [
+     "Flash deferral 0%",
+     "Qwen deferral 10%",
+     "two-encoder ensemble",
+     "Pro deferral 10%"
+    ],
+    "joins": [],
+    "leaves": []
+   }
+  }
+ },
+ "CUB-200": {
+  "actual": [
+   "Flash deferral 0%",
+   "two-encoder ensemble"
+  ],
+  "settings": {
+   "API x0.5, GPU x1": {
+    "front": [
+     "Flash deferral 0%",
+     "two-encoder ensemble"
+    ],
+    "joins": [],
+    "leaves": []
+   },
+   "API x1, GPU x1": {
+    "front": [
+     "Flash deferral 0%",
+     "two-encoder ensemble"
+    ],
+    "joins": [],
+    "leaves": []
+   },
+   "API x2, GPU x1": {
+    "front": [
+     "Flash deferral 0%",
+     "two-encoder ensemble"
+    ],
+    "joins": [],
+    "leaves": []
+   },
+   "API x5, GPU x1": {
+    "front": [
+     "Flash deferral 0%",
+     "two-encoder ensemble"
+    ],
+    "joins": [],
+    "leaves": []
+   },
+   "API x1, GPU x0.5": {
+    "front": [
+     "Flash deferral 0%",
+     "two-encoder ensemble"
+    ],
+    "joins": [],
+    "leaves": []
+   },
+   "API x1, GPU x2": {
+    "front": [
+     "Flash deferral 0%",
+     "two-encoder ensemble"
+    ],
+    "joins": [],
+    "leaves": []
+   }
+  }
+ },
+ "ReasonSeg": {
+  "actual": [
+   "Grounding DINO + SAM",
+   "text-only rewrite",
+   "VLM box + SAM"
+  ],
+  "settings": {
+   "API x0.5, GPU x1": {
+    "front": [
+     "Grounding DINO + SAM",
+     "text-only rewrite",
+     "VLM box + SAM"
+    ],
+    "joins": [],
+    "leaves": []
+   },
+   "API x1, GPU x1": {
+    "front": [
+     "Grounding DINO + SAM",
+     "text-only rewrite",
+     "VLM box + SAM"
+    ],
+    "joins": [],
+    "leaves": []
+   },
+   "API x2, GPU x1": {
+    "front": [
+     "Grounding DINO + SAM",
+     "text-only rewrite",
+     "VLM box + SAM"
+    ],
+    "joins": [],
+    "leaves": []
+   },
+   "API x5, GPU x1": {
+    "front": [
+     "Grounding DINO + SAM",
+     "re-ranked specialist",
+     "text-only rewrite",
+     "deferral to VLM box 80%",
+     "image-grounded rewrite",
+     "VLM box + SAM"
+    ],
+    "joins": [
+     "deferral to VLM box 80%",
+     "image-grounded rewrite",
+     "re-ranked specialist"
+    ],
+    "leaves": []
+   },
+   "API x1, GPU x0.5": {
+    "front": [
+     "Grounding DINO + SAM",
+     "text-only rewrite",
+     "VLM box + SAM"
+    ],
+    "joins": [],
+    "leaves": []
+   },
+   "API x1, GPU x2": {
+    "front": [
+     "Grounding DINO + SAM",
+     "text-only rewrite",
+     "VLM box + SAM"
+    ],
+    "joins": [],
+    "leaves": []
+   }
+  }
+ },
+ "D3": {
+  "actual": [
+   "specialist",
+   "deferral to Flash 10%",
+   "deferral to Flash 1k 10%",
+   "deferral to Flash 20%",
+   "role split, Flash",
+   "deferral to Flash 30%",
+   "deferral to Flash 40%",
+   "role split, Flash 1k",
+   "deferral to Flash 1k 40%",
+   "deferral to Flash 1k 50%",
+   "deferral to Flash 1k 60%",
+   "deferral to Flash 1k 70%",
+   "deferral to Flash 1k 80%"
+  ],
+  "settings": {
+   "API x0.5, GPU x1": {
+    "front": [
+     "specialist",
+     "deferral to Flash 10%",
+     "deferral to Flash 1k 10%",
+     "deferral to Flash 20%",
+     "role split, Flash",
+     "deferral to Flash 30%",
+     "deferral to Flash 40%",
+     "role split, Flash 1k",
+     "deferral to Flash 1k 40%",
+     "deferral to Flash 1k 50%",
+     "deferral to Flash 1k 60%",
+     "deferral to Flash 1k 70%",
+     "deferral to Flash 1k 80%"
+    ],
+    "joins": [],
+    "leaves": []
+   },
+   "API x1, GPU x1": {
+    "front": [
+     "specialist",
+     "deferral to Flash 10%",
+     "deferral to Flash 1k 10%",
+     "deferral to Flash 20%",
+     "role split, Flash",
+     "deferral to Flash 30%",
+     "deferral to Flash 40%",
+     "role split, Flash 1k",
+     "deferral to Flash 1k 40%",
+     "deferral to Flash 1k 50%",
+     "deferral to Flash 1k 60%",
+     "deferral to Flash 1k 70%",
+     "deferral to Flash 1k 80%"
+    ],
+    "joins": [],
+    "leaves": []
+   },
+   "API x2, GPU x1": {
+    "front": [
+     "specialist",
+     "deferral to Flash 10%",
+     "deferral to Flash 1k 10%",
+     "deferral to Flash 20%",
+     "role split, Flash",
+     "deferral to Flash 30%",
+     "deferral to Flash 40%",
+     "role split, Flash 1k",
+     "deferral to Flash 1k 40%",
+     "deferral to Flash 1k 50%",
+     "deferral to Flash 1k 60%",
+     "deferral to Flash 1k 70%",
+     "deferral to Flash 1k 80%"
+    ],
+    "joins": [],
+    "leaves": []
+   },
+   "API x5, GPU x1": {
+    "front": [
+     "specialist",
+     "deferral to Flash 10%",
+     "deferral to Flash 1k 10%",
+     "deferral to Flash 20%",
+     "role split, Flash",
+     "deferral to Flash 30%",
+     "deferral to Flash 40%",
+     "role split, Flash 1k",
+     "deferral to Flash 1k 40%",
+     "deferral to Flash 1k 50%",
+     "deferral to Flash 1k 60%",
+     "deferral to Flash 1k 70%",
+     "deferral to Flash 1k 80%"
+    ],
+    "joins": [],
+    "leaves": []
+   },
+   "API x1, GPU x0.5": {
+    "front": [
+     "specialist",
+     "deferral to Flash 10%",
+     "deferral to Flash 1k 10%",
+     "deferral to Flash 20%",
+     "role split, Flash",
+     "deferral to Flash 30%",
+     "deferral to Flash 40%",
+     "role split, Flash 1k",
+     "deferral to Flash 1k 40%",
+     "deferral to Flash 1k 50%",
+     "deferral to Flash 1k 60%",
+     "deferral to Flash 1k 70%",
+     "deferral to Flash 1k 80%"
+    ],
+    "joins": [],
+    "leaves": []
+   },
+   "API x1, GPU x2": {
+    "front": [
+     "specialist",
+     "deferral to Flash 10%",
+     "deferral to Flash 1k 10%",
+     "deferral to Flash 20%",
+     "role split, Flash",
+     "deferral to Flash 30%",
+     "deferral to Flash 40%",
+     "role split, Flash 1k",
+     "deferral to Flash 1k 40%",
+     "deferral to Flash 1k 50%",
+     "deferral to Flash 1k 60%",
+     "deferral to Flash 1k 70%",
+     "deferral to Flash 1k 80%"
+    ],
+    "joins": [],
+    "leaves": []
+   }
+  }
+ }
+}

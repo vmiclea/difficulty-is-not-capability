@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article."
+title: "Difficulty Is Not Capability: A Systematic Study of Specialist-VLM Fusion under Accuracy-Cost Constraints (code and data)"
+type: software
+license: MIT
+# TODO before the first release: replace with the final author list (family-names, given-names, affiliation, orcid)
+authors:
+  - name: "TODO authors"
+repository-code: "https://github.com/vmiclea/difficulty-is-not-capability"
+version: "1.0.0"
+date-released: "2026-11-26"

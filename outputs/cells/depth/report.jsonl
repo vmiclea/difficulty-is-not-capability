@@ -1,0 +1,6 @@
+{"task": "Depth", "n": 100, "Depth": {"depthpro": 0.99, "dav2": 0.98, "gemini25_flash_t0": 0.71}}
+{"task": "Distance", "n": 100, "Distance": {"depthpro": 0.91, "gemini25_flash_t0": 0.54}}
+{"task": "Depth", "n": 100, "Depth": {"depthpro": 0.99, "dav2": 0.98, "gemini25_flash_t4k": 0.91}}
+{"task": "Distance", "n": 100, "Distance": {"depthpro": 0.91, "gemini25_flash_t4k": 0.79}}
+{"task": "Depth", "n": 100, "Depth": {"depthpro": 0.99, "dav2": 0.98, "qwen3vl_8b": 0.98}}
+{"task": "Distance", "n": 100, "Distance": {"depthpro": 0.91, "qwen3vl_8b": 0.92}}

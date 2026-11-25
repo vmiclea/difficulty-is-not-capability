@@ -1,0 +1,51 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vfmvlm"
+version = "0.1.0"
+description = "Difficulty Is Not Capability: specialist-VLM fusion under accuracy-cost constraints."
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.3",
+    "torchvision>=0.18",
+    # DINOv3 needs >=4.56 and Qwen3-VL >=4.57. Gemma 4 (Gemma4UnifiedForConditionalGeneration, loaded
+    # with AutoModelForMultimodalLM) ships a config saved by 5.10, so the 5.x line is required.
+    "transformers>=5.10",
+    "accelerate>=0.33",
+    "datasets>=2.19",
+    "pillow>=10.0",
+    "pyyaml>=6.0",
+    "numpy>=1.26",
+    "scikit-learn>=1.4",
+    "tqdm>=4.66",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "ruff>=0.6"]
+# Optional: 4-bit loading of the supplementary VLMs.
+repro = ["bitsandbytes>=0.43"]
+# API reasoning tier (Gemini on Vertex AI).
+api = ["google-genai>=1.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+# Code guidelines, checked with `ruff check .`: PEP 8 style and naming, sorted imports,
+# common bug patterns and modern syntax, with lines up to 120 characters.
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+extend-exclude = ["dataset", "outputs"]
+
+[tool.ruff.lint]
+select = ["E", "W", "F", "I", "N", "B", "UP", "SIM"]
+# N812: allow the PyTorch convention `import torch.nn.functional as F`.
+ignore = ["N812"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["vfmvlm"]

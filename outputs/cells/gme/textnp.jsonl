@@ -1,0 +1,1005 @@
+{"id": "656", "raw": "Georges Perec Les choses book", "input_tokens": 130, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Georges Perec Les choses book"}
+{"id": "678", "raw": "Plaque with EU flag", "input_tokens": 100, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Plaque with EU flag"}
+{"id": "344", "raw": "Leftmost dining chair", "input_tokens": 56, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Leftmost dining chair"}
+{"id": "331", "raw": "Rightmost rainbow flag", "input_tokens": 55, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Rightmost rainbow flag"}
+{"id": "2", "raw": "Ice cream bar graphic", "input_tokens": 112, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Ice cream bar graphic"}
+{"id": "951", "raw": "Vehicles and palace walls", "input_tokens": 118, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Vehicles and palace walls"}
+{"id": "695", "raw": "Runner with race bib", "input_tokens": 141, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Runner with race bib"}
+{"id": "100", "raw": "Soldier statue with club", "input_tokens": 108, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Soldier statue with club"}
+{"id": "371", "raw": "Perched bird", "input_tokens": 60, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Perched bird"}
+{"id": "125", "raw": "Weathered S-curve stone pillar", "input_tokens": 121, "output_tokens": 7, "reasoning_tokens": 0, "phrase": "Weathered S-curve stone pillar"}
+{"id": "343", "raw": "Leftmost car", "input_tokens": 53, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Leftmost car"}
+{"id": "306", "raw": "Bottom-right orange seat", "input_tokens": 61, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Bottom-right orange seat"}
+{"id": "324", "raw": "Rightmost car", "input_tokens": 56, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Rightmost car"}
+{"id": "771", "raw": "Seventh roofline sculpture", "input_tokens": 97, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Seventh roofline sculpture"}
+{"id": "501", "raw": "Two-story white house", "input_tokens": 60, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Two-story white house"}
+{"id": "909", "raw": "People, stage, equipment", "input_tokens": 170, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "People, stage, equipment"}
+{"id": "724", "raw": "Sixth dark-framed window", "input_tokens": 71, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Sixth dark-framed window"}
+{"id": "747", "raw": "Flour package grid", "input_tokens": 100, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Flour package grid"}
+{"id": "676", "raw": "White SUV with license plate", "input_tokens": 115, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "White SUV with license plate"}
+{"id": "151", "raw": "Yellow tower crane", "input_tokens": 94, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Yellow tower crane"}
+{"id": "542", "raw": "Wavy green, white, red flag", "input_tokens": 95, "output_tokens": 8, "reasoning_tokens": 0, "phrase": "Wavy green, white, red flag"}
+{"id": "994", "raw": "Kites, beach, people, tents", "input_tokens": 110, "output_tokens": 8, "reasoning_tokens": 0, "phrase": "Kites, beach, people, tents"}
+{"id": "408", "raw": "Person in red hat", "input_tokens": 57, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Person in red hat"}
+{"id": "239", "raw": "Rightmost person", "input_tokens": 53, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Rightmost person"}
+{"id": "61", "raw": "Brown liquid plastic bottle", "input_tokens": 97, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Brown liquid plastic bottle"}
+{"id": "829", "raw": "Fifth robed stone sculpture", "input_tokens": 72, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Fifth robed stone sculpture"}
+{"id": "45", "raw": "Blue-red paddle", "input_tokens": 96, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Blue-red paddle"}
+{"id": "455", "raw": "External rooftop AC unit", "input_tokens": 73, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "External rooftop AC unit"}
+{"id": "825", "raw": "Wine bottle with label", "input_tokens": 76, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Wine bottle with label"}
+{"id": "51", "raw": "Wavy barbell with black weights", "input_tokens": 112, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Wavy barbell with black weights"}
+{"id": "552", "raw": "Woman with umbrella", "input_tokens": 82, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Woman with umbrella"}
+{"id": "934", "raw": "Monks, temple, glasses, alms bowl", "input_tokens": 120, "output_tokens": 10, "reasoning_tokens": 0, "phrase": "Monks, temple, glasses, alms bowl"}
+{"id": "480", "raw": "Outdoor bench on leaves", "input_tokens": 57, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Outdoor bench on leaves"}
+{"id": "199", "raw": "License plate 583", "input_tokens": 61, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "License plate 583"}
+{"id": "7", "raw": "Bicycle with green accents", "input_tokens": 84, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Bicycle with green accents"}
+{"id": "243", "raw": "Leftmost eave lantern", "input_tokens": 64, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Leftmost eave lantern"}
+{"id": "98", "raw": "Grey cantilevered balcony", "input_tokens": 120, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Grey cantilevered balcony"}
+{"id": "806", "raw": "Electric kettle boxes", "input_tokens": 87, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Electric kettle boxes"}
+{"id": "562", "raw": "Angel figurine with heart", "input_tokens": 142, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Angel figurine with heart"}
+{"id": "754", "raw": "Bayer Aspirin display box", "input_tokens": 85, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Bayer Aspirin display box"}
+{"id": "509", "raw": "Boy on wooden bench", "input_tokens": 94, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Boy on wooden bench"}
+{"id": "232", "raw": "Foremost left chair", "input_tokens": 57, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Foremost left chair"}
+{"id": "926", "raw": "Coconuts on dirt ground", "input_tokens": 116, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Coconuts on dirt ground"}
+{"id": "846", "raw": "Five light bulbs", "input_tokens": 81, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Five light bulbs"}
+{"id": "252", "raw": "Rightmost person", "input_tokens": 54, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Rightmost person"}
+{"id": "143", "raw": "Vertical screen with head", "input_tokens": 96, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Vertical screen with head"}
+{"id": "135", "raw": "Gray adult elephant", "input_tokens": 108, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Gray adult elephant"}
+{"id": "363", "raw": "Person by water, hand on head", "input_tokens": 64, "output_tokens": 7, "reasoning_tokens": 0, "phrase": "Person by water, hand on head"}
+{"id": "677", "raw": "Mar de Muga building sign", "input_tokens": 81, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Mar de Muga building sign"}
+{"id": "116", "raw": "Red polearm with blade", "input_tokens": 125, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Red polearm with blade"}
+{"id": "467", "raw": "Ceiling-mounted smoke detector", "input_tokens": 68, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Ceiling-mounted smoke detector"}
+{"id": "367", "raw": "Partially covered tire on rim", "input_tokens": 56, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Partially covered tire on rim"}
+{"id": "55", "raw": "Dense green tree canopy", "input_tokens": 99, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Dense green tree canopy"}
+{"id": "276", "raw": "Leftmost drum", "input_tokens": 53, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Leftmost drum"}
+{"id": "836", "raw": "Animal roof sculptures", "input_tokens": 89, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Animal roof sculptures"}
+{"id": "873", "raw": "Cranes, tower, building, sun", "input_tokens": 147, "output_tokens": 9, "reasoning_tokens": 0, "phrase": "Cranes, tower, building, sun"}
+{"id": "25", "raw": "Pinkish-purple magnolia bud", "input_tokens": 101, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Pinkish-purple magnolia bud"}
+{"id": "563", "raw": "Blue Mini Cooper with sign", "input_tokens": 97, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Blue Mini Cooper with sign"}
+{"id": "253", "raw": "Rightmost young girl", "input_tokens": 53, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Rightmost young girl"}
+{"id": "928", "raw": "Coral, sponge, seafloor", "input_tokens": 125, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Coral, sponge, seafloor"}
+{"id": "281", "raw": "Bottom red petal", "input_tokens": 55, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Bottom red petal"}
+{"id": "319", "raw": "Leftmost vehicle", "input_tokens": 53, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Leftmost vehicle"}
+{"id": "532", "raw": "Compact firearm with green sticker", "input_tokens": 95, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Compact firearm with green sticker"}
+{"id": "646", "raw": "Red-nosed airplane with flower logo", "input_tokens": 93, "output_tokens": 7, "reasoning_tokens": 0, "phrase": "Red-nosed airplane with flower logo"}
+{"id": "179", "raw": "Boat with \"652 DB\"", "input_tokens": 58, "output_tokens": 8, "reasoning_tokens": 0, "phrase": "Boat with \"652 DB"}
+{"id": "302", "raw": "First luggage from left", "input_tokens": 53, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "First luggage from left"}
+{"id": "1001", "raw": "Bottles, wooden shelf, stone ceiling", "input_tokens": 107, "output_tokens": 8, "reasoning_tokens": 0, "phrase": "Bottles, wooden shelf, stone ceiling"}
+{"id": "218", "raw": "First tall dark window", "input_tokens": 68, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "First tall dark window"}
+{"id": "981", "raw": "Children, bus, tree, dirt", "input_tokens": 165, "output_tokens": 7, "reasoning_tokens": 0, "phrase": "Children, bus, tree, dirt"}
+{"id": "461", "raw": "Motorcycle against stone wall", "input_tokens": 54, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Motorcycle against stone wall"}
+{"id": "336", "raw": "Leftmost backpack", "input_tokens": 53, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Leftmost backpack"}
+{"id": "498", "raw": "Blue umbrella shielding", "input_tokens": 58, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Blue umbrella shielding"}
+{"id": "448", "raw": "Clock with hands", "input_tokens": 61, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Clock with hands"}
+{"id": "147", "raw": "Woman with sign", "input_tokens": 98, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Woman with sign"}
+{"id": "171", "raw": "Rugby player attire", "input_tokens": 105, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Rugby player attire"}
+{"id": "82", "raw": "Red gabled house", "input_tokens": 77, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Red gabled house"}
+{"id": "969", "raw": "Stool, poufs, table, rug", "input_tokens": 122, "output_tokens": 9, "reasoning_tokens": 0, "phrase": "Stool, poufs, table, rug"}
+{"id": "990", "raw": "Pillar, scaffolding, railing, sign", "input_tokens": 138, "output_tokens": 8, "reasoning_tokens": 0, "phrase": "Pillar, scaffolding, railing, sign"}
+{"id": "896", "raw": "Chandeliers, curtains, floral wall", "input_tokens": 121, "output_tokens": 7, "reasoning_tokens": 0, "phrase": "Chandeliers, curtains, floral wall"}
+{"id": "433", "raw": "Blue P parking sign", "input_tokens": 60, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Blue P parking sign"}
+{"id": "166", "raw": "Vehicle with \"2500\"", "input_tokens": 58, "output_tokens": 8, "reasoning_tokens": 0, "phrase": "Vehicle with \"2500"}
+{"id": "368", "raw": "Ventilator unit sign", "input_tokens": 70, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Ventilator unit sign"}
+{"id": "775", "raw": "Fifth bottom-row window", "input_tokens": 79, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Fifth bottom-row window"}
+{"id": "193", "raw": "Rectangular sign with text", "input_tokens": 60, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Rectangular sign with text"}
+{"id": "756", "raw": "Eighth flag from right", "input_tokens": 66, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Eighth flag from right"}
+{"id": "907", "raw": "Cars, road, buildings", "input_tokens": 121, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Cars, road, buildings"}
+{"id": "989", "raw": "Striped stool and bench", "input_tokens": 130, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Striped stool and bench"}
+{"id": "936", "raw": "Footwear display case", "input_tokens": 127, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Footwear display case"}
+{"id": "350", "raw": "Rightmost traffic cone", "input_tokens": 54, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Rightmost traffic cone"}
+{"id": "388", "raw": "Person in blue top", "input_tokens": 68, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Person in blue top"}
+{"id": "870", "raw": "Carved dark gray tile", "input_tokens": 110, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Carved dark gray tile"}
+{"id": "304", "raw": "Leftmost player", "input_tokens": 55, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Leftmost player"}
+{"id": "897", "raw": "Traffic cones, people, pavement", "input_tokens": 92, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Traffic cones, people, pavement"}
+{"id": "980", "raw": "Canopy, patio, stone wall, trees, lamppost", "input_tokens": 150, "output_tokens": 13, "reasoning_tokens": 0, "phrase": "Canopy, patio, stone wall, trees, lamppost"}
+{"id": "716", "raw": "Fifth yellow-white striped umbrella", "input_tokens": 77, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Fifth yellow-white striped umbrella"}
+{"id": "558", "raw": "Woman in cardigan and jeans", "input_tokens": 120, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Woman in cardigan and jeans"}
+{"id": "260", "raw": "Rightmost person", "input_tokens": 54, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Rightmost person"}
+{"id": "142", "raw": "NBCSN microphone", "input_tokens": 112, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "NBCSN microphone"}
+{"id": "937", "raw": "Windows, balustrade, entrance", "input_tokens": 106, "output_tokens": 7, "reasoning_tokens": 0, "phrase": "Windows, balustrade, entrance"}
+{"id": "127", "raw": "Surfer on surfboard", "input_tokens": 72, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Surfer on surfboard"}
+{"id": "128", "raw": "Yellow delivery van", "input_tokens": 131, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Yellow delivery van"}
+{"id": "379", "raw": "Illuminated HOTEL sign", "input_tokens": 58, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Illuminated HOTEL sign"}
+{"id": "381", "raw": "Rustic lakeside shack", "input_tokens": 66, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Rustic lakeside shack"}
+{"id": "36", "raw": "Black felt hat", "input_tokens": 83, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Black felt hat"}
+{"id": "789", "raw": "Fourth palm tree", "input_tokens": 91, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Fourth palm tree"}
+{"id": "152", "raw": "Fluted pillar with plaque", "input_tokens": 96, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Fluted pillar with plaque"}
+{"id": "328", "raw": "First dark paddle", "input_tokens": 58, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "First dark paddle"}
+{"id": "698", "raw": "Digital menu display", "input_tokens": 104, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Digital menu display"}
+{"id": "603", "raw": "Orange ride-on toy car", "input_tokens": 112, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Orange ride-on toy car"}
+{"id": "725", "raw": "Dark glass bottles", "input_tokens": 76, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Dark glass bottles"}
+{"id": "136", "raw": "Window with tree reflection", "input_tokens": 91, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Window with tree reflection"}
+{"id": "245", "raw": "Bottommost small bird", "input_tokens": 59, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Bottommost small bird"}
+{"id": "712", "raw": "Blue lounge chair", "input_tokens": 85, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Blue lounge chair"}
+{"id": "38", "raw": "Black hockey stick", "input_tokens": 91, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Black hockey stick"}
+{"id": "236", "raw": "Leftmost front chair", "input_tokens": 59, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Leftmost front chair"}
+{"id": "222", "raw": "First car from left", "input_tokens": 53, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "First car from left"}
+{"id": "582", "raw": "Runner with towel", "input_tokens": 111, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Runner with towel"}
+{"id": "977", "raw": "Lantern, lion, red lights", "input_tokens": 105, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Lantern, lion, red lights"}
+{"id": "493", "raw": "Sign on stick among rocks", "input_tokens": 61, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Sign on stick among rocks"}
+{"id": "592", "raw": "Uniform with badge", "input_tokens": 115, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Uniform with badge"}
+{"id": "819", "raw": "Fourth traffic sign", "input_tokens": 72, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Fourth traffic sign"}
+{"id": "83", "raw": "Luggage cart with bags", "input_tokens": 106, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Luggage cart with bags"}
+{"id": "919", "raw": "House with restaurant and trees", "input_tokens": 101, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "House with restaurant and trees"}
+{"id": "464", "raw": "No entry sign", "input_tokens": 66, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "No entry sign"}
+{"id": "998", "raw": "Gondolas, poles, buildings", "input_tokens": 136, "output_tokens": 7, "reasoning_tokens": 0, "phrase": "Gondolas, poles, buildings"}
+{"id": "630", "raw": "Man in black hoodie", "input_tokens": 100, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Man in black hoodie"}
+{"id": "434", "raw": "Tricolor flag on boat", "input_tokens": 60, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Tricolor flag on boat"}
+{"id": "580", "raw": "Boy's clothing and appearance", "input_tokens": 98, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Boy's clothing and appearance"}
+{"id": "394", "raw": "Open-door black car", "input_tokens": 61, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Open-door black car"}
+{"id": "96", "raw": "Blue metal-roofed hut", "input_tokens": 114, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Blue metal-roofed hut"}
+{"id": "79", "raw": "Yellow-orange stucco house", "input_tokens": 115, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Yellow-orange stucco house"}
+{"id": "596", "raw": "Woman, phone, earrings, hair elastic", "input_tokens": 93, "output_tokens": 8, "reasoning_tokens": 0, "phrase": "Woman, phone, earrings, hair elastic"}
+{"id": "903", "raw": "Men, crosswalk, pedestrians, foliage", "input_tokens": 114, "output_tokens": 8, "reasoning_tokens": 0, "phrase": "Men, crosswalk, pedestrians, foliage"}
+{"id": "268", "raw": "Top-right window", "input_tokens": 65, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Top-right window"}
+{"id": "950", "raw": "White umbrellas and tables", "input_tokens": 93, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "White umbrellas and tables"}
+{"id": "511", "raw": "Man with tote bag", "input_tokens": 126, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Man with tote bag"}
+{"id": "557", "raw": "Cupped hand with ring", "input_tokens": 90, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Cupped hand with ring"}
+{"id": "864", "raw": "Coffee grinders, red machine, glass vessels", "input_tokens": 107, "output_tokens": 8, "reasoning_tokens": 0, "phrase": "Coffee grinders, red machine, glass vessels"}
+{"id": "390", "raw": "Soldier figurine", "input_tokens": 70, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Soldier figurine"}
+{"id": "457", "raw": "Llama on grass by wall", "input_tokens": 57, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Llama on grass by wall"}
+{"id": "992", "raw": "Palm tree, building, shrub, fence, lawn", "input_tokens": 148, "output_tokens": 10, "reasoning_tokens": 0, "phrase": "Palm tree, building, shrub, fence, lawn"}
+{"id": "131", "raw": "Male worker from behind", "input_tokens": 84, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Male worker from behind"}
+{"id": "278", "raw": "First light-colored lounge chair", "input_tokens": 57, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "First light-colored lounge chair"}
+{"id": "30", "raw": "Light blue-grey metallic sedan", "input_tokens": 100, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Light blue-grey metallic sedan"}
+{"id": "444", "raw": "Christmas festival poster", "input_tokens": 55, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Christmas festival poster"}
+{"id": "841", "raw": "Fourth bottom-row lantern", "input_tokens": 89, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Fourth bottom-row lantern"}
+{"id": "905", "raw": "Plant, door, cactus, woman, wall", "input_tokens": 121, "output_tokens": 9, "reasoning_tokens": 0, "phrase": "Plant, door, cactus, woman, wall"}
+{"id": "787", "raw": "Snack with curry powders", "input_tokens": 89, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Snack with curry powders"}
+{"id": "150", "raw": "Dark grey elephant walking", "input_tokens": 94, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Dark grey elephant walking"}
+{"id": "421", "raw": "Bicycle on lamppost", "input_tokens": 63, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Bicycle on lamppost"}
+{"id": "616", "raw": "Cream motorcycle/e-bike", "input_tokens": 129, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Cream motorcycle/e-bike"}
+{"id": "728", "raw": "Rectangular window with curtains", "input_tokens": 84, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Rectangular window with curtains"}
+{"id": "429", "raw": "Person with bags", "input_tokens": 60, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Person with bags"}
+{"id": "714", "raw": "Sixth window from right", "input_tokens": 81, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Sixth window from right"}
+{"id": "701", "raw": "Man in athletic wear", "input_tokens": 120, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Man in athletic wear"}
+{"id": "310", "raw": "Leftmost flag", "input_tokens": 53, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Leftmost flag"}
+{"id": "834", "raw": "Fourth fish from right", "input_tokens": 72, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Fourth fish from right"}
+{"id": "852", "raw": "Statues in a row", "input_tokens": 84, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Statues in a row"}
+{"id": "230", "raw": "Rightmost boat", "input_tokens": 53, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Rightmost boat"}
+{"id": "380", "raw": "Squatting girl on raft", "input_tokens": 61, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Squatting girl on raft"}
+{"id": "321", "raw": "Rightmost motorcycle", "input_tokens": 53, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Rightmost motorcycle"}
+{"id": "180", "raw": "ZUTI boat", "input_tokens": 57, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "ZUTI boat"}
+{"id": "857", "raw": "Elaborate quatrefoil design", "input_tokens": 149, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Elaborate quatrefoil design"}
+{"id": "420", "raw": "\"Pollems\" sign", "input_tokens": 63, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Pollems\" sign"}
+{"id": "66", "raw": "Formal military uniform", "input_tokens": 142, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Formal military uniform"}
+{"id": "838", "raw": "White floral calligraphy lantern", "input_tokens": 104, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "White floral calligraphy lantern"}
+{"id": "780", "raw": "White car and four cars", "input_tokens": 62, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "White car and four cars"}
+{"id": "755", "raw": "Fourth stone pillar", "input_tokens": 74, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Fourth stone pillar"}
+{"id": "996", "raw": "Birds, pigeons, vegetation, debris, wall", "input_tokens": 112, "output_tokens": 9, "reasoning_tokens": 0, "phrase": "Birds, pigeons, vegetation, debris, wall"}
+{"id": "645", "raw": "Yellow double door bolt", "input_tokens": 100, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Yellow double door bolt"}
+{"id": "729", "raw": "Classic oil lantern", "input_tokens": 91, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Classic oil lantern"}
+{"id": "613", "raw": "Purple castle sand bucket", "input_tokens": 89, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Purple castle sand bucket"}
+{"id": "783", "raw": "Arched blue-tinted windows", "input_tokens": 77, "output_tokens": 7, "reasoning_tokens": 0, "phrase": "Arched blue-tinted windows"}
+{"id": "250", "raw": "First person from left", "input_tokens": 55, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "First person from left"}
+{"id": "482", "raw": "Person in sunglasses", "input_tokens": 64, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Person in sunglasses"}
+{"id": "767", "raw": "Small chrome dumbbell", "input_tokens": 80, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Small chrome dumbbell"}
+{"id": "800", "raw": "Heinz ketchup bottle", "input_tokens": 86, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Heinz ketchup bottle"}
+{"id": "203", "raw": "License plate 5560", "input_tokens": 60, "output_tokens": 7, "reasoning_tokens": 0, "phrase": "License plate 5560"}
+{"id": "129", "raw": "Building with billboard", "input_tokens": 115, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Building with billboard"}
+{"id": "21", "raw": "Orange-and-black tennis racket", "input_tokens": 78, "output_tokens": 7, "reasoning_tokens": 0, "phrase": "Orange-and-black tennis racket"}
+{"id": "598", "raw": "Crumpled light blue paper bag", "input_tokens": 85, "output_tokens": 7, "reasoning_tokens": 0, "phrase": "Crumpled light blue paper bag"}
+{"id": "670", "raw": "White fishing boat with canopy", "input_tokens": 136, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "White fishing boat with canopy"}
+{"id": "886", "raw": "Chairs, table, tiled floor", "input_tokens": 105, "output_tokens": 7, "reasoning_tokens": 0, "phrase": "Chairs, table, tiled floor"}
+{"id": "946", "raw": "Women with birdcages", "input_tokens": 127, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Women with birdcages"}
+{"id": "130", "raw": "Reflective skyscraper", "input_tokens": 87, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Reflective skyscraper"}
+{"id": "1000", "raw": "Clouds, sky, St. Peter's, trees, buildings", "input_tokens": 103, "output_tokens": 13, "reasoning_tokens": 0, "phrase": "Clouds, sky, St. Peter's, trees, buildings"}
+{"id": "35", "raw": "Sculpted male head relief", "input_tokens": 105, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Sculpted male head relief"}
+{"id": "781", "raw": "Fishing boats", "input_tokens": 74, "output_tokens": 2, "reasoning_tokens": 0, "phrase": "Fishing boats"}
+{"id": "762", "raw": "Red and gold lanterns", "input_tokens": 80, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Red and gold lanterns"}
+{"id": "86", "raw": "Person in red-sleeved t-shirt", "input_tokens": 92, "output_tokens": 9, "reasoning_tokens": 0, "phrase": "Person in red-sleeved t-shirt"}
+{"id": "146", "raw": "Round sign on pole", "input_tokens": 84, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Round sign on pole"}
+{"id": "608", "raw": "Person in tunic and boots", "input_tokens": 111, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Person in tunic and boots"}
+{"id": "871", "raw": "Customer, butcher, meat counter", "input_tokens": 127, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Customer, butcher, meat counter"}
+{"id": "425", "raw": "Person on metal bench", "input_tokens": 73, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Person on metal bench"}
+{"id": "273", "raw": "Leftmost chair facing away", "input_tokens": 61, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Leftmost chair facing away"}
+{"id": "940", "raw": "Snack with price tag", "input_tokens": 113, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Snack with price tag"}
+{"id": "612", "raw": "Red-hulled sailing boat with masts", "input_tokens": 116, "output_tokens": 8, "reasoning_tokens": 0, "phrase": "Red-hulled sailing boat with masts"}
+{"id": "876", "raw": "Suits, boat, water, sky", "input_tokens": 128, "output_tokens": 8, "reasoning_tokens": 0, "phrase": "Suits, boat, water, sky"}
+{"id": "88", "raw": "Rusty padlock with fabric", "input_tokens": 102, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Rusty padlock with fabric"}
+{"id": "920", "raw": "Cyclists, SUV, bicycles, shadow", "input_tokens": 131, "output_tokens": 8, "reasoning_tokens": 0, "phrase": "Cyclists, SUV, bicycles, shadow"}
+{"id": "827", "raw": "Tenth seated person from right", "input_tokens": 58, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Tenth seated person from right"}
+{"id": "413", "raw": "Person and dog on sidewalk", "input_tokens": 55, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Person and dog on sidewalk"}
+{"id": "238", "raw": "Leftmost person", "input_tokens": 53, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Leftmost person"}
+{"id": "6", "raw": "White oblong balloon", "input_tokens": 72, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "White oblong balloon"}
+{"id": "709", "raw": "Four windows with blinds", "input_tokens": 71, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Four windows with blinds"}
+{"id": "424", "raw": "Obscured car on path", "input_tokens": 64, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Obscured car on path"}
+{"id": "197", "raw": "Boat with \"3065\"", "input_tokens": 60, "output_tokens": 8, "reasoning_tokens": 0, "phrase": "Boat with \"3065"}
+{"id": "696", "raw": "White articulated airport shuttle bus", "input_tokens": 97, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "White articulated airport shuttle bus"}
+{"id": "11", "raw": "Seated stone figure", "input_tokens": 98, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Seated stone figure"}
+{"id": "916", "raw": "Pillar, building, staircase, tree", "input_tokens": 153, "output_tokens": 8, "reasoning_tokens": 0, "phrase": "Pillar, building, staircase, tree"}
+{"id": "248", "raw": "Leftmost person", "input_tokens": 55, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Leftmost person"}
+{"id": "666", "raw": "BTA ENU KAREIVJI building", "input_tokens": 126, "output_tokens": 9, "reasoning_tokens": 0, "phrase": "BTA ENU KAREIVJI building"}
+{"id": "285", "raw": "First boat from left", "input_tokens": 54, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "First boat from left"}
+{"id": "671", "raw": "Camouflage coaxial helicopter", "input_tokens": 94, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Camouflage coaxial helicopter"}
+{"id": "901", "raw": "Liquid containers with fish", "input_tokens": 114, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Liquid containers with fish"}
+{"id": "120", "raw": "Speckled cheese wedge", "input_tokens": 115, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Speckled cheese wedge"}
+{"id": "115", "raw": "Dome with finial", "input_tokens": 78, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Dome with finial"}
+{"id": "29", "raw": "Green beverage bottle", "input_tokens": 113, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Green beverage bottle"}
+{"id": "664", "raw": "Yellow margarita taco sign", "input_tokens": 104, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Yellow margarita taco sign"}
+{"id": "833", "raw": "Beige robed human sculpture", "input_tokens": 75, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Beige robed human sculpture"}
+{"id": "206", "raw": "Leftmost bottom product", "input_tokens": 56, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Leftmost bottom product"}
+{"id": "9", "raw": "Slender person, white top", "input_tokens": 81, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Slender person, white top"}
+{"id": "624", "raw": "Inflated red balloon", "input_tokens": 80, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Inflated red balloon"}
+{"id": "185", "raw": "Sony Ericsson padlock", "input_tokens": 55, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Sony Ericsson padlock"}
+{"id": "843", "raw": "People in robes", "input_tokens": 103, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "People in robes"}
+{"id": "91", "raw": "Skyscraper with spires", "input_tokens": 91, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Skyscraper with spires"}
+{"id": "668", "raw": "Black pickup truck", "input_tokens": 122, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Black pickup truck"}
+{"id": "705", "raw": "Fifth bus from left", "input_tokens": 68, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Fifth bus from left"}
+{"id": "627", "raw": "Red and white car", "input_tokens": 88, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Red and white car"}
+{"id": "224", "raw": "First car from left", "input_tokens": 53, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "First car from left"}
+{"id": "154", "raw": "Boat with \"1-1-03\"", "input_tokens": 62, "output_tokens": 10, "reasoning_tokens": 0, "phrase": "Boat with \"1-1-03"}
+{"id": "126", "raw": "Woman from behind", "input_tokens": 91, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Woman from behind"}
+{"id": "659", "raw": "Sturdy fishing boat", "input_tokens": 105, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Sturdy fishing boat"}
+{"id": "744", "raw": "Fifth spectator from right", "input_tokens": 69, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Fifth spectator from right"}
+{"id": "297", "raw": "Rightmost traffic cone", "input_tokens": 54, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Rightmost traffic cone"}
+{"id": "965", "raw": "Skier on ski with boot", "input_tokens": 102, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Skier on ski with boot"}
+{"id": "777", "raw": "Fourth arched wooden window", "input_tokens": 97, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Fourth arched wooden window"}
+{"id": "307", "raw": "Rightmost car", "input_tokens": 54, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Rightmost car"}
+{"id": "474", "raw": "House with sign", "input_tokens": 67, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "House with sign"}
+{"id": "757", "raw": "Infant formula can", "input_tokens": 80, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Infant formula can"}
+{"id": "43", "raw": "Yellow bicycle with basket", "input_tokens": 66, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Yellow bicycle with basket"}
+{"id": "839", "raw": "Magenta-shirted paddlers", "input_tokens": 87, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Magenta-shirted paddlers"}
+{"id": "556", "raw": "Rustic wooden bench", "input_tokens": 85, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Rustic wooden bench"}
+{"id": "479", "raw": "\"family\" on wall", "input_tokens": 59, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "family\" on wall"}
+{"id": "894", "raw": "Spectator, performer, audience", "input_tokens": 125, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Spectator, performer, audience"}
+{"id": "840", "raw": "Magenta petunias on balcony", "input_tokens": 107, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Magenta petunias on balcony"}
+{"id": "231", "raw": "First lower-left car", "input_tokens": 54, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "First lower-left car"}
+{"id": "554", "raw": "Amperes gauge", "input_tokens": 127, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Amperes gauge"}
+{"id": "912", "raw": "Statue, windows, panel, bust", "input_tokens": 139, "output_tokens": 8, "reasoning_tokens": 0, "phrase": "Statue, windows, panel, bust"}
+{"id": "817", "raw": "Fifth dark dining chair", "input_tokens": 84, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Fifth dark dining chair"}
+{"id": "610", "raw": "Dark green military artillery", "input_tokens": 148, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Dark green military artillery"}
+{"id": "872", "raw": "Stools, tables, mats, teapot, cups", "input_tokens": 136, "output_tokens": 10, "reasoning_tokens": 0, "phrase": "Stools, tables, mats, teapot, cups"}
+{"id": "354", "raw": "Discarded cigarette butt", "input_tokens": 58, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Discarded cigarette butt"}
+{"id": "853", "raw": "Seated figure sculptures", "input_tokens": 100, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Seated figure sculptures"}
+{"id": "201", "raw": "License plate 182", "input_tokens": 56, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "License plate 182"}
+{"id": "395", "raw": "Wooden bench against wall", "input_tokens": 56, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Wooden bench against wall"}
+{"id": "976", "raw": "Pepsi bottles, refrigerator shelf, beverages", "input_tokens": 122, "output_tokens": 8, "reasoning_tokens": 0, "phrase": "Pepsi bottles, refrigerator shelf, beverages"}
+{"id": "107", "raw": "Arched window with foliage reflection", "input_tokens": 110, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Arched window with foliage reflection"}
+{"id": "893", "raw": "Man, woman, rug, figures, wall", "input_tokens": 133, "output_tokens": 9, "reasoning_tokens": 0, "phrase": "Man, woman, rug, figures, wall"}
+{"id": "169", "raw": "Numbered wicker beach chair", "input_tokens": 114, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Numbered wicker beach chair"}
+{"id": "650", "raw": "Striding man in patterned shirt", "input_tokens": 107, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Striding man in patterned shirt"}
+{"id": "801", "raw": "Frosted square skylight", "input_tokens": 89, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Frosted square skylight"}
+{"id": "241", "raw": "Leftmost person", "input_tokens": 53, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Leftmost person"}
+{"id": "402", "raw": "Green and black basket", "input_tokens": 58, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Green and black basket"}
+{"id": "119", "raw": "Blurred seated man", "input_tokens": 110, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Blurred seated man"}
+{"id": "435", "raw": "Silver/white car on street", "input_tokens": 61, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Silver/white car on street"}
+{"id": "463", "raw": "Vedettes du Pont Neuf riverboat", "input_tokens": 82, "output_tokens": 8, "reasoning_tokens": 0, "phrase": "Vedettes du Pont Neuf riverboat"}
+{"id": "382", "raw": "Person with camera", "input_tokens": 59, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Person with camera"}
+{"id": "797", "raw": "Eleven hanging flags", "input_tokens": 71, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Eleven hanging flags"}
+{"id": "635", "raw": "Fluffy cream dog in harness", "input_tokens": 118, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Fluffy cream dog in harness"}
+{"id": "536", "raw": "Backlit Japanese sushi sign", "input_tokens": 119, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Backlit Japanese sushi sign"}
+{"id": "803", "raw": "Rearing horse statues", "input_tokens": 81, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Rearing horse statues"}
+{"id": "770", "raw": "Fluted marble pillars", "input_tokens": 76, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Fluted marble pillars"}
+{"id": "531", "raw": "Silver countertop oven with knobs", "input_tokens": 97, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Silver countertop oven with knobs"}
+{"id": "691", "raw": "Maroon and cream tram cars", "input_tokens": 93, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Maroon and cream tram cars"}
+{"id": "585", "raw": "Blue tent-roof building", "input_tokens": 106, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Blue tent-roof building"}
+{"id": "618", "raw": "Dark Nissan sedan", "input_tokens": 109, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Dark Nissan sedan"}
+{"id": "869", "raw": "Street lamp, buildings, wet street", "input_tokens": 138, "output_tokens": 7, "reasoning_tokens": 0, "phrase": "Street lamp, buildings, wet street"}
+{"id": "208", "raw": "First motorcycle", "input_tokens": 55, "output_tokens": 2, "reasoning_tokens": 0, "phrase": "First motorcycle"}
+{"id": "0", "raw": "Orange-handled pliers", "input_tokens": 105, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Orange-handled pliers"}
+{"id": "740", "raw": "Fourth left arrow", "input_tokens": 81, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Fourth left arrow"}
+{"id": "156", "raw": "Player number 17", "input_tokens": 53, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Player number 17"}
+{"id": "28", "raw": "Snow-dusted reddish-brown gravestone", "input_tokens": 108, "output_tokens": 9, "reasoning_tokens": 0, "phrase": "Snow-dusted reddish-brown gravestone"}
+{"id": "772", "raw": "Seventh bottom-row statue", "input_tokens": 67, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Seventh bottom-row statue"}
+{"id": "766", "raw": "Grass skirt", "input_tokens": 78, "output_tokens": 2, "reasoning_tokens": 0, "phrase": "Grass skirt"}
+{"id": "995", "raw": "Bird, person, wall, pigeons", "input_tokens": 114, "output_tokens": 7, "reasoning_tokens": 0, "phrase": "Bird, person, wall, pigeons"}
+{"id": "818", "raw": "Twelfth car from right", "input_tokens": 64, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Twelfth car from right"}
+{"id": "890", "raw": "People, razor wire, portable toilets, hills", "input_tokens": 160, "output_tokens": 9, "reasoning_tokens": 0, "phrase": "People, razor wire, portable toilets, hills"}
+{"id": "949", "raw": "Rusty metal beams and bolts", "input_tokens": 125, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Rusty metal beams and bolts"}
+{"id": "588", "raw": "Man with smartphone", "input_tokens": 82, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Man with smartphone"}
+{"id": "274", "raw": "Rightmost foreground flag", "input_tokens": 56, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Rightmost foreground flag"}
+{"id": "844", "raw": "Third bottle from right", "input_tokens": 66, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Third bottle from right"}
+{"id": "101", "raw": "House, windows, awning", "input_tokens": 140, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "House, windows, awning"}
+{"id": "71", "raw": "Hair with blue and yellow clip", "input_tokens": 79, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Hair with blue and yellow clip"}
+{"id": "471", "raw": "One-way street sign", "input_tokens": 64, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "One-way street sign"}
+{"id": "77", "raw": "Weathered industrial crane", "input_tokens": 137, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Weathered industrial crane"}
+{"id": "638", "raw": "Basketball player in uniform", "input_tokens": 92, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Basketball player in uniform"}
+{"id": "942", "raw": "Person, woman, building, tower, cobblestones", "input_tokens": 109, "output_tokens": 10, "reasoning_tokens": 0, "phrase": "Person, woman, building, tower, cobblestones"}
+{"id": "567", "raw": "Fishing boat with outboard motor", "input_tokens": 111, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Fishing boat with outboard motor"}
+{"id": "356", "raw": "Yellow/green bicycle", "input_tokens": 52, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Yellow/green bicycle"}
+{"id": "697", "raw": "Goalkeeper in yellow kit", "input_tokens": 97, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Goalkeeper in yellow kit"}
+{"id": "92", "raw": "Mossy wooden cabin", "input_tokens": 102, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Mossy wooden cabin"}
+{"id": "931", "raw": "Pendant lamps, window, foliage", "input_tokens": 110, "output_tokens": 7, "reasoning_tokens": 0, "phrase": "Pendant lamps, window, foliage"}
+{"id": "259", "raw": "First white-framed window", "input_tokens": 58, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "First white-framed window"}
+{"id": "330", "raw": "First officer from left", "input_tokens": 54, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "First officer from left"}
+{"id": "802", "raw": "Second purple dot from right", "input_tokens": 77, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Second purple dot from right"}
+{"id": "164", "raw": "Car with license plate 3142", "input_tokens": 60, "output_tokens": 9, "reasoning_tokens": 0, "phrase": "Car with license plate 3142"}
+{"id": "244", "raw": "First car from left", "input_tokens": 55, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "First car from left"}
+{"id": "315", "raw": "Rightmost racing motorcycle", "input_tokens": 55, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Rightmost racing motorcycle"}
+{"id": "688", "raw": "White AWD compact SUV", "input_tokens": 128, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "White AWD compact SUV"}
+{"id": "629", "raw": "Woman with smartphone", "input_tokens": 129, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Woman with smartphone"}
+{"id": "512", "raw": "Pedestrian with umbrella", "input_tokens": 107, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Pedestrian with umbrella"}
+{"id": "360", "raw": "Wooden rowing boat", "input_tokens": 64, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Wooden rowing boat"}
+{"id": "945", "raw": "Hats and wall", "input_tokens": 112, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Hats and wall"}
+{"id": "334", "raw": "First drum from left", "input_tokens": 54, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "First drum from left"}
+{"id": "860", "raw": "Chairs, tables, plant, lights", "input_tokens": 176, "output_tokens": 8, "reasoning_tokens": 0, "phrase": "Chairs, tables, plant, lights"}
+{"id": "62", "raw": "Yellow-and-black classic sedan", "input_tokens": 102, "output_tokens": 7, "reasoning_tokens": 0, "phrase": "Yellow-and-black classic sedan"}
+{"id": "883", "raw": "Tourists and companions", "input_tokens": 79, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Tourists and companions"}
+{"id": "734", "raw": "Head & Shoulders conditioner tubes", "input_tokens": 80, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Head & Shoulders conditioner tubes"}
+{"id": "993", "raw": "Kites, crowd, beach, sea", "input_tokens": 116, "output_tokens": 8, "reasoning_tokens": 0, "phrase": "Kites, crowd, beach, sea"}
+{"id": "352", "raw": "Arched grid gate entrance", "input_tokens": 74, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Arched grid gate entrance"}
+{"id": "340", "raw": "Bottommost park bench", "input_tokens": 54, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Bottommost park bench"}
+{"id": "44", "raw": "Yellow taxi sedan", "input_tokens": 77, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Yellow taxi sedan"}
+{"id": "163", "raw": "Vehicle 4760", "input_tokens": 58, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Vehicle 4760"}
+{"id": "895", "raw": "Beauty pageant winners", "input_tokens": 153, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Beauty pageant winners"}
+{"id": "561", "raw": "Female runner 3351", "input_tokens": 136, "output_tokens": 7, "reasoning_tokens": 0, "phrase": "Female runner 3351"}
+{"id": "153", "raw": "Red suitcase", "input_tokens": 59, "output_tokens": 2, "reasoning_tokens": 0, "phrase": "Red suitcase"}
+{"id": "219", "raw": "First off-white chair", "input_tokens": 64, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "First off-white chair"}
+{"id": "213", "raw": "Jar of yellow beans", "input_tokens": 76, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Jar of yellow beans"}
+{"id": "595", "raw": "Man with bag and rod", "input_tokens": 133, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Man with bag and rod"}
+{"id": "12", "raw": "Weathered brown stone", "input_tokens": 106, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Weathered brown stone"}
+{"id": "56", "raw": "Woven basket with contents", "input_tokens": 91, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Woven basket with contents"}
+{"id": "133", "raw": "Giraffe with patterned fur", "input_tokens": 103, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Giraffe with patterned fur"}
+{"id": "576", "raw": "Woman, sweater, pants, watch", "input_tokens": 104, "output_tokens": 7, "reasoning_tokens": 0, "phrase": "Woman, sweater, pants, watch"}
+{"id": "305", "raw": "Rightmost ornate frame", "input_tokens": 60, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Rightmost ornate frame"}
+{"id": "447", "raw": "Flying fox signboard", "input_tokens": 61, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Flying fox signboard"}
+{"id": "810", "raw": "Ceramic mugs", "input_tokens": 75, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Ceramic mugs"}
+{"id": "527", "raw": "Boy in cap and t-shirt", "input_tokens": 113, "output_tokens": 7, "reasoning_tokens": 0, "phrase": "Boy in cap and t-shirt"}
+{"id": "288", "raw": "Rightmost colorful flag", "input_tokens": 55, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Rightmost colorful flag"}
+{"id": "326", "raw": "Brown chair (rightmost)", "input_tokens": 56, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Brown chair (rightmost)"}
+{"id": "225", "raw": "Rightmost car", "input_tokens": 53, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Rightmost car"}
+{"id": "346", "raw": "Rightmost fluted column", "input_tokens": 62, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Rightmost fluted column"}
+{"id": "794", "raw": "Gothic arched windows", "input_tokens": 91, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Gothic arched windows"}
+{"id": "387", "raw": "Person in red life jacket", "input_tokens": 62, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Person in red life jacket"}
+{"id": "978", "raw": "Bananas, person, fence, foliage, cart", "input_tokens": 140, "output_tokens": 10, "reasoning_tokens": 0, "phrase": "Bananas, person, fence, foliage, cart"}
+{"id": "807", "raw": "Horizontal dark glass bottle", "input_tokens": 88, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Horizontal dark glass bottle"}
+{"id": "427", "raw": "High-mounted security camera", "input_tokens": 69, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "High-mounted security camera"}
+{"id": "299", "raw": "Leftmost balloon", "input_tokens": 53, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Leftmost balloon"}
+{"id": "454", "raw": "Man near escalator", "input_tokens": 68, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Man near escalator"}
+{"id": "880", "raw": "Entrance with banners and plant", "input_tokens": 117, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Entrance with banners and plant"}
+{"id": "792", "raw": "Labeled coffee bean jar", "input_tokens": 82, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Labeled coffee bean jar"}
+{"id": "795", "raw": "Fourth vertical flag", "input_tokens": 74, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Fourth vertical flag"}
+{"id": "409", "raw": "SUV with open hatch and luggage", "input_tokens": 62, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "SUV with open hatch and luggage"}
+{"id": "798", "raw": "Fifth ornate pillar", "input_tokens": 84, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Fifth ornate pillar"}
+{"id": "765", "raw": "Fourth green umbrella", "input_tokens": 61, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Fourth green umbrella"}
+{"id": "312", "raw": "First white table", "input_tokens": 56, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "First white table"}
+{"id": "204", "raw": "Bottom right window", "input_tokens": 74, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Bottom right window"}
+{"id": "217", "raw": "Dark leftmost garment", "input_tokens": 63, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Dark leftmost garment"}
+{"id": "48", "raw": "Tank road wheel", "input_tokens": 121, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Tank road wheel"}
+{"id": "866", "raw": "Candle, statue, cabinet, wall", "input_tokens": 97, "output_tokens": 8, "reasoning_tokens": 0, "phrase": "Candle, statue, cabinet, wall"}
+{"id": "887", "raw": "Trump Tower entrance", "input_tokens": 98, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Trump Tower entrance"}
+{"id": "550", "raw": "Straw hat, patterned jacket", "input_tokens": 94, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Straw hat, patterned jacket"}
+{"id": "14", "raw": "Black rolling suitcase", "input_tokens": 104, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Black rolling suitcase"}
+{"id": "939", "raw": "Pigeons on fountain steps", "input_tokens": 105, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Pigeons on fountain steps"}
+{"id": "620", "raw": "Damaged maroon compact SUV", "input_tokens": 88, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Damaged maroon compact SUV"}
+{"id": "581", "raw": "Walking elephant with tusks", "input_tokens": 111, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Walking elephant with tusks"}
+{"id": "816", "raw": "Glazed pottery jug", "input_tokens": 91, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Glazed pottery jug"}
+{"id": "176", "raw": "Marked tree trunk", "input_tokens": 69, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Marked tree trunk"}
+{"id": "445", "raw": "Carmen poster", "input_tokens": 54, "output_tokens": 2, "reasoning_tokens": 0, "phrase": "Carmen poster"}
+{"id": "173", "raw": "SUV with license plate", "input_tokens": 60, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "SUV with license plate"}
+{"id": "643", "raw": "Fastened dark grey long-sleeve shirt", "input_tokens": 111, "output_tokens": 9, "reasoning_tokens": 0, "phrase": "Fastened dark grey long-sleeve shirt"}
+{"id": "804", "raw": "Sixth orange traffic cone", "input_tokens": 77, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Sixth orange traffic cone"}
+{"id": "426", "raw": "Elderly person with walking stick", "input_tokens": 56, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Elderly person with walking stick"}
+{"id": "988", "raw": "Wind turbines, hills, trees, sky", "input_tokens": 171, "output_tokens": 8, "reasoning_tokens": 0, "phrase": "Wind turbines, hills, trees, sky"}
+{"id": "686", "raw": "White commercial van", "input_tokens": 108, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "White commercial van"}
+{"id": "159", "raw": "Chalk-marked wooden barrel", "input_tokens": 97, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Chalk-marked wooden barrel"}
+{"id": "768", "raw": "Sixth book from right", "input_tokens": 65, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Sixth book from right"}
+{"id": "50", "raw": "Thatched cylindrical hut", "input_tokens": 86, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Thatched cylindrical hut"}
+{"id": "373", "raw": "SOTOPORT EGO DEI BISATI street sign", "input_tokens": 62, "output_tokens": 11, "reasoning_tokens": 0, "phrase": "SOTOPORT EGO DEI BISATI street sign"}
+{"id": "8", "raw": "White A-frame canopy", "input_tokens": 118, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "White A-frame canopy"}
+{"id": "545", "raw": "No Stopping Sign", "input_tokens": 100, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "No Stopping Sign"}
+{"id": "298", "raw": "First bird from left", "input_tokens": 53, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "First bird from left"}
+{"id": "365", "raw": "Vietnamese warning sign", "input_tokens": 63, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Vietnamese warning sign"}
+{"id": "198", "raw": "License plate 909", "input_tokens": 56, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "License plate 909"}
+{"id": "60", "raw": "Sparse-leafed deciduous tree", "input_tokens": 117, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Sparse-leafed deciduous tree"}
+{"id": "361", "raw": "Coop sign", "input_tokens": 61, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Coop sign"}
+{"id": "289", "raw": "Leftmost black camera", "input_tokens": 56, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Leftmost black camera"}
+{"id": "476", "raw": "Flying bird", "input_tokens": 60, "output_tokens": 2, "reasoning_tokens": 0, "phrase": "Flying bird"}
+{"id": "417", "raw": "Palladium passenger boat", "input_tokens": 62, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Palladium passenger boat"}
+{"id": "644", "raw": "Woman in camel coat", "input_tokens": 113, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Woman in camel coat"}
+{"id": "968", "raw": "Chair, tree, table, canal, walkway", "input_tokens": 120, "output_tokens": 9, "reasoning_tokens": 0, "phrase": "Chair, tree, table, canal, walkway"}
+{"id": "569", "raw": "Striped child's polo shirt", "input_tokens": 100, "output_tokens": 7, "reasoning_tokens": 0, "phrase": "Striped child's polo shirt"}
+{"id": "570", "raw": "Yellow Lego minifigure head", "input_tokens": 100, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Yellow Lego minifigure head"}
+{"id": "237", "raw": "Closest car", "input_tokens": 55, "output_tokens": 2, "reasoning_tokens": 0, "phrase": "Closest car"}
+{"id": "778", "raw": "Date palm trees near building", "input_tokens": 90, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Date palm trees near building"}
+{"id": "899", "raw": "Highest pink flower.", "input_tokens": 90, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Highest pink flower"}
+{"id": "753", "raw": "Spherical bush", "input_tokens": 71, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Spherical bush"}
+{"id": "439", "raw": "Angled flag on building", "input_tokens": 66, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Angled flag on building"}
+{"id": "20", "raw": "Blue street sign", "input_tokens": 66, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Blue street sign"}
+{"id": "750", "raw": "Fifth left stack tire", "input_tokens": 91, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Fifth left stack tire"}
+{"id": "271", "raw": "Leftmost car", "input_tokens": 55, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Leftmost car"}
+{"id": "863", "raw": "Beach huts, ladder, sea wall, beach, hillside", "input_tokens": 137, "output_tokens": 11, "reasoning_tokens": 0, "phrase": "Beach huts, ladder, sea wall, beach, hillside"}
+{"id": "544", "raw": "Dark \"Loop\" sign", "input_tokens": 79, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Dark \"Loop\" sign"}
+{"id": "915", "raw": "Building entrance with pillars", "input_tokens": 116, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Building entrance with pillars"}
+{"id": "784", "raw": "Fifth audience member from right", "input_tokens": 65, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Fifth audience member from right"}
+{"id": "991", "raw": "Pillars, tree, fence, banners", "input_tokens": 143, "output_tokens": 9, "reasoning_tokens": 0, "phrase": "Pillars, tree, fence, banners"}
+{"id": "183", "raw": "Engraved GJM padlock", "input_tokens": 60, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Engraved GJM padlock"}
+{"id": "140", "raw": "Classic sedan with open windows", "input_tokens": 72, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Classic sedan with open windows"}
+{"id": "393", "raw": "White plastic chair", "input_tokens": 58, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "White plastic chair"}
+{"id": "202", "raw": "License plate 400", "input_tokens": 54, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "License plate 400"}
+{"id": "653", "raw": "Olive Care bottle", "input_tokens": 108, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Olive Care bottle"}
+{"id": "652", "raw": "Motorcyclist in orange shirt", "input_tokens": 115, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Motorcyclist in orange shirt"}
+{"id": "124", "raw": "Corrugated orange-brown pipe", "input_tokens": 87, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Corrugated orange-brown pipe"}
+{"id": "956", "raw": "Skyscraper, plaza, palm trees", "input_tokens": 160, "output_tokens": 7, "reasoning_tokens": 0, "phrase": "Skyscraper, plaza, palm trees"}
+{"id": "59", "raw": "Autumn lollipop tree", "input_tokens": 105, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Autumn lollipop tree"}
+{"id": "546", "raw": "North 51 arrow sign", "input_tokens": 87, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "North 51 arrow sign"}
+{"id": "591", "raw": "Aged stone building", "input_tokens": 133, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Aged stone building"}
+{"id": "985", "raw": "People on scooters", "input_tokens": 116, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "People on scooters"}
+{"id": "692", "raw": "Worn padlock text", "input_tokens": 135, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Worn padlock text"}
+{"id": "694", "raw": "Black cab with license plate", "input_tokens": 108, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Black cab with license plate"}
+{"id": "472", "raw": "Brown and white dog", "input_tokens": 63, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Brown and white dog"}
+{"id": "64", "raw": "Open hand, fair skin", "input_tokens": 86, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Open hand, fair skin"}
+{"id": "234", "raw": "Bottommost chair", "input_tokens": 55, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Bottommost chair"}
+{"id": "877", "raw": "Poster, signs, logo, people", "input_tokens": 127, "output_tokens": 7, "reasoning_tokens": 0, "phrase": "Poster, signs, logo, people"}
+{"id": "723", "raw": "Clear plastic bottle", "input_tokens": 72, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Clear plastic bottle"}
+{"id": "589", "raw": "Man in grey hoodie and jeans", "input_tokens": 124, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Man in grey hoodie and jeans"}
+{"id": "468", "raw": "\"Twee wegen\" book", "input_tokens": 56, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Twee wegen\" book"}
+{"id": "40", "raw": "Dark stone sculpture", "input_tokens": 82, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Dark stone sculpture"}
+{"id": "710", "raw": "Planes in formation", "input_tokens": 104, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Planes in formation"}
+{"id": "605", "raw": "Open hand, palm facing", "input_tokens": 89, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Open hand, palm facing"}
+{"id": "822", "raw": "Front sedan, third lane", "input_tokens": 88, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Front sedan, third lane"}
+{"id": "593", "raw": "Painted folk-art car", "input_tokens": 133, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Painted folk-art car"}
+{"id": "738", "raw": "Fifth Alpro cylinder from right", "input_tokens": 76, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Fifth Alpro cylinder from right"}
+{"id": "632", "raw": "Essential rights sign", "input_tokens": 93, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Essential rights sign"}
+{"id": "132", "raw": "Framed dagger and scabbard", "input_tokens": 108, "output_tokens": 7, "reasoning_tokens": 0, "phrase": "Framed dagger and scabbard"}
+{"id": "72", "raw": "Medical monitor screen", "input_tokens": 98, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Medical monitor screen"}
+{"id": "138", "raw": "Captain America sandal charm", "input_tokens": 144, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Captain America sandal charm"}
+{"id": "121", "raw": "Digital advertisement screen", "input_tokens": 111, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Digital advertisement screen"}
+{"id": "46", "raw": "Stone pillar with capital", "input_tokens": 98, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Stone pillar with capital"}
+{"id": "713", "raw": "Waving flags", "input_tokens": 65, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Waving flags"}
+{"id": "184", "raw": "BRIAN padlock", "input_tokens": 61, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "BRIAN padlock"}
+{"id": "53", "raw": "Wooden bowl with granules", "input_tokens": 78, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Wooden bowl with granules"}
+{"id": "719", "raw": "Windmills", "input_tokens": 80, "output_tokens": 2, "reasoning_tokens": 0, "phrase": "Windmills"}
+{"id": "33", "raw": "Tapered pillar with red sign", "input_tokens": 88, "output_tokens": 7, "reasoning_tokens": 0, "phrase": "Tapered pillar with red sign"}
+{"id": "971", "raw": "Cucumber, pineapple, wasabi, bowl", "input_tokens": 117, "output_tokens": 8, "reasoning_tokens": 0, "phrase": "Cucumber, pineapple, wasabi, bowl"}
+{"id": "575", "raw": "Squatting man", "input_tokens": 115, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Squatting man"}
+{"id": "26", "raw": "Two-tone blue sedan with sign", "input_tokens": 111, "output_tokens": 7, "reasoning_tokens": 0, "phrase": "Two-tone blue sedan with sign"}
+{"id": "415", "raw": "Parking sign", "input_tokens": 64, "output_tokens": 2, "reasoning_tokens": 0, "phrase": "Parking sign"}
+{"id": "514", "raw": "Embroidered shield patch", "input_tokens": 100, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Embroidered shield patch"}
+{"id": "776", "raw": "Grey concrete pillars", "input_tokens": 93, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Grey concrete pillars"}
+{"id": "374", "raw": "Person on chair", "input_tokens": 73, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Person on chair"}
+{"id": "431", "raw": "Yellow car, stone wall", "input_tokens": 59, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Yellow car, stone wall"}
+{"id": "746", "raw": "Seventh arrow sign", "input_tokens": 59, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Seventh arrow sign"}
+{"id": "168", "raw": "Black-framed glasses", "input_tokens": 72, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Black-framed glasses"}
+{"id": "745", "raw": "Skyscraper towers", "input_tokens": 81, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Skyscraper towers"}
+{"id": "399", "raw": "Angled solar panel in railing", "input_tokens": 59, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Angled solar panel in railing"}
+{"id": "478", "raw": "Blue motorcycle with rider", "input_tokens": 62, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Blue motorcycle with rider"}
+{"id": "172", "raw": "Runner 3996", "input_tokens": 57, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Runner 3996"}
+{"id": "269", "raw": "Rightmost person", "input_tokens": 55, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Rightmost person"}
+{"id": "785", "raw": "Second penguin from back", "input_tokens": 69, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Second penguin from back"}
+{"id": "258", "raw": "Rightmost bicycle tire", "input_tokens": 54, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Rightmost bicycle tire"}
+{"id": "799", "raw": "Stacked rectangular windows", "input_tokens": 75, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Stacked rectangular windows"}
+{"id": "884", "raw": "Balloons, string, trees", "input_tokens": 106, "output_tokens": 7, "reasoning_tokens": 0, "phrase": "Balloons, string, trees"}
+{"id": "737", "raw": "Five stone pillars", "input_tokens": 83, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Five stone pillars"}
+{"id": "144", "raw": "Partially open golden door", "input_tokens": 88, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Partially open golden door"}
+{"id": "470", "raw": "Emergency restroom sign", "input_tokens": 66, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Emergency restroom sign"}
+{"id": "220", "raw": "Bottom lounge chair", "input_tokens": 58, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Bottom lounge chair"}
+{"id": "975", "raw": "Jeans with surrounding people", "input_tokens": 122, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Jeans with surrounding people"}
+{"id": "85", "raw": "Damaged Rubik's Cube", "input_tokens": 82, "output_tokens": 7, "reasoning_tokens": 0, "phrase": "Damaged Rubik's Cube"}
+{"id": "856", "raw": "Drill, bits, tools, workbench", "input_tokens": 140, "output_tokens": 8, "reasoning_tokens": 0, "phrase": "Drill, bits, tools, workbench"}
+{"id": "708", "raw": "Faded white asphalt line", "input_tokens": 107, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Faded white asphalt line"}
+{"id": "631", "raw": "McDonald's flag", "input_tokens": 87, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "McDonald's flag"}
+{"id": "743", "raw": "Centered compact car", "input_tokens": 83, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Centered compact car"}
+{"id": "513", "raw": "Pink bicycle with bag", "input_tokens": 109, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Pink bicycle with bag"}
+{"id": "226", "raw": "Rightmost chair", "input_tokens": 53, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Rightmost chair"}
+{"id": "110", "raw": "Window with blinds", "input_tokens": 93, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Window with blinds"}
+{"id": "858", "raw": "Red paddle, ornate boat bow", "input_tokens": 150, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Red paddle, ornate boat bow"}
+{"id": "679", "raw": "Female runner 331 Lilla", "input_tokens": 107, "output_tokens": 8, "reasoning_tokens": 0, "phrase": "Female runner 331 Lilla"}
+{"id": "793", "raw": "Blue upholstered chair", "input_tokens": 94, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Blue upholstered chair"}
+{"id": "565", "raw": "Archer miniature figure", "input_tokens": 183, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Archer miniature figure"}
+{"id": "764", "raw": "Healthy light-green tree", "input_tokens": 80, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Healthy light-green tree"}
+{"id": "733", "raw": "Weathered wood block", "input_tokens": 87, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Weathered wood block"}
+{"id": "957", "raw": "House, tree, buildings, cars, person, dogs", "input_tokens": 142, "output_tokens": 11, "reasoning_tokens": 0, "phrase": "House, tree, buildings, cars, person, dogs"}
+{"id": "377", "raw": "AML cruise sign with flag", "input_tokens": 65, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "AML cruise sign with flag"}
+{"id": "351", "raw": "Rightmost boat", "input_tokens": 53, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Rightmost boat"}
+{"id": "174", "raw": "White airliner with maple leaf", "input_tokens": 101, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "White airliner with maple leaf"}
+{"id": "788", "raw": "Tall dark liquid bottle", "input_tokens": 95, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Tall dark liquid bottle"}
+{"id": "155", "raw": "Shipping container with markings", "input_tokens": 89, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Shipping container with markings"}
+{"id": "739", "raw": "Dark blue aerosol bottle", "input_tokens": 70, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Dark blue aerosol bottle"}
+{"id": "496", "raw": "Person with bananas", "input_tokens": 59, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Person with bananas"}
+{"id": "830", "raw": "Snow-covered car", "input_tokens": 71, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Snow-covered car"}
+{"id": "626", "raw": "Woman with megaphone", "input_tokens": 94, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Woman with megaphone"}
+{"id": "47", "raw": "Woman in orange suit", "input_tokens": 95, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Woman in orange suit"}
+{"id": "674", "raw": "Blonde Arizona basketball player", "input_tokens": 92, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Blonde Arizona basketball player"}
+{"id": "400", "raw": "Pole-mounted surveillance camera", "input_tokens": 60, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Pole-mounted surveillance camera"}
+{"id": "97", "raw": "Dark gray Volkswagen Beetle", "input_tokens": 88, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Dark gray Volkswagen Beetle"}
+{"id": "530", "raw": "Light blue vintage sedan", "input_tokens": 122, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Light blue vintage sedan"}
+{"id": "782", "raw": "Person in roller coaster seat", "input_tokens": 68, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Person in roller coaster seat"}
+{"id": "211", "raw": "Rough stone rectangle", "input_tokens": 82, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Rough stone rectangle"}
+{"id": "309", "raw": "Leftmost boat", "input_tokens": 53, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Leftmost boat"}
+{"id": "623", "raw": "Yellow BMX bike", "input_tokens": 117, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Yellow BMX bike"}
+{"id": "849", "raw": "Wind turbines on a hill", "input_tokens": 110, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Wind turbines on a hill"}
+{"id": "3", "raw": "Blue and white S-shaped waterslide", "input_tokens": 115, "output_tokens": 7, "reasoning_tokens": 0, "phrase": "Blue and white S-shaped waterslide"}
+{"id": "551", "raw": "Uniformed worker with camera", "input_tokens": 94, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Uniformed worker with camera"}
+{"id": "982", "raw": "Flooded tree, tower, pylon, buildings", "input_tokens": 148, "output_tokens": 10, "reasoning_tokens": 0, "phrase": "Flooded tree, tower, pylon, buildings"}
+{"id": "192", "raw": "Livestock with tag 603477", "input_tokens": 63, "output_tokens": 11, "reasoning_tokens": 0, "phrase": "Livestock with tag 603477"}
+{"id": "406", "raw": "BIG QUIZ sign", "input_tokens": 60, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "BIG QUIZ sign"}
+{"id": "742", "raw": "Fourth columnar tree", "input_tokens": 88, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Fourth columnar tree"}
+{"id": "80", "raw": "Worn concrete pillar with sticker", "input_tokens": 98, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Worn concrete pillar with sticker"}
+{"id": "748", "raw": "Medium fruit box", "input_tokens": 69, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Medium fruit box"}
+{"id": "419", "raw": "Mercedes-Benz logo", "input_tokens": 62, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Mercedes-Benz logo"}
+{"id": "357", "raw": "Ibis hotel logo", "input_tokens": 62, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Ibis hotel logo"}
+{"id": "572", "raw": "Glowing red wooden disk", "input_tokens": 107, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Glowing red wooden disk"}
+{"id": "422", "raw": "Green door", "input_tokens": 57, "output_tokens": 2, "reasoning_tokens": 0, "phrase": "Green door"}
+{"id": "607", "raw": "Window with curtain", "input_tokens": 93, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Window with curtain"}
+{"id": "345", "raw": "First dark bottle", "input_tokens": 55, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "First dark bottle"}
+{"id": "256", "raw": "First table from left", "input_tokens": 53, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "First table from left"}
+{"id": "145", "raw": "Pink plush rabbit head", "input_tokens": 119, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Pink plush rabbit head"}
+{"id": "938", "raw": "Person pulling red suitcase", "input_tokens": 110, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Person pulling red suitcase"}
+{"id": "488", "raw": "Person in green shirt", "input_tokens": 63, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Person in green shirt"}
+{"id": "717", "raw": "Fifth fluted pillar", "input_tokens": 87, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Fifth fluted pillar"}
+{"id": "90", "raw": "Pinto horse with pink and green", "input_tokens": 104, "output_tokens": 7, "reasoning_tokens": 0, "phrase": "Pinto horse with pink and green"}
+{"id": "469", "raw": "Striped \"SUPER\" book", "input_tokens": 65, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Striped \"SUPER\" book"}
+{"id": "814", "raw": "Fourth orange traffic cone", "input_tokens": 70, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Fourth orange traffic cone"}
+{"id": "441", "raw": "Red car", "input_tokens": 58, "output_tokens": 2, "reasoning_tokens": 0, "phrase": "Red car"}
+{"id": "108", "raw": "Arched window with shutters", "input_tokens": 84, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Arched window with shutters"}
+{"id": "404", "raw": "Ambulance by concrete barriers", "input_tokens": 60, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Ambulance by concrete barriers"}
+{"id": "338", "raw": "First modern building", "input_tokens": 56, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "First modern building"}
+{"id": "68", "raw": "Mobile gray drawer unit", "input_tokens": 107, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Mobile gray drawer unit"}
+{"id": "579", "raw": "Plaid shirt boy", "input_tokens": 113, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Plaid shirt boy"}
+{"id": "539", "raw": "Stamped paper document", "input_tokens": 96, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Stamped paper document"}
+{"id": "704", "raw": "Running girl with bib", "input_tokens": 144, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Running girl with bib"}
+{"id": "541", "raw": "3D red Vodafone letters", "input_tokens": 95, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "3D red Vodafone letters"}
+{"id": "862", "raw": "Beach huts, wall, beach, hillside", "input_tokens": 111, "output_tokens": 8, "reasoning_tokens": 0, "phrase": "Beach huts, wall, beach, hillside"}
+{"id": "751", "raw": "Rippling rectangular national flag", "input_tokens": 82, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Rippling rectangular national flag"}
+{"id": "194", "raw": "Sedan with '1391' plate", "input_tokens": 59, "output_tokens": 10, "reasoning_tokens": 0, "phrase": "Sedan with '1391' plate"}
+{"id": "930", "raw": "Buffalo, motorcycle, calf, people, road", "input_tokens": 157, "output_tokens": 9, "reasoning_tokens": 0, "phrase": "Buffalo, motorcycle, calf, people, road"}
+{"id": "573", "raw": "Boy in red shoes", "input_tokens": 91, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Boy in red shoes"}
+{"id": "859", "raw": "Green baskets on crates", "input_tokens": 102, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Green baskets on crates"}
+{"id": "58", "raw": "Dark gray coat uniform", "input_tokens": 92, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Dark gray coat uniform"}
+{"id": "462", "raw": "Green wheeled garbage bin", "input_tokens": 64, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Green wheeled garbage bin"}
+{"id": "885", "raw": "Farthest pale pink piglet", "input_tokens": 96, "output_tokens": 7, "reasoning_tokens": 0, "phrase": "Farthest pale pink piglet"}
+{"id": "261", "raw": "Rightmost person", "input_tokens": 53, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Rightmost person"}
+{"id": "398", "raw": "Graffiti rock with \"72\"", "input_tokens": 63, "output_tokens": 8, "reasoning_tokens": 0, "phrase": "Graffiti rock with \"72"}
+{"id": "759", "raw": "Glowing yellow stars", "input_tokens": 86, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Glowing yellow stars"}
+{"id": "892", "raw": "Person on mat", "input_tokens": 61, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Person on mat"}
+{"id": "459", "raw": "Empty wooden chair", "input_tokens": 66, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Empty wooden chair"}
+{"id": "636", "raw": "White and blue hatchback car", "input_tokens": 120, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "White and blue hatchback car"}
+{"id": "983", "raw": "Commuter, people, railing, sign", "input_tokens": 132, "output_tokens": 8, "reasoning_tokens": 0, "phrase": "Commuter, people, railing, sign"}
+{"id": "584", "raw": "Boy from back", "input_tokens": 123, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Boy from back"}
+{"id": "959", "raw": "Robe, table, bowls, people, stupa", "input_tokens": 130, "output_tokens": 11, "reasoning_tokens": 0, "phrase": "Robe, table, bowls, people, stupa"}
+{"id": "235", "raw": "Pump bottle", "input_tokens": 62, "output_tokens": 2, "reasoning_tokens": 0, "phrase": "Pump bottle"}
+{"id": "280", "raw": "First swan from left", "input_tokens": 57, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "First swan from left"}
+{"id": "927", "raw": "Workers, machinery, bricks, trees", "input_tokens": 123, "output_tokens": 7, "reasoning_tokens": 0, "phrase": "Workers, machinery, bricks, trees"}
+{"id": "601", "raw": "White gaming controller", "input_tokens": 157, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "White gaming controller"}
+{"id": "663", "raw": "White cargo van", "input_tokens": 111, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "White cargo van"}
+{"id": "293", "raw": "First white animal", "input_tokens": 56, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "First white animal"}
+{"id": "538", "raw": "Sleek bullet train", "input_tokens": 113, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Sleek bullet train"}
+{"id": "178", "raw": "Hotel Tokyu Stay skyscraper", "input_tokens": 65, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Hotel Tokyu Stay skyscraper"}
+{"id": "516", "raw": "Man in bomber jacket and jeans", "input_tokens": 103, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Man in bomber jacket and jeans"}
+{"id": "684", "raw": "Marked bolt head", "input_tokens": 58, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Marked bolt head"}
+{"id": "986", "raw": "Police officers, crowd, cobblestones", "input_tokens": 121, "output_tokens": 7, "reasoning_tokens": 0, "phrase": "Police officers, crowd, cobblestones"}
+{"id": "229", "raw": "Leftmost chair", "input_tokens": 53, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Leftmost chair"}
+{"id": "353", "raw": "Frosted glass bottle", "input_tokens": 59, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Frosted glass bottle"}
+{"id": "84", "raw": "Wet trash can opening", "input_tokens": 88, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Wet trash can opening"}
+{"id": "906", "raw": "Robe, people, staff, carpet", "input_tokens": 159, "output_tokens": 8, "reasoning_tokens": 0, "phrase": "Robe, people, staff, carpet"}
+{"id": "662", "raw": "Striped white passenger van", "input_tokens": 117, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Striped white passenger van"}
+{"id": "559", "raw": "Tourist with camera and bag", "input_tokens": 110, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Tourist with camera and bag"}
+{"id": "874", "raw": "Weed, lid, leaves, ground cover", "input_tokens": 123, "output_tokens": 9, "reasoning_tokens": 0, "phrase": "Weed, lid, leaves, ground cover"}
+{"id": "690", "raw": "N967EE cargo plane", "input_tokens": 64, "output_tokens": 7, "reasoning_tokens": 0, "phrase": "N967EE cargo plane"}
+{"id": "282", "raw": "Rightmost car", "input_tokens": 55, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Rightmost car"}
+{"id": "522", "raw": "White SUV with license plate", "input_tokens": 107, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "White SUV with license plate"}
+{"id": "438", "raw": "Downspout on shingled wall", "input_tokens": 62, "output_tokens": 8, "reasoning_tokens": 0, "phrase": "Downspout on shingled wall"}
+{"id": "160", "raw": "Sedan with license plate 2517", "input_tokens": 59, "output_tokens": 10, "reasoning_tokens": 0, "phrase": "Sedan with license plate 2517"}
+{"id": "74", "raw": "Dark compact camera", "input_tokens": 97, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Dark compact camera"}
+{"id": "722", "raw": "Sixth clear glass bottle", "input_tokens": 68, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Sixth clear glass bottle"}
+{"id": "902", "raw": "Traffic cones and people", "input_tokens": 143, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Traffic cones and people"}
+{"id": "974", "raw": "Windsurfers on lake with hills", "input_tokens": 139, "output_tokens": 7, "reasoning_tokens": 0, "phrase": "Windsurfers on lake with hills"}
+{"id": "200", "raw": "White license plate 364", "input_tokens": 60, "output_tokens": 7, "reasoning_tokens": 0, "phrase": "White license plate 364"}
+{"id": "761", "raw": "Six balloons", "input_tokens": 58, "output_tokens": 2, "reasoning_tokens": 0, "phrase": "Six balloons"}
+{"id": "517", "raw": "Red oval foil balloon", "input_tokens": 98, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Red oval foil balloon"}
+{"id": "758", "raw": "Navy blue uniform with light blue collar", "input_tokens": 95, "output_tokens": 7, "reasoning_tokens": 0, "phrase": "Navy blue uniform with light blue collar"}
+{"id": "984", "raw": "Door, panels, cafe entrance, mat, plaque", "input_tokens": 154, "output_tokens": 10, "reasoning_tokens": 0, "phrase": "Door, panels, cafe entrance, mat, plaque"}
+{"id": "295", "raw": "First horse from left", "input_tokens": 56, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "First horse from left"}
+{"id": "423", "raw": "Up-left arrow sign", "input_tokens": 60, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Up-left arrow sign"}
+{"id": "118", "raw": "Spired statue of male figure", "input_tokens": 89, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Spired statue of male figure"}
+{"id": "337", "raw": "Rightmost canopy", "input_tokens": 56, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Rightmost canopy"}
+{"id": "875", "raw": "Bottles on shelves", "input_tokens": 129, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Bottles on shelves"}
+{"id": "952", "raw": "Golden standing figure statue", "input_tokens": 80, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Golden standing figure statue"}
+{"id": "215", "raw": "Rightmost clay tablet", "input_tokens": 61, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Rightmost clay tablet"}
+{"id": "929", "raw": "Window with security sign", "input_tokens": 111, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Window with security sign"}
+{"id": "54", "raw": "Dark mountain bike", "input_tokens": 96, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Dark mountain bike"}
+{"id": "619", "raw": "Pink stucco house facade", "input_tokens": 124, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Pink stucco house facade"}
+{"id": "741", "raw": "Sixth wavy flag", "input_tokens": 65, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Sixth wavy flag"}
+{"id": "882", "raw": "Tilted window, pipes, brickwork", "input_tokens": 116, "output_tokens": 8, "reasoning_tokens": 0, "phrase": "Tilted window, pipes, brickwork"}
+{"id": "647", "raw": "Runner with bib 41001", "input_tokens": 121, "output_tokens": 9, "reasoning_tokens": 0, "phrase": "Runner with bib 41001"}
+{"id": "769", "raw": "Five pigeons", "input_tokens": 65, "output_tokens": 2, "reasoning_tokens": 0, "phrase": "Five pigeons"}
+{"id": "446", "raw": "School crossing sign", "input_tokens": 55, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "School crossing sign"}
+{"id": "284", "raw": "Rightmost chair", "input_tokens": 51, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Rightmost chair"}
+{"id": "707", "raw": "Clear rectangular perfume bottle", "input_tokens": 88, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Clear rectangular perfume bottle"}
+{"id": "879", "raw": "Bicycles on slatted wall", "input_tokens": 129, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Bicycles on slatted wall"}
+{"id": "99", "raw": "Upright bicycle with reflectors", "input_tokens": 67, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Upright bicycle with reflectors"}
+{"id": "139", "raw": "Purple oval balloon", "input_tokens": 99, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Purple oval balloon"}
+{"id": "813", "raw": "Thatch beach umbrella", "input_tokens": 92, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Thatch beach umbrella"}
+{"id": "320", "raw": "Rightmost car", "input_tokens": 53, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Rightmost car"}
+{"id": "246", "raw": "Leftmost person", "input_tokens": 55, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Leftmost person"}
+{"id": "23", "raw": "Wrapped yellowish-green fruit", "input_tokens": 105, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Wrapped yellowish-green fruit"}
+{"id": "191", "raw": "Numbered wooden barrel", "input_tokens": 77, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Numbered wooden barrel"}
+{"id": "505", "raw": "Light-skinned muscular arm with red wristband", "input_tokens": 101, "output_tokens": 9, "reasoning_tokens": 0, "phrase": "Light-skinned muscular arm with red wristband"}
+{"id": "264", "raw": "First green umbrella", "input_tokens": 59, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "First green umbrella"}
+{"id": "960", "raw": "Food trays", "input_tokens": 124, "output_tokens": 2, "reasoning_tokens": 0, "phrase": "Food trays"}
+{"id": "465", "raw": "Batobus Paris poster", "input_tokens": 55, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Batobus Paris poster"}
+{"id": "796", "raw": "Pink plush toys", "input_tokens": 94, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Pink plush toys"}
+{"id": "614", "raw": "White compact car", "input_tokens": 121, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "White compact car"}
+{"id": "921", "raw": "Statues, building, figures", "input_tokens": 134, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Statues, building, figures"}
+{"id": "657", "raw": "Pedestrian with \"18\" jacket", "input_tokens": 113, "output_tokens": 8, "reasoning_tokens": 0, "phrase": "Pedestrian with \"18\" jacket"}
+{"id": "805", "raw": "Third modern street lamp", "input_tokens": 84, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Third modern street lamp"}
+{"id": "520", "raw": "Blue glass skyscraper", "input_tokens": 106, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Blue glass skyscraper"}
+{"id": "436", "raw": "Octagonal stop sign", "input_tokens": 60, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Octagonal stop sign"}
+{"id": "430", "raw": "Red flag on clock tower", "input_tokens": 64, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Red flag on clock tower"}
+{"id": "262", "raw": "Leftmost fish", "input_tokens": 53, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Leftmost fish"}
+{"id": "242", "raw": "Leftmost person", "input_tokens": 53, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Leftmost person"}
+{"id": "963", "raw": "Street scene with signs", "input_tokens": 182, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Street scene with signs"}
+{"id": "826", "raw": "Third upward green leaf", "input_tokens": 89, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Third upward green leaf"}
+{"id": "660", "raw": "Dark car, license plate \"658\"", "input_tokens": 103, "output_tokens": 10, "reasoning_tokens": 0, "phrase": "Dark car, license plate \"658"}
+{"id": "594", "raw": "Woman with phone", "input_tokens": 108, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Woman with phone"}
+{"id": "941", "raw": "Embroidered chevron patterns", "input_tokens": 130, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Embroidered chevron patterns"}
+{"id": "486", "raw": "Intercom on wall", "input_tokens": 85, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Intercom on wall"}
+{"id": "103", "raw": "Orange triangular flag", "input_tokens": 83, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Orange triangular flag"}
+{"id": "414", "raw": "Green recycling bin with \"VP\"", "input_tokens": 59, "output_tokens": 7, "reasoning_tokens": 0, "phrase": "Green recycling bin with \"VP"}
+{"id": "327", "raw": "Last tire from left", "input_tokens": 55, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Last tire from left"}
+{"id": "104", "raw": "Ajar multi-pane window", "input_tokens": 129, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Ajar multi-pane window"}
+{"id": "848", "raw": "Three chimneys and roof", "input_tokens": 79, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Three chimneys and roof"}
+{"id": "693", "raw": "Digital departure board", "input_tokens": 133, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Digital departure board"}
+{"id": "845", "raw": "Sign and yellow signs", "input_tokens": 85, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Sign and yellow signs"}
+{"id": "443", "raw": "Patricia Kaas Piaf poster", "input_tokens": 60, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Patricia Kaas Piaf poster"}
+{"id": "673", "raw": "Modern double-door system", "input_tokens": 113, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Modern double-door system"}
+{"id": "31", "raw": "Dark classic city bicycle", "input_tokens": 92, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Dark classic city bicycle"}
+{"id": "680", "raw": "License plate 552-H2", "input_tokens": 60, "output_tokens": 9, "reasoning_tokens": 0, "phrase": "License plate 552-H2"}
+{"id": "383", "raw": "Half-mast flag", "input_tokens": 56, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Half-mast flag"}
+{"id": "254", "raw": "Rightmost palm tree", "input_tokens": 54, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Rightmost palm tree"}
+{"id": "17", "raw": "Historical poster on wall", "input_tokens": 104, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Historical poster on wall"}
+{"id": "24", "raw": "Walking person with bag", "input_tokens": 88, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Walking person with bag"}
+{"id": "355", "raw": "Person in dark top", "input_tokens": 54, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Person in dark top"}
+{"id": "683", "raw": "\"HADA\" t-shirt wearer", "input_tokens": 83, "output_tokens": 8, "reasoning_tokens": 0, "phrase": "HADA\" t-shirt wearer"}
+{"id": "378", "raw": "Rue Saint-Paul street sign", "input_tokens": 61, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Rue Saint-Paul street sign"}
+{"id": "888", "raw": "Shutter, open shutters, street, people", "input_tokens": 91, "output_tokens": 9, "reasoning_tokens": 0, "phrase": "Shutter, open shutters, street, people"}
+{"id": "773", "raw": "Eighth pillar from left", "input_tokens": 62, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Eighth pillar from left"}
+{"id": "568", "raw": "Hotel building with balcony", "input_tokens": 134, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Hotel building with balcony"}
+{"id": "460", "raw": "Seated person facing away", "input_tokens": 61, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Seated person facing away"}
+{"id": "19", "raw": "Golden-brown spiral pastry", "input_tokens": 99, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Golden-brown spiral pastry"}
+{"id": "162", "raw": "Amber liquid vial.", "input_tokens": 129, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Amber liquid vial"}
+{"id": "16", "raw": "Silver sedan with taillights", "input_tokens": 91, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Silver sedan with taillights"}
+{"id": "904", "raw": "Traffic light, signs, person", "input_tokens": 96, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Traffic light, signs, person"}
+{"id": "308", "raw": "Leftmost basket", "input_tokens": 53, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Leftmost basket"}
+{"id": "1003", "raw": "Japanese coins, notebook, book", "input_tokens": 164, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Japanese coins, notebook, book"}
+{"id": "495", "raw": "Black crate on stall", "input_tokens": 72, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Black crate on stall"}
+{"id": "325", "raw": "Rightmost lantern", "input_tokens": 55, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Rightmost lantern"}
+{"id": "73", "raw": "Palm tree with paper", "input_tokens": 104, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Palm tree with paper"}
+{"id": "75", "raw": "Aged wooden river boat with items", "input_tokens": 103, "output_tokens": 7, "reasoning_tokens": 0, "phrase": "Aged wooden river boat with items"}
+{"id": "515", "raw": "Clapping girl, embroidered sleeves", "input_tokens": 129, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Clapping girl, embroidered sleeves"}
+{"id": "835", "raw": "Third row, first hole", "input_tokens": 94, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Third row, first hole"}
+{"id": "966", "raw": "Tree, building, road, vehicles, lamp post", "input_tokens": 145, "output_tokens": 10, "reasoning_tokens": 0, "phrase": "Tree, building, road, vehicles, lamp post"}
+{"id": "577", "raw": "Seated woman with umbrella", "input_tokens": 75, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Seated woman with umbrella"}
+{"id": "918", "raw": "Buildings, tree", "input_tokens": 163, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Buildings, tree"}
+{"id": "999", "raw": "Green fruits in basket", "input_tokens": 119, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Green fruits in basket"}
+{"id": "283", "raw": "Leftmost car window", "input_tokens": 57, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Leftmost car window"}
+{"id": "574", "raw": "Granite pillar with carvings", "input_tokens": 104, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Granite pillar with carvings"}
+{"id": "456", "raw": "Person by wall", "input_tokens": 67, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Person by wall"}
+{"id": "703", "raw": "Green and white boat", "input_tokens": 134, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Green and white boat"}
+{"id": "639", "raw": "Striped rectangular pillow", "input_tokens": 76, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Striped rectangular pillow"}
+{"id": "466", "raw": "Bras de la Monnaie sign", "input_tokens": 67, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Bras de la Monnaie sign"}
+{"id": "658", "raw": "Mirar Asset skyscraper", "input_tokens": 130, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Mirar Asset skyscraper"}
+{"id": "911", "raw": "Building, court, complex, grass, trees", "input_tokens": 122, "output_tokens": 9, "reasoning_tokens": 0, "phrase": "Building, court, complex, grass, trees"}
+{"id": "731", "raw": "Three yellow liquid bottles", "input_tokens": 90, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Three yellow liquid bottles"}
+{"id": "27", "raw": "Engraved gravestone", "input_tokens": 116, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Engraved gravestone"}
+{"id": "249", "raw": "Last tree on left", "input_tokens": 60, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Last tree on left"}
+{"id": "292", "raw": "Leftmost chair", "input_tokens": 53, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Leftmost chair"}
+{"id": "477", "raw": "Motorcyclist in red helmet", "input_tokens": 70, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Motorcyclist in red helmet"}
+{"id": "265", "raw": "Bottom sedan", "input_tokens": 55, "output_tokens": 2, "reasoning_tokens": 0, "phrase": "Bottom sedan"}
+{"id": "823", "raw": "Four white sailboats", "input_tokens": 75, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Four white sailboats"}
+{"id": "247", "raw": "Rightmost palm tree", "input_tokens": 58, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Rightmost palm tree"}
+{"id": "914", "raw": "Cones, carpets, runner", "input_tokens": 136, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Cones, carpets, runner"}
+{"id": "228", "raw": "Rightmost seat", "input_tokens": 53, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Rightmost seat"}
+{"id": "700", "raw": "Cream compact utility vehicle", "input_tokens": 165, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Cream compact utility vehicle"}
+{"id": "655", "raw": "Coiled VGA cable blister pack", "input_tokens": 97, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Coiled VGA cable blister pack"}
+{"id": "881", "raw": "Letter B with reflections", "input_tokens": 111, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Letter B with reflections"}
+{"id": "294", "raw": "Rightmost orange traffic cone", "input_tokens": 55, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Rightmost orange traffic cone"}
+{"id": "22", "raw": "Reddish-brown mushroom cap", "input_tokens": 99, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Reddish-brown mushroom cap"}
+{"id": "210", "raw": "Bottom right window", "input_tokens": 64, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Bottom right window"}
+{"id": "89", "raw": "Ringed human hand", "input_tokens": 78, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Ringed human hand"}
+{"id": "661", "raw": "Red AUBICON Jeep Wrangler", "input_tokens": 126, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Red AUBICON Jeep Wrangler"}
+{"id": "148", "raw": "Lumpy red plastic bag", "input_tokens": 91, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Lumpy red plastic bag"}
+{"id": "485", "raw": "House number 15 plaque", "input_tokens": 56, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "House number 15 plaque"}
+{"id": "196", "raw": "License plate 55", "input_tokens": 56, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "License plate 55"}
+{"id": "682", "raw": "Lizaran dining chair", "input_tokens": 105, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Lizaran dining chair"}
+{"id": "922", "raw": "Cars and staircase", "input_tokens": 82, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Cars and staircase"}
+{"id": "134", "raw": "Seafoam green tile", "input_tokens": 77, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Seafoam green tile"}
+{"id": "524", "raw": "Japanese storefront sign", "input_tokens": 94, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Japanese storefront sign"}
+{"id": "715", "raw": "Red heart balloon", "input_tokens": 81, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Red heart balloon"}
+{"id": "67", "raw": "X-patterned door with handle", "input_tokens": 92, "output_tokens": 7, "reasoning_tokens": 0, "phrase": "X-patterned door with handle"}
+{"id": "494", "raw": "Person with green hood and bag", "input_tokens": 59, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Person with green hood and bag"}
+{"id": "865", "raw": "Police officer, car, and crowd", "input_tokens": 131, "output_tokens": 7, "reasoning_tokens": 0, "phrase": "Police officer, car, and crowd"}
+{"id": "497", "raw": "White \"Easy\" bucket", "input_tokens": 58, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "White \"Easy\" bucket"}
+{"id": "913", "raw": "Hands, lamp, bride, saree.", "input_tokens": 121, "output_tokens": 8, "reasoning_tokens": 0, "phrase": "Hands, lamp, bride, saree"}
+{"id": "519", "raw": "Appleton Estate barrel planter", "input_tokens": 127, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Appleton Estate barrel planter"}
+{"id": "811", "raw": "Light blue grid window", "input_tokens": 91, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Light blue grid window"}
+{"id": "625", "raw": "Man with microphone", "input_tokens": 106, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Man with microphone"}
+{"id": "962", "raw": "Gun on shoulder", "input_tokens": 84, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Gun on shoulder"}
+{"id": "537", "raw": "Right-arrow road sign", "input_tokens": 84, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Right-arrow road sign"}
+{"id": "604", "raw": "Man walking away", "input_tokens": 116, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Man walking away"}
+{"id": "358", "raw": "Yellow/orange van", "input_tokens": 49, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Yellow/orange van"}
+{"id": "726", "raw": "Sixth raw flatbread", "input_tokens": 68, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Sixth raw flatbread"}
+{"id": "489", "raw": "TR 4 sign", "input_tokens": 61, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "TR 4 sign"}
+{"id": "233", "raw": "First car from left", "input_tokens": 54, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "First car from left"}
+{"id": "109", "raw": "Artificial fabric rosebud", "input_tokens": 120, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Artificial fabric rosebud"}
+{"id": "935", "raw": "Watermelons, melons, truck, crate", "input_tokens": 120, "output_tokens": 9, "reasoning_tokens": 0, "phrase": "Watermelons, melons, truck, crate"}
+{"id": "412", "raw": "Red car and vehicles", "input_tokens": 61, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Red car and vehicles"}
+{"id": "291", "raw": "Leftmost car", "input_tokens": 55, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Leftmost car"}
+{"id": "181", "raw": "Boat with \"94\"", "input_tokens": 56, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Boat with \"94"}
+{"id": "587", "raw": "Traditional wooden boat with passengers", "input_tokens": 140, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Traditional wooden boat with passengers"}
+{"id": "842", "raw": "Red seats", "input_tokens": 93, "output_tokens": 2, "reasoning_tokens": 0, "phrase": "Red seats"}
+{"id": "405", "raw": "Building with iPhone 6 billboard", "input_tokens": 60, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Building with iPhone 6 billboard"}
+{"id": "391", "raw": "Person riding bicycle on pavement", "input_tokens": 58, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Person riding bicycle on pavement"}
+{"id": "165", "raw": "Person with \"400\" top", "input_tokens": 61, "output_tokens": 8, "reasoning_tokens": 0, "phrase": "Person with \"400\" top"}
+{"id": "449", "raw": "Person with red cap", "input_tokens": 57, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Person with red cap"}
+{"id": "850", "raw": "Blue flags, tall building", "input_tokens": 81, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Blue flags, tall building"}
+{"id": "209", "raw": "Colorful open umbrella", "input_tokens": 81, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Colorful open umbrella"}
+{"id": "401", "raw": "Orange life buoy on boat", "input_tokens": 82, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Orange life buoy on boat"}
+{"id": "649", "raw": "Amazon Prime box", "input_tokens": 101, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Amazon Prime box"}
+{"id": "473", "raw": "Metallic cross", "input_tokens": 58, "output_tokens": 2, "reasoning_tokens": 0, "phrase": "Metallic cross"}
+{"id": "149", "raw": "Yellow hard-shell suitcase", "input_tokens": 92, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Yellow hard-shell suitcase"}
+{"id": "964", "raw": "Balconies, lanterns, building, sky", "input_tokens": 146, "output_tokens": 9, "reasoning_tokens": 0, "phrase": "Balconies, lanterns, building, sky"}
+{"id": "70", "raw": "Timber-framed house with arched door", "input_tokens": 128, "output_tokens": 7, "reasoning_tokens": 0, "phrase": "Timber-framed house with arched door"}
+{"id": "255", "raw": "Rightmost person", "input_tokens": 53, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Rightmost person"}
+{"id": "37", "raw": "White bus rear view", "input_tokens": 111, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "White bus rear view"}
+{"id": "428", "raw": "Person on grass", "input_tokens": 68, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Person on grass"}
+{"id": "891", "raw": "Tree, stalls, bush, mountains", "input_tokens": 131, "output_tokens": 7, "reasoning_tokens": 0, "phrase": "Tree, stalls, bush, mountains"}
+{"id": "566", "raw": "Green metal slatted chair", "input_tokens": 103, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Green metal slatted chair"}
+{"id": "318", "raw": "Leftmost car", "input_tokens": 53, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Leftmost car"}
+{"id": "681", "raw": "SpongeBob arcade display", "input_tokens": 99, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "SpongeBob arcade display"}
+{"id": "774", "raw": "Blue rectangular table", "input_tokens": 84, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Blue rectangular table"}
+{"id": "322", "raw": "Leftmost plane", "input_tokens": 53, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Leftmost plane"}
+{"id": "727", "raw": "Engraved metal plaque", "input_tokens": 73, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Engraved metal plaque"}
+{"id": "948", "raw": "Cathedral domes and tower", "input_tokens": 124, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Cathedral domes and tower"}
+{"id": "954", "raw": "Hot air balloons, tree", "input_tokens": 101, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Hot air balloons, tree"}
+{"id": "158", "raw": "Labeled cardboard box", "input_tokens": 62, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Labeled cardboard box"}
+{"id": "1004", "raw": "Garden bush, building, path", "input_tokens": 153, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Garden bush, building, path"}
+{"id": "95", "raw": "Green plastic stool", "input_tokens": 92, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Green plastic stool"}
+{"id": "348", "raw": "Rightmost car", "input_tokens": 55, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Rightmost car"}
+{"id": "487", "raw": "AGRO plastic bottle", "input_tokens": 62, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "AGRO plastic bottle"}
+{"id": "175", "raw": "Building with \"RAUMEN\" text", "input_tokens": 58, "output_tokens": 8, "reasoning_tokens": 0, "phrase": "Building with \"RAUMEN\" text"}
+{"id": "341", "raw": "First car from left", "input_tokens": 52, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "First car from left"}
+{"id": "808", "raw": "Honey jar with flower lid", "input_tokens": 82, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Honey jar with flower lid"}
+{"id": "186", "raw": "Tire with text", "input_tokens": 69, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Tire with text"}
+{"id": "925", "raw": "Tool near millstone and gear", "input_tokens": 112, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Tool near millstone and gear"}
+{"id": "263", "raw": "First blue umbrella", "input_tokens": 59, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "First blue umbrella"}
+{"id": "411", "raw": "Man in plaid shirt", "input_tokens": 63, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Man in plaid shirt"}
+{"id": "257", "raw": "First person from left", "input_tokens": 55, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "First person from left"}
+{"id": "815", "raw": "Fourth game tile", "input_tokens": 78, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Fourth game tile"}
+{"id": "316", "raw": "Rightmost dark chair", "input_tokens": 59, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Rightmost dark chair"}
+{"id": "251", "raw": "Bottom lantern", "input_tokens": 53, "output_tokens": 2, "reasoning_tokens": 0, "phrase": "Bottom lantern"}
+{"id": "947", "raw": "Mosaic figure with windows", "input_tokens": 111, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Mosaic figure with windows"}
+{"id": "600", "raw": "Female runner with bib and braces", "input_tokens": 129, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Female runner with bib and braces"}
+{"id": "506", "raw": "Firefighter helmet with gas mask", "input_tokens": 138, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Firefighter helmet with gas mask"}
+{"id": "78", "raw": "Metal pillar with plate", "input_tokens": 80, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Metal pillar with plate"}
+{"id": "240", "raw": "Leftmost person", "input_tokens": 53, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Leftmost person"}
+{"id": "760", "raw": "Third wooden arrow sign", "input_tokens": 65, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Third wooden arrow sign"}
+{"id": "376", "raw": "People in jackets", "input_tokens": 62, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "People in jackets"}
+{"id": "214", "raw": "Leftmost blue and white flag", "input_tokens": 67, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Leftmost blue and white flag"}
+{"id": "549", "raw": "No right turn sign", "input_tokens": 116, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "No right turn sign"}
+{"id": "418", "raw": "Bicyclist on bridge", "input_tokens": 65, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Bicyclist on bridge"}
+{"id": "889", "raw": "Horses, riders, lamppost, building", "input_tokens": 139, "output_tokens": 10, "reasoning_tokens": 0, "phrase": "Horses, riders, lamppost, building"}
+{"id": "270", "raw": "Leftmost person", "input_tokens": 55, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Leftmost person"}
+{"id": "13", "raw": "Sauced noodle mound", "input_tokens": 134, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Sauced noodle mound"}
+{"id": "492", "raw": "Person holding camera", "input_tokens": 58, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Person holding camera"}
+{"id": "161", "raw": "\"London\" clothing", "input_tokens": 64, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "London\" clothing"}
+{"id": "392", "raw": "Person with red backpack", "input_tokens": 55, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Person with red backpack"}
+{"id": "216", "raw": "Weathered stone spire", "input_tokens": 88, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Weathered stone spire"}
+{"id": "207", "raw": "Rightmost white balloon", "input_tokens": 71, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Rightmost white balloon"}
+{"id": "606", "raw": "Man with camera", "input_tokens": 106, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Man with camera"}
+{"id": "685", "raw": "Black inner tube with markings", "input_tokens": 113, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Black inner tube with markings"}
+{"id": "112", "raw": "Weathered double-sash window", "input_tokens": 95, "output_tokens": 7, "reasoning_tokens": 0, "phrase": "Weathered double-sash window"}
+{"id": "507", "raw": "Striding man in cap", "input_tokens": 89, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Striding man in cap"}
+{"id": "18", "raw": "Moldy hut with wooden door", "input_tokens": 170, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Moldy hut with wooden door"}
+{"id": "665", "raw": "Audi SUV with license plate", "input_tokens": 87, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Audi SUV with license plate"}
+{"id": "523", "raw": "Red promotional banner", "input_tokens": 115, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Red promotional banner"}
+{"id": "157", "raw": "Box with \"2461\"", "input_tokens": 63, "output_tokens": 8, "reasoning_tokens": 0, "phrase": "Box with \"2461"}
+{"id": "205", "raw": "Leftmost woven chair", "input_tokens": 84, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Leftmost woven chair"}
+{"id": "335", "raw": "Rightmost dark chair", "input_tokens": 59, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Rightmost dark chair"}
+{"id": "458", "raw": "Pedestrian crossing sign", "input_tokens": 58, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Pedestrian crossing sign"}
+{"id": "223", "raw": "Bottom modern outdoor chair", "input_tokens": 55, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Bottom modern outdoor chair"}
+{"id": "933", "raw": "Cars in parking lot", "input_tokens": 88, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Cars in parking lot"}
+{"id": "578", "raw": "Modern gray sedan", "input_tokens": 110, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Modern gray sedan"}
+{"id": "521", "raw": "White Toyota Prius", "input_tokens": 98, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "White Toyota Prius"}
+{"id": "362", "raw": "Smoking urban chimney", "input_tokens": 65, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Smoking urban chimney"}
+{"id": "900", "raw": "Madame Coco light fixture", "input_tokens": 147, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Madame Coco light fixture"}
+{"id": "510", "raw": "Rowing woman", "input_tokens": 104, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Rowing woman"}
+{"id": "571", "raw": "Stone tower with chimney", "input_tokens": 100, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Stone tower with chimney"}
+{"id": "924", "raw": "Lakeside boathouse village", "input_tokens": 137, "output_tokens": 7, "reasoning_tokens": 0, "phrase": "Lakeside boathouse village"}
+{"id": "407", "raw": "Person bending on grass", "input_tokens": 57, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Person bending on grass"}
+{"id": "824", "raw": "Open red-shuttered window", "input_tokens": 75, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Open red-shuttered window"}
+{"id": "4", "raw": "Middle-aged man in blue shirt", "input_tokens": 114, "output_tokens": 7, "reasoning_tokens": 0, "phrase": "Middle-aged man in blue shirt"}
+{"id": "94", "raw": "Bent arm with smartwatch", "input_tokens": 79, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Bent arm with smartwatch"}
+{"id": "560", "raw": "Tourist in puffer jacket", "input_tokens": 86, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Tourist in puffer jacket"}
+{"id": "481", "raw": "Circular red-bordered traffic sign", "input_tokens": 58, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Circular red-bordered traffic sign"}
+{"id": "499", "raw": "Arched carved wooden window", "input_tokens": 59, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Arched carved wooden window"}
+{"id": "323", "raw": "Rightmost orange traffic cone", "input_tokens": 57, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Rightmost orange traffic cone"}
+{"id": "93", "raw": "Camouflage-clad man", "input_tokens": 106, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Camouflage-clad man"}
+{"id": "847", "raw": "Embossed gold Chinese characters", "input_tokens": 115, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Embossed gold Chinese characters"}
+{"id": "855", "raw": "Pillar, banner, colonnade, dome", "input_tokens": 116, "output_tokens": 9, "reasoning_tokens": 0, "phrase": "Pillar, banner, colonnade, dome"}
+{"id": "763", "raw": "Pole on curb", "input_tokens": 72, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Pole on curb"}
+{"id": "389", "raw": "50 km/h speed limit sign", "input_tokens": 61, "output_tokens": 8, "reasoning_tokens": 0, "phrase": "50 km/h speed limit sign"}
+{"id": "397", "raw": "Red scooter with helmet", "input_tokens": 64, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Red scooter with helmet"}
+{"id": "564", "raw": "White Honda HR-V", "input_tokens": 115, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "White Honda HR-V"}
+{"id": "32", "raw": "Two-toned wooden rabbit puzzle", "input_tokens": 125, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Two-toned wooden rabbit puzzle"}
+{"id": "386", "raw": "White sign with 54", "input_tokens": 55, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "White sign with 54"}
+{"id": "364", "raw": "30 speed limit sign", "input_tokens": 59, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "30 speed limit sign"}
+{"id": "667", "raw": "Running muddy water buffalo", "input_tokens": 114, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Running muddy water buffalo"}
+{"id": "453", "raw": "Person with backpack", "input_tokens": 62, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Person with backpack"}
+{"id": "440", "raw": "Metallic cross on structure", "input_tokens": 63, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Metallic cross on structure"}
+{"id": "640", "raw": "Man holding smartphone", "input_tokens": 100, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Man holding smartphone"}
+{"id": "633", "raw": "Peach house, red door", "input_tokens": 127, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Peach house, red door"}
+{"id": "227", "raw": "Bottom-row leftmost bottle", "input_tokens": 57, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Bottom-row leftmost bottle"}
+{"id": "369", "raw": "Person with camera", "input_tokens": 60, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Person with camera"}
+{"id": "642", "raw": "Monk with offering", "input_tokens": 109, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Monk with offering"}
+{"id": "416", "raw": "Woman with bag", "input_tokens": 63, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Woman with bag"}
+{"id": "452", "raw": "Blue and white tram 2", "input_tokens": 61, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Blue and white tram 2"}
+{"id": "81", "raw": "Red-nailed cupped hand.", "input_tokens": 100, "output_tokens": 8, "reasoning_tokens": 0, "phrase": "Red-nailed cupped hand"}
+{"id": "831", "raw": "Peeled orange on box", "input_tokens": 67, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Peeled orange on box"}
+{"id": "820", "raw": "Damaged clay tablet", "input_tokens": 75, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Damaged clay tablet"}
+{"id": "867", "raw": "Robe, person, steps, writing", "input_tokens": 130, "output_tokens": 8, "reasoning_tokens": 0, "phrase": "Robe, person, steps, writing"}
+{"id": "370", "raw": "Person in pink dress", "input_tokens": 59, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Person in pink dress"}
+{"id": "311", "raw": "Leftmost white chair", "input_tokens": 57, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Leftmost white chair"}
+{"id": "450", "raw": "Rooftop AC unit", "input_tokens": 59, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Rooftop AC unit"}
+{"id": "52", "raw": "House with complex roof", "input_tokens": 116, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "House with complex roof"}
+{"id": "917", "raw": "Bush, path, hedge, building, tree", "input_tokens": 120, "output_tokens": 9, "reasoning_tokens": 0, "phrase": "Bush, path, hedge, building, tree"}
+{"id": "342", "raw": "Rightmost tusk", "input_tokens": 54, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Rightmost tusk"}
+{"id": "540", "raw": "Olympic 470 NZL sail", "input_tokens": 152, "output_tokens": 8, "reasoning_tokens": 0, "phrase": "Olympic 470 NZL sail"}
+{"id": "267", "raw": "Bottom car", "input_tokens": 55, "output_tokens": 2, "reasoning_tokens": 0, "phrase": "Bottom car"}
+{"id": "721", "raw": "High-heeled pump collection", "input_tokens": 98, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "High-heeled pump collection"}
+{"id": "106", "raw": "Open red door panel", "input_tokens": 104, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Open red door panel"}
+{"id": "122", "raw": "Burning cream candle", "input_tokens": 102, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Burning cream candle"}
+{"id": "396", "raw": "Person on rocks by water", "input_tokens": 71, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Person on rocks by water"}
+{"id": "997", "raw": "Skyscrapers, classical building, tram", "input_tokens": 130, "output_tokens": 7, "reasoning_tokens": 0, "phrase": "Skyscrapers, classical building, tram"}
+{"id": "533", "raw": "Dark blue station wagon", "input_tokens": 112, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Dark blue station wagon"}
+{"id": "730", "raw": "Pink window box flowers", "input_tokens": 89, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Pink window box flowers"}
+{"id": "384", "raw": "Waving striped flag near water", "input_tokens": 59, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Waving striped flag near water"}
+{"id": "105", "raw": "Vertical red-smoking jet", "input_tokens": 95, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Vertical red-smoking jet"}
+{"id": "266", "raw": "Rightmost person", "input_tokens": 53, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Rightmost person"}
+{"id": "347", "raw": "First boat from left", "input_tokens": 55, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "First boat from left"}
+{"id": "190", "raw": "Car with license plate", "input_tokens": 60, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Car with license plate"}
+{"id": "868", "raw": "Hand, balcony, fire alarm", "input_tokens": 97, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Hand, balcony, fire alarm"}
+{"id": "854", "raw": "Tree reflection on building", "input_tokens": 70, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Tree reflection on building"}
+{"id": "39", "raw": "Blue-rimmed woven basket with cloth", "input_tokens": 96, "output_tokens": 8, "reasoning_tokens": 0, "phrase": "Blue-rimmed woven basket with cloth"}
+{"id": "339", "raw": "Closest car", "input_tokens": 55, "output_tokens": 2, "reasoning_tokens": 0, "phrase": "Closest car"}
+{"id": "188", "raw": "Car with license plate 65423", "input_tokens": 63, "output_tokens": 10, "reasoning_tokens": 0, "phrase": "Car with license plate 65423"}
+{"id": "403", "raw": "Perched bird", "input_tokens": 69, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Perched bird"}
+{"id": "525", "raw": "CIMB BANK skyscraper", "input_tokens": 107, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "CIMB BANK skyscraper"}
+{"id": "189", "raw": "Car with license plate 8393", "input_tokens": 59, "output_tokens": 9, "reasoning_tokens": 0, "phrase": "Car with license plate 8393"}
+{"id": "812", "raw": "Brown padded chair", "input_tokens": 80, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Brown padded chair"}
+{"id": "87", "raw": "Man with protest sign", "input_tokens": 84, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Man with protest sign"}
+{"id": "732", "raw": "Arched radial window pane", "input_tokens": 86, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Arched radial window pane"}
+{"id": "483", "raw": "Man carrying child", "input_tokens": 59, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Man carrying child"}
+{"id": "5", "raw": "Purple-haired cloaked statuette", "input_tokens": 91, "output_tokens": 7, "reasoning_tokens": 0, "phrase": "Purple-haired cloaked statuette"}
+{"id": "597", "raw": "Child's feet in pink flip-flops", "input_tokens": 74, "output_tokens": 9, "reasoning_tokens": 0, "phrase": "Child's feet in pink flip-flops"}
+{"id": "699", "raw": "White catamaran boat", "input_tokens": 83, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "White catamaran boat"}
+{"id": "958", "raw": "Building entrance with windows", "input_tokens": 137, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Building entrance with windows"}
+{"id": "442", "raw": "Dance event poster", "input_tokens": 60, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Dance event poster"}
+{"id": "898", "raw": "Ground support equipment wheel", "input_tokens": 121, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Ground support equipment wheel"}
+{"id": "861", "raw": "Oranges, leaves, card, ribbon, envelope", "input_tokens": 140, "output_tokens": 10, "reasoning_tokens": 0, "phrase": "Oranges, leaves, card, ribbon, envelope"}
+{"id": "385", "raw": "ELLIOTTS business sign", "input_tokens": 69, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "ELLIOTTS business sign"}
+{"id": "332", "raw": "Rightmost basket", "input_tokens": 53, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Rightmost basket"}
+{"id": "790", "raw": "Fourth fluted pillar", "input_tokens": 89, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Fourth fluted pillar"}
+{"id": "359", "raw": "White van with green stripe", "input_tokens": 54, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "White van with green stripe"}
+{"id": "590", "raw": "Person in protective suit", "input_tokens": 103, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Person in protective suit"}
+{"id": "504", "raw": "Layered top, striped bag", "input_tokens": 126, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Layered top, striped bag"}
+{"id": "967", "raw": "Shrub, pathway, tree, gazebo", "input_tokens": 132, "output_tokens": 8, "reasoning_tokens": 0, "phrase": "Shrub, pathway, tree, gazebo"}
+{"id": "375", "raw": "Vehicle with license plate FFD9272", "input_tokens": 66, "output_tokens": 10, "reasoning_tokens": 0, "phrase": "Vehicle with license plate FFD9272"}
+{"id": "878", "raw": "Small manhole cover hole", "input_tokens": 99, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Small manhole cover hole"}
+{"id": "114", "raw": "Gray upright suitcase", "input_tokens": 90, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Gray upright suitcase"}
+{"id": "170", "raw": "Erlenmeyer flask with granules", "input_tokens": 121, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Erlenmeyer flask with granules"}
+{"id": "851", "raw": "Weathered metal pillar", "input_tokens": 103, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Weathered metal pillar"}
+{"id": "123", "raw": "Textured crocodile with open mouth", "input_tokens": 121, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Textured crocodile with open mouth"}
+{"id": "301", "raw": "First car window", "input_tokens": 54, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "First car window"}
+{"id": "615", "raw": "Rainbow school sign", "input_tokens": 98, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Rainbow school sign"}
+{"id": "602", "raw": "Yellow and black taxi", "input_tokens": 139, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Yellow and black taxi"}
+{"id": "711", "raw": "Dog sled team", "input_tokens": 89, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Dog sled team"}
+{"id": "786", "raw": "Yellow slatted lounge chair", "input_tokens": 99, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Yellow slatted lounge chair"}
+{"id": "923", "raw": "Stacked crates and netted items", "input_tokens": 134, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Stacked crates and netted items"}
+{"id": "508", "raw": "Person on Segway", "input_tokens": 92, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Person on Segway"}
+{"id": "718", "raw": "Wooden barrels", "input_tokens": 88, "output_tokens": 2, "reasoning_tokens": 0, "phrase": "Wooden barrels"}
+{"id": "599", "raw": "Classic wooden park bench", "input_tokens": 110, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Classic wooden park bench"}
+{"id": "221", "raw": "Leftmost lounge chair", "input_tokens": 59, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Leftmost lounge chair"}
+{"id": "654", "raw": "White ambulance van", "input_tokens": 140, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "White ambulance van"}
+{"id": "111", "raw": "Sand-filled basket with hand", "input_tokens": 123, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Sand-filled basket with hand"}
+{"id": "475", "raw": "Man facing water", "input_tokens": 55, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Man facing water"}
+{"id": "484", "raw": "Girl and adult in crowd", "input_tokens": 60, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Girl and adult in crowd"}
+{"id": "329", "raw": "Rightmost boat", "input_tokens": 53, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Rightmost boat"}
+{"id": "279", "raw": "Rightmost car", "input_tokens": 55, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Rightmost car"}
+{"id": "277", "raw": "Bottom motorcycle", "input_tokens": 53, "output_tokens": 2, "reasoning_tokens": 0, "phrase": "Bottom motorcycle"}
+{"id": "349", "raw": "White drum (rightmost)", "input_tokens": 60, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "White drum (rightmost)"}
+{"id": "1002", "raw": "Mosque, tower, city buildings", "input_tokens": 123, "output_tokens": 7, "reasoning_tokens": 0, "phrase": "Mosque, tower, city buildings"}
+{"id": "187", "raw": "Blue Ferris wheel gondola 13", "input_tokens": 98, "output_tokens": 8, "reasoning_tokens": 0, "phrase": "Blue Ferris wheel gondola 13"}
+{"id": "65", "raw": "Tall flagged tower", "input_tokens": 82, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Tall flagged tower"}
+{"id": "979", "raw": "Trees, tower, roof, driveway, lawn", "input_tokens": 152, "output_tokens": 9, "reasoning_tokens": 0, "phrase": "Trees, tower, roof, driveway, lawn"}
+{"id": "611", "raw": "Motorboat with lifebuoy", "input_tokens": 111, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Motorboat with lifebuoy"}
+{"id": "583", "raw": "Modern wood-look door", "input_tokens": 115, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Modern wood-look door"}
+{"id": "953", "raw": "People, horse, fence, grass", "input_tokens": 135, "output_tokens": 7, "reasoning_tokens": 0, "phrase": "People, horse, fence, grass"}
+{"id": "69", "raw": "Door with logo", "input_tokens": 90, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Door with logo"}
+{"id": "410", "raw": "Red SUV with roof luggage", "input_tokens": 59, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Red SUV with roof luggage"}
+{"id": "689", "raw": "Repurposed cardboard sign", "input_tokens": 103, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Repurposed cardboard sign"}
+{"id": "637", "raw": "Flybe passenger plane", "input_tokens": 119, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Flybe passenger plane"}
+{"id": "177", "raw": "Motorcycle with \"3761\" plate", "input_tokens": 59, "output_tokens": 10, "reasoning_tokens": 0, "phrase": "Motorcycle with \"3761\" plate"}
+{"id": "736", "raw": "Third robed statue from right", "input_tokens": 75, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Third robed statue from right"}
+{"id": "987", "raw": "Green tile, letter \"d\"", "input_tokens": 90, "output_tokens": 7, "reasoning_tokens": 0, "phrase": "Green tile, letter \"d"}
+{"id": "117", "raw": "Translucent ice sculpture", "input_tokens": 82, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Translucent ice sculpture"}
+{"id": "586", "raw": "Glossy red convertible car", "input_tokens": 120, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Glossy red convertible car"}
+{"id": "372", "raw": "Shirtless man on balcony", "input_tokens": 58, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Shirtless man on balcony"}
+{"id": "10", "raw": "Blurry Mahjong tile", "input_tokens": 103, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Blurry Mahjong tile"}
+{"id": "628", "raw": "Open hand with ring", "input_tokens": 98, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Open hand with ring"}
+{"id": "955", "raw": "Windows and balcony", "input_tokens": 108, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Windows and balcony"}
+{"id": "669", "raw": "White bus with blue stripe", "input_tokens": 121, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "White bus with blue stripe"}
+{"id": "63", "raw": "Light blue double door", "input_tokens": 115, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Light blue double door"}
+{"id": "735", "raw": "Arched geometric window", "input_tokens": 89, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Arched geometric window"}
+{"id": "500", "raw": "Turning vehicle sign", "input_tokens": 55, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Turning vehicle sign"}
+{"id": "1", "raw": "Glass dome lamp", "input_tokens": 82, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Glass dome lamp"}
+{"id": "42", "raw": "Silver bearded figure", "input_tokens": 115, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Silver bearded figure"}
+{"id": "634", "raw": "jetBlue airplane on runway", "input_tokens": 85, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "jetBlue airplane on runway"}
+{"id": "529", "raw": "Waving white and red flag", "input_tokens": 91, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Waving white and red flag"}
+{"id": "167", "raw": "Vehicle with \"7269\" license plate", "input_tokens": 60, "output_tokens": 10, "reasoning_tokens": 0, "phrase": "Vehicle with \"7269\" license plate"}
+{"id": "809", "raw": "Fourth sandstone pillar", "input_tokens": 105, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Fourth sandstone pillar"}
+{"id": "821", "raw": "Second bottom central billboard", "input_tokens": 69, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Second bottom central billboard"}
+{"id": "76", "raw": "Soldier with communication device", "input_tokens": 117, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Soldier with communication device"}
+{"id": "313", "raw": "Leftmost car", "input_tokens": 53, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Leftmost car"}
+{"id": "296", "raw": "First car from left", "input_tokens": 55, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "First car from left"}
+{"id": "502", "raw": "Person in yellow jacket", "input_tokens": 62, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Person in yellow jacket"}
+{"id": "490", "raw": "Dome security camera", "input_tokens": 59, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Dome security camera"}
+{"id": "720", "raw": "Fluted stone pillar", "input_tokens": 72, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Fluted stone pillar"}
+{"id": "837", "raw": "Chinese character arrangement", "input_tokens": 85, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Chinese character arrangement"}
+{"id": "543", "raw": "Boy in red shirt and cap", "input_tokens": 113, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Boy in red shirt and cap"}
+{"id": "641", "raw": "Wooden hut with dark roof", "input_tokens": 105, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Wooden hut with dark roof"}
+{"id": "944", "raw": "Garden bush with greenhouse", "input_tokens": 120, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Garden bush with greenhouse"}
+{"id": "617", "raw": "Shiny dark blue Subaru Outback", "input_tokens": 81, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Shiny dark blue Subaru Outback"}
+{"id": "290", "raw": "Leftmost chair", "input_tokens": 53, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Leftmost chair"}
+{"id": "779", "raw": "Third teal gantry crane", "input_tokens": 85, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Third teal gantry crane"}
+{"id": "910", "raw": "Boats, PWC, Island, Speedboat", "input_tokens": 121, "output_tokens": 10, "reasoning_tokens": 0, "phrase": "Boats, PWC, Island, Speedboat"}
+{"id": "212", "raw": "Leftmost glowing lantern", "input_tokens": 69, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Leftmost glowing lantern"}
+{"id": "555", "raw": "Woman holding book", "input_tokens": 99, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Woman holding book"}
+{"id": "972", "raw": "Customers, employee, display case, counter", "input_tokens": 142, "output_tokens": 8, "reasoning_tokens": 0, "phrase": "Customers, employee, display case, counter"}
+{"id": "672", "raw": "White sedan with license plate", "input_tokens": 85, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "White sedan with license plate"}
+{"id": "317", "raw": "Orange traffic cone", "input_tokens": 60, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Orange traffic cone"}
+{"id": "57", "raw": "Overflowing industrial waste bin", "input_tokens": 103, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Overflowing industrial waste bin"}
+{"id": "791", "raw": "Stacked rectangular blocks", "input_tokens": 63, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Stacked rectangular blocks"}
+{"id": "535", "raw": "FDR Dr NORTH sign", "input_tokens": 106, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "FDR Dr NORTH sign"}
+{"id": "932", "raw": "Jugs, pots, beam, ceiling", "input_tokens": 147, "output_tokens": 8, "reasoning_tokens": 0, "phrase": "Jugs, pots, beam, ceiling"}
+{"id": "272", "raw": "First car from left", "input_tokens": 56, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "First car from left"}
+{"id": "15", "raw": "Person in pink shirt and jeans", "input_tokens": 75, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Person in pink shirt and jeans"}
+{"id": "432", "raw": "Person in blue hoodie", "input_tokens": 58, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Person in blue hoodie"}
+{"id": "503", "raw": "Person in white coat with bag", "input_tokens": 58, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Person in white coat with bag"}
+{"id": "828", "raw": "Motorboat and four boats", "input_tokens": 59, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Motorboat and four boats"}
+{"id": "621", "raw": "Woman in blue outfit", "input_tokens": 89, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Woman in blue outfit"}
+{"id": "137", "raw": "Yellow-orange tower crane", "input_tokens": 106, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Yellow-orange tower crane"}
+{"id": "702", "raw": "Olive green military transport aircraft", "input_tokens": 135, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Olive green military transport aircraft"}
+{"id": "287", "raw": "Closest car", "input_tokens": 65, "output_tokens": 2, "reasoning_tokens": 0, "phrase": "Closest car"}
+{"id": "451", "raw": "Red suitcase", "input_tokens": 63, "output_tokens": 2, "reasoning_tokens": 0, "phrase": "Red suitcase"}
+{"id": "528", "raw": "Porsche race car", "input_tokens": 185, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Porsche race car"}
+{"id": "300", "raw": "Rightmost drum", "input_tokens": 56, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Rightmost drum"}
+{"id": "752", "raw": "Second top right window", "input_tokens": 73, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Second top right window"}
+{"id": "622", "raw": "Cream hatchback car", "input_tokens": 105, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Cream hatchback car"}
+{"id": "943", "raw": "Rifle, soldier, tree, smoke, people", "input_tokens": 134, "output_tokens": 10, "reasoning_tokens": 0, "phrase": "Rifle, soldier, tree, smoke, people"}
+{"id": "195", "raw": "Sedan with license plate 789", "input_tokens": 58, "output_tokens": 9, "reasoning_tokens": 0, "phrase": "Sedan with license plate 789"}
+{"id": "34", "raw": "Golden rearing horse sculpture", "input_tokens": 97, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Golden rearing horse sculpture"}
+{"id": "286", "raw": "Bottommost small boat", "input_tokens": 54, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Bottommost small boat"}
+{"id": "314", "raw": "Rightmost spherical topiary", "input_tokens": 75, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Rightmost spherical topiary"}
+{"id": "970", "raw": "Tall white fountain", "input_tokens": 117, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Tall white fountain"}
+{"id": "547", "raw": "Parking garage with 'P' sign", "input_tokens": 109, "output_tokens": 7, "reasoning_tokens": 0, "phrase": "Parking garage with 'P' sign"}
+{"id": "333", "raw": "Leftmost bicycle", "input_tokens": 55, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Leftmost bicycle"}
+{"id": "182", "raw": "Padlock with \"2019\"", "input_tokens": 60, "output_tokens": 9, "reasoning_tokens": 0, "phrase": "Padlock with \"2019"}
+{"id": "49", "raw": "Rifle on stand", "input_tokens": 80, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Rifle on stand"}
+{"id": "518", "raw": "Schoolgirl uniform child", "input_tokens": 136, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Schoolgirl uniform child"}
+{"id": "102", "raw": "Yellow pom-pom chrysanthemum", "input_tokens": 89, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Yellow pom-pom chrysanthemum"}
+{"id": "687", "raw": "Engraved teal padlock", "input_tokens": 111, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Engraved teal padlock"}
+{"id": "651", "raw": "Person, jacket, jeans, bag, counter", "input_tokens": 114, "output_tokens": 9, "reasoning_tokens": 0, "phrase": "Person, jacket, jeans, bag, counter"}
+{"id": "41", "raw": "Football player in orange jersey", "input_tokens": 106, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Football player in orange jersey"}
+{"id": "553", "raw": "Gray toy cat figurine", "input_tokens": 109, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Gray toy cat figurine"}
+{"id": "366", "raw": "Mounted fire extinguisher", "input_tokens": 55, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Mounted fire extinguisher"}
+{"id": "534", "raw": "Teal patterned balloon", "input_tokens": 102, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Teal patterned balloon"}
+{"id": "275", "raw": "Rightmost front tire", "input_tokens": 67, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Rightmost front tire"}
+{"id": "675", "raw": "Illuminated \"SENIOSA MERIION\" sign", "input_tokens": 113, "output_tokens": 12, "reasoning_tokens": 0, "phrase": "Illuminated \"SENIOSA MERIION\" sign"}
+{"id": "832", "raw": "Sixth white wind turbine", "input_tokens": 71, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Sixth white wind turbine"}
+{"id": "303", "raw": "Rightmost car", "input_tokens": 56, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Rightmost car"}
+{"id": "113", "raw": "Ornate metal lamppost", "input_tokens": 121, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Ornate metal lamppost"}
+{"id": "749", "raw": "Orange canopy with logo", "input_tokens": 84, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Orange canopy with logo"}
+{"id": "908", "raw": "Car, van, sedan, road, trees", "input_tokens": 129, "output_tokens": 9, "reasoning_tokens": 0, "phrase": "Car, van, sedan, road, trees"}
+{"id": "437", "raw": "Pedestrian crossing sign", "input_tokens": 61, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Pedestrian crossing sign"}
+{"id": "491", "raw": "Wall-mounted light/sensor", "input_tokens": 87, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Wall-mounted light/sensor"}
+{"id": "526", "raw": "Boy in patterned shirt and camo cap", "input_tokens": 116, "output_tokens": 7, "reasoning_tokens": 0, "phrase": "Boy in patterned shirt and camo cap"}
+{"id": "141", "raw": "Corinthian pillar", "input_tokens": 67, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Corinthian pillar"}
+{"id": "706", "raw": "Buses in parking lot", "input_tokens": 94, "output_tokens": 5, "reasoning_tokens": 0, "phrase": "Buses in parking lot"}
+{"id": "548", "raw": "Yellow and blue volleyball", "input_tokens": 96, "output_tokens": 4, "reasoning_tokens": 0, "phrase": "Yellow and blue volleyball"}
+{"id": "609", "raw": "German rescue boat", "input_tokens": 131, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "German rescue boat"}
+{"id": "961", "raw": "Stayfree MAXI package display", "input_tokens": 128, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Stayfree MAXI package display"}
+{"id": "973", "raw": "Green carts, horses, trees", "input_tokens": 146, "output_tokens": 6, "reasoning_tokens": 0, "phrase": "Green carts, horses, trees"}
+{"id": "648", "raw": "Man holding pole", "input_tokens": 103, "output_tokens": 3, "reasoning_tokens": 0, "phrase": "Man holding pole"}

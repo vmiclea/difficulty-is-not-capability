@@ -1,0 +1,17 @@
+{
+  "vlm": "qwen3vl_8b",
+  "hf_id": "Qwen/Qwen3-VL-8B-Instruct",
+  "dataset": "oxford_pets",
+  "split": "test",
+  "mode": "top3-dinov2_vitb14@518-lp-s42",
+  "selection": "stratified:n=1000,seed=42,route_budget=0.0",
+  "n_selected": 1000,
+  "reasoning": "none",
+  "thinking": false,
+  "max_new_tokens": null,
+  "prompt_templates": [
+    "Which {task} is shown in {target}? Choose exactly one of the following options:\n{options}\nAnswer with the option name only.",
+    "The first {n} images are labelled reference examples:\n{lines}\nThe last image is the query.\n"
+  ],
+  "peak_vram_gb": 16.95
+}

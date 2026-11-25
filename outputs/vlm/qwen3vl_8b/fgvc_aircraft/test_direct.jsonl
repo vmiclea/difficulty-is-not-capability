@@ -1,0 +1,1000 @@
+{"id": "1514522.jpg", "label": 0, "pred": 0, "raw": "707-320", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1848, "output_tokens": 8, "latency_s": 2.9518}
+{"id": "1008575.jpg", "label": 0, "pred": 52, "raw": "DC-10", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 5, "latency_s": 0.3806}
+{"id": "1446335.jpg", "label": 0, "pred": 16, "raw": "767-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 8, "latency_s": 0.5833}
+{"id": "1345732.jpg", "label": 0, "pred": 16, "raw": "767-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1526, "output_tokens": 8, "latency_s": 0.5238}
+{"id": "0809560.jpg", "label": 0, "pred": 55, "raw": "DC-8", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 4, "latency_s": 0.3282}
+{"id": "0574359.jpg", "label": 0, "pred": 55, "raw": "DC-8", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 4, "latency_s": 0.3259}
+{"id": "0725155.jpg", "label": 0, "pred": 55, "raw": "DC-8", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1810, "output_tokens": 4, "latency_s": 0.3822}
+{"id": "1338874.jpg", "label": 0, "pred": 0, "raw": "707-320", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5209}
+{"id": "0789828.jpg", "label": 0, "pred": 0, "raw": "707-320", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5216}
+{"id": "2127935.jpg", "label": 0, "pred": 0, "raw": "707-320", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 8, "latency_s": 0.5786}
+{"id": "1169900.jpg", "label": 1, "pred": 86, "raw": "MD-80", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 5, "latency_s": 0.4313}
+{"id": "0923507.jpg", "label": 1, "pred": 56, "raw": "DC-9-30", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 7, "latency_s": 0.4744}
+{"id": "1337431.jpg", "label": 1, "pred": 84, "raw": "L-1011", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 7, "latency_s": 0.5285}
+{"id": "1338360.jpg", "label": 1, "pred": 2, "raw": "737-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 8, "latency_s": 0.5767}
+{"id": "0218041.jpg", "label": 1, "pred": 56, "raw": "DC-9-30", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1462, "output_tokens": 7, "latency_s": 0.4717}
+{"id": "0699286.jpg", "label": 1, "pred": 11, "raw": "747-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5198}
+{"id": "1713236.jpg", "label": 1, "pred": 84, "raw": "L-1011", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 7, "latency_s": 0.472}
+{"id": "1047756.jpg", "label": 1, "pred": 56, "raw": "DC-9-30", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 7, "latency_s": 0.4708}
+{"id": "2021695.jpg", "label": 1, "pred": 52, "raw": "DC-10", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 5, "latency_s": 0.375}
+{"id": "0920409.jpg", "label": 1, "pred": 84, "raw": "L-1011", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 7, "latency_s": 0.4724}
+{"id": "0950275.jpg", "label": 2, "pred": 2, "raw": "737-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5197}
+{"id": "0225218.jpg", "label": 2, "pred": 2, "raw": "737-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1526, "output_tokens": 8, "latency_s": 0.5242}
+{"id": "1295799.jpg", "label": 2, "pred": 2, "raw": "737-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 8, "latency_s": 0.5749}
+{"id": "0713752.jpg", "label": 2, "pred": 3, "raw": "737-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 8, "latency_s": 0.5205}
+{"id": "1565290.jpg", "label": 2, "pred": 2, "raw": "737-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1638, "output_tokens": 8, "latency_s": 0.5417}
+{"id": "1471735.jpg", "label": 2, "pred": 3, "raw": "737-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 8, "latency_s": 0.5724}
+{"id": "1395798.jpg", "label": 2, "pred": 3, "raw": "737-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1902, "output_tokens": 8, "latency_s": 0.5875}
+{"id": "0880593.jpg", "label": 2, "pred": 2, "raw": "737-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 8, "latency_s": 0.523}
+{"id": "0198440.jpg", "label": 2, "pred": 2, "raw": "737-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1526, "output_tokens": 8, "latency_s": 0.5284}
+{"id": "1258401.jpg", "label": 2, "pred": 3, "raw": "737-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5246}
+{"id": "0357873.jpg", "label": 3, "pred": 3, "raw": "737-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1641, "output_tokens": 8, "latency_s": 0.5443}
+{"id": "0218033.jpg", "label": 3, "pred": 3, "raw": "737-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1526, "output_tokens": 8, "latency_s": 0.5213}
+{"id": "0133440.jpg", "label": 3, "pred": 3, "raw": "737-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1462, "output_tokens": 8, "latency_s": 0.5146}
+{"id": "0953559.jpg", "label": 3, "pred": 3, "raw": "737-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5242}
+{"id": "0545210.jpg", "label": 3, "pred": 3, "raw": "737-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5187}
+{"id": "1043473.jpg", "label": 3, "pred": 3, "raw": "737-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5253}
+{"id": "0894189.jpg", "label": 3, "pred": 3, "raw": "737-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 8, "latency_s": 0.5244}
+{"id": "0447745.jpg", "label": 3, "pred": 3, "raw": "737-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 8, "latency_s": 0.5167}
+{"id": "1456004.jpg", "label": 3, "pred": 3, "raw": "737-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 8, "latency_s": 0.5706}
+{"id": "1446516.jpg", "label": 3, "pred": 8, "raw": "737-800", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1902, "output_tokens": 8, "latency_s": 0.586}
+{"id": "1483195.jpg", "label": 4, "pred": 4, "raw": "737-400", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 8, "latency_s": 0.5727}
+{"id": "2217839.jpg", "label": 4, "pred": 8, "raw": "737-800", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 8, "latency_s": 0.5725}
+{"id": "0807961.jpg", "label": 4, "pred": 8, "raw": "737-800", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 8, "latency_s": 0.5236}
+{"id": "0682201.jpg", "label": 4, "pred": 4, "raw": "737-400", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1902, "output_tokens": 8, "latency_s": 0.5884}
+{"id": "1163484.jpg", "label": 4, "pred": 3, "raw": "737-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 2472, "output_tokens": 8, "latency_s": 0.6737}
+{"id": "0063284.jpg", "label": 4, "pred": 3, "raw": "737-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1172, "output_tokens": 8, "latency_s": 0.4976}
+{"id": "1506226.jpg", "label": 4, "pred": 4, "raw": "737-400", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5193}
+{"id": "0176136.jpg", "label": 4, "pred": 3, "raw": "737-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5198}
+{"id": "0066410.jpg", "label": 4, "pred": 3, "raw": "737-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1197, "output_tokens": 8, "latency_s": 0.4922}
+{"id": "1696061.jpg", "label": 4, "pred": 3, "raw": "737-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5192}
+{"id": "1267074.jpg", "label": 5, "pred": 5, "raw": "737-500", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1902, "output_tokens": 8, "latency_s": 0.5878}
+{"id": "1736209.jpg", "label": 5, "pred": 3, "raw": "737-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5217}
+{"id": "0876440.jpg", "label": 5, "pred": 3, "raw": "737-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5198}
+{"id": "0522417.jpg", "label": 5, "pred": 3, "raw": "737-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1442, "output_tokens": 8, "latency_s": 0.5178}
+{"id": "0894188.jpg", "label": 5, "pred": 3, "raw": "737-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 8, "latency_s": 0.519}
+{"id": "0974734.jpg", "label": 5, "pred": 3, "raw": "737-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5202}
+{"id": "1358066.jpg", "label": 5, "pred": 8, "raw": "737-800", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5212}
+{"id": "1842045.jpg", "label": 5, "pred": 3, "raw": "737-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5204}
+{"id": "1376842.jpg", "label": 5, "pred": 8, "raw": "737-800", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5211}
+{"id": "1423426.jpg", "label": 5, "pred": 8, "raw": "737-800", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5236}
+{"id": "0755282.jpg", "label": 6, "pred": 3, "raw": "737-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5248}
+{"id": "0104601.jpg", "label": 6, "pred": 2, "raw": "737-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1197, "output_tokens": 8, "latency_s": 0.4918}
+{"id": "1650662.jpg", "label": 6, "pred": 8, "raw": "737-800", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 8, "latency_s": 0.5792}
+{"id": "1244625.jpg", "label": 6, "pred": 3, "raw": "737-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5252}
+{"id": "2031421.jpg", "label": 6, "pred": 3, "raw": "737-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 8, "latency_s": 0.5815}
+{"id": "0097578.jpg", "label": 6, "pred": 3, "raw": "737-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1197, "output_tokens": 8, "latency_s": 0.492}
+{"id": "1237650.jpg", "label": 6, "pred": 3, "raw": "737-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5276}
+{"id": "1361693.jpg", "label": 6, "pred": 8, "raw": "737-800", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5293}
+{"id": "1212753.jpg", "label": 6, "pred": 3, "raw": "737-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 2472, "output_tokens": 8, "latency_s": 0.6743}
+{"id": "1758619.jpg", "label": 6, "pred": 8, "raw": "737-800", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 8, "latency_s": 0.5828}
+{"id": "0225227.jpg", "label": 7, "pred": 3, "raw": "737-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5287}
+{"id": "1709124.jpg", "label": 7, "pred": 3, "raw": "737-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5242}
+{"id": "1143441.jpg", "label": 7, "pred": 8, "raw": "737-800", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5241}
+{"id": "2223909.jpg", "label": 7, "pred": 7, "raw": "737-700", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5221}
+{"id": "1192642.jpg", "label": 7, "pred": 3, "raw": "737-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 8, "latency_s": 0.525}
+{"id": "0336540.jpg", "label": 7, "pred": 7, "raw": "737-700", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5225}
+{"id": "1548400.jpg", "label": 7, "pred": 7, "raw": "737-700", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 2279, "output_tokens": 8, "latency_s": 0.6376}
+{"id": "2106086.jpg", "label": 7, "pred": 8, "raw": "737-800", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 8, "latency_s": 0.5762}
+{"id": "1510253.jpg", "label": 7, "pred": 8, "raw": "737-800", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.525}
+{"id": "1852007.jpg", "label": 7, "pred": 3, "raw": "737-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1902, "output_tokens": 8, "latency_s": 0.5883}
+{"id": "2229397.jpg", "label": 8, "pred": 8, "raw": "737-800", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1810, "output_tokens": 8, "latency_s": 0.5814}
+{"id": "0147057.jpg", "label": 8, "pred": 3, "raw": "737-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5208}
+{"id": "1931271.jpg", "label": 8, "pred": 8, "raw": "737-800", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.522}
+{"id": "1935750.jpg", "label": 8, "pred": 8, "raw": "737-800", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5184}
+{"id": "0074246.jpg", "label": 8, "pred": 3, "raw": "737-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1197, "output_tokens": 8, "latency_s": 0.4919}
+{"id": "1355815.jpg", "label": 8, "pred": 3, "raw": "737-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5228}
+{"id": "2236964.jpg", "label": 8, "pred": 8, "raw": "737-800", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5242}
+{"id": "1881962.jpg", "label": 8, "pred": 8, "raw": "737-800", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 2522, "output_tokens": 8, "latency_s": 0.6762}
+{"id": "1016570.jpg", "label": 8, "pred": 25, "raw": "A320", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 5, "latency_s": 0.3769}
+{"id": "0857549.jpg", "label": 8, "pred": 3, "raw": "737-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5212}
+{"id": "0987802.jpg", "label": 9, "pred": 3, "raw": "737-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 2069, "output_tokens": 8, "latency_s": 0.614}
+{"id": "0305545.jpg", "label": 9, "pred": 8, "raw": "737-800", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 8, "latency_s": 0.5218}
+{"id": "1879110.jpg", "label": 9, "pred": 9, "raw": "737-900", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1902, "output_tokens": 8, "latency_s": 0.5868}
+{"id": "0218852.jpg", "label": 9, "pred": 3, "raw": "737-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1462, "output_tokens": 8, "latency_s": 0.5203}
+{"id": "0701628.jpg", "label": 9, "pred": 8, "raw": "737-800", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5233}
+{"id": "2191957.jpg", "label": 9, "pred": 8, "raw": "737-800", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 8, "latency_s": 0.5795}
+{"id": "1577934.jpg", "label": 9, "pred": 9, "raw": "737-900", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5243}
+{"id": "1419049.jpg", "label": 9, "pred": 8, "raw": "737-800", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 8, "latency_s": 0.5752}
+{"id": "1529574.jpg", "label": 9, "pred": 3, "raw": "737-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1604, "output_tokens": 8, "latency_s": 0.5348}
+{"id": "1662032.jpg", "label": 9, "pred": 9, "raw": "737-900", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1902, "output_tokens": 8, "latency_s": 0.5831}
+{"id": "1626629.jpg", "label": 10, "pred": 13, "raw": "747-400", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5189}
+{"id": "1292533.jpg", "label": 10, "pred": 10, "raw": "747-100", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 8, "latency_s": 0.5701}
+{"id": "0188405.jpg", "label": 10, "pred": 10, "raw": "747-100", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1462, "output_tokens": 8, "latency_s": 0.5193}
+{"id": "0485231.jpg", "label": 10, "pred": 10, "raw": "747-100", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5266}
+{"id": "0980549.jpg", "label": 10, "pred": 13, "raw": "747-400", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 2069, "output_tokens": 8, "latency_s": 0.6145}
+{"id": "0901513.jpg", "label": 10, "pred": 10, "raw": "747-100", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 8, "latency_s": 0.5202}
+{"id": "0396525.jpg", "label": 10, "pred": 10, "raw": "747-100", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1696, "output_tokens": 8, "latency_s": 0.5749}
+{"id": "0783900.jpg", "label": 10, "pred": 10, "raw": "747-100", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5258}
+{"id": "2167150.jpg", "label": 10, "pred": 10, "raw": "747-100", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1604, "output_tokens": 8, "latency_s": 0.5397}
+{"id": "0104828.jpg", "label": 10, "pred": 10, "raw": "747-100", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1452, "output_tokens": 8, "latency_s": 0.5196}
+{"id": "0618964.jpg", "label": 11, "pred": 10, "raw": "747-100", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 8, "latency_s": 0.5216}
+{"id": "2226313.jpg", "label": 11, "pred": 10, "raw": "747-100", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 8, "latency_s": 0.5768}
+{"id": "0836147.jpg", "label": 11, "pred": 10, "raw": "747-100", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 8, "latency_s": 0.5234}
+{"id": "0812094.jpg", "label": 11, "pred": 10, "raw": "747-100", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 8, "latency_s": 0.5219}
+{"id": "1513616.jpg", "label": 11, "pred": 13, "raw": "747-400", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5268}
+{"id": "0702839.jpg", "label": 11, "pred": 10, "raw": "747-100", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 8, "latency_s": 0.5247}
+{"id": "1624193.jpg", "label": 11, "pred": 13, "raw": "747-400", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 8, "latency_s": 0.5778}
+{"id": "0964344.jpg", "label": 11, "pred": 13, "raw": "747-400", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5213}
+{"id": "0065286.jpg", "label": 11, "pred": 10, "raw": "747-100", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1222, "output_tokens": 8, "latency_s": 0.498}
+{"id": "1896036.jpg", "label": 11, "pred": 10, "raw": "747-100", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.525}
+{"id": "0183641.jpg", "label": 12, "pred": 10, "raw": "747-100", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1326, "output_tokens": 8, "latency_s": 0.5038}
+{"id": "1137626.jpg", "label": 12, "pred": 13, "raw": "747-400", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5252}
+{"id": "0727357.jpg", "label": 12, "pred": 13, "raw": "747-400", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5224}
+{"id": "0426810.jpg", "label": 12, "pred": 10, "raw": "747-100", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1504, "output_tokens": 8, "latency_s": 0.5239}
+{"id": "0693511.jpg", "label": 12, "pred": 13, "raw": "747-400", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1848, "output_tokens": 8, "latency_s": 0.5837}
+{"id": "1305520.jpg", "label": 12, "pred": 13, "raw": "747-400", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5236}
+{"id": "1864991.jpg", "label": 12, "pred": 13, "raw": "747-400", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5237}
+{"id": "0948344.jpg", "label": 12, "pred": 13, "raw": "747-400", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5276}
+{"id": "1124247.jpg", "label": 12, "pred": 13, "raw": "747-400", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1558, "output_tokens": 8, "latency_s": 0.5276}
+{"id": "0181726.jpg", "label": 12, "pred": 10, "raw": "747-100", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1462, "output_tokens": 8, "latency_s": 0.522}
+{"id": "1375148.jpg", "label": 13, "pred": 13, "raw": "747-400", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1548, "output_tokens": 8, "latency_s": 0.5347}
+{"id": "0946093.jpg", "label": 13, "pred": 13, "raw": "747-400", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5269}
+{"id": "1527503.jpg", "label": 13, "pred": 13, "raw": "747-400", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 2279, "output_tokens": 8, "latency_s": 0.6387}
+{"id": "0929568.jpg", "label": 13, "pred": 10, "raw": "747-100", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.524}
+{"id": "0688083.jpg", "label": 13, "pred": 13, "raw": "747-400", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 8, "latency_s": 0.524}
+{"id": "0989281.jpg", "label": 13, "pred": 10, "raw": "747-100", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5243}
+{"id": "1450008.jpg", "label": 13, "pred": 10, "raw": "747-100", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5241}
+{"id": "1650652.jpg", "label": 13, "pred": 13, "raw": "747-400", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 8, "latency_s": 0.5721}
+{"id": "2094829.jpg", "label": 13, "pred": 13, "raw": "747-400", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5161}
+{"id": "0967862.jpg", "label": 13, "pred": 13, "raw": "747-400", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 8, "latency_s": 0.5257}
+{"id": "1160955.jpg", "label": 14, "pred": 14, "raw": "757-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 2472, "output_tokens": 8, "latency_s": 0.6681}
+{"id": "1298901.jpg", "label": 14, "pred": 14, "raw": "757-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 8, "latency_s": 0.5206}
+{"id": "0075760.jpg", "label": 14, "pred": 16, "raw": "767-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1147, "output_tokens": 8, "latency_s": 0.4814}
+{"id": "0376937.jpg", "label": 14, "pred": 17, "raw": "767-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 8, "latency_s": 0.5746}
+{"id": "0749479.jpg", "label": 14, "pred": 8, "raw": "737-800", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 8, "latency_s": 0.5171}
+{"id": "0990829.jpg", "label": 14, "pred": 16, "raw": "767-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 2522, "output_tokens": 8, "latency_s": 0.6718}
+{"id": "0296937.jpg", "label": 14, "pred": 3, "raw": "737-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1526, "output_tokens": 8, "latency_s": 0.5222}
+{"id": "1815692.jpg", "label": 14, "pred": 14, "raw": "757-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5196}
+{"id": "0325676.jpg", "label": 14, "pred": 14, "raw": "757-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5193}
+{"id": "1200651.jpg", "label": 14, "pred": 25, "raw": "A320", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 5, "latency_s": 0.4254}
+{"id": "2137126.jpg", "label": 15, "pred": 26, "raw": "A321", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 5, "latency_s": 0.4266}
+{"id": "1375987.jpg", "label": 15, "pred": 17, "raw": "Boeing 767-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 11, "latency_s": 0.6652}
+{"id": "2140530.jpg", "label": 15, "pred": 16, "raw": "767-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1604, "output_tokens": 8, "latency_s": 0.5354}
+{"id": "1630526.jpg", "label": 15, "pred": 31, "raw": "A340-500", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 9, "latency_s": 0.5682}
+{"id": "0950442.jpg", "label": 15, "pred": 26, "raw": "A321", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 5, "latency_s": 0.3739}
+{"id": "1416312.jpg", "label": 15, "pred": 25, "raw": "A320", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 5, "latency_s": 0.3733}
+{"id": "0158891.jpg", "label": 15, "pred": 16, "raw": "767-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1411, "output_tokens": 8, "latency_s": 0.5123}
+{"id": "0386937.jpg", "label": 15, "pred": 17, "raw": "767-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1696, "output_tokens": 8, "latency_s": 0.5707}
+{"id": "2002363.jpg", "label": 15, "pred": 15, "raw": "757-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 8, "latency_s": 0.5717}
+{"id": "1245209.jpg", "label": 15, "pred": 16, "raw": "767-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1581, "output_tokens": 8, "latency_s": 0.5328}
+{"id": "0744907.jpg", "label": 16, "pred": 16, "raw": "767-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1614, "output_tokens": 8, "latency_s": 0.5336}
+{"id": "2026733.jpg", "label": 16, "pred": 17, "raw": "Boeing 767-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 11, "latency_s": 0.7181}
+{"id": "0147029.jpg", "label": 16, "pred": 16, "raw": "767-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5181}
+{"id": "0237109.jpg", "label": 16, "pred": 16, "raw": "767-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5211}
+{"id": "0907375.jpg", "label": 16, "pred": 16, "raw": "767-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 8, "latency_s": 0.5191}
+{"id": "0115066.jpg", "label": 16, "pred": 16, "raw": "767-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1222, "output_tokens": 8, "latency_s": 0.4907}
+{"id": "0063055.jpg", "label": 16, "pred": 21, "raw": "A300B4", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1172, "output_tokens": 7, "latency_s": 0.4453}
+{"id": "1355224.jpg", "label": 16, "pred": 17, "raw": "767-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 8, "latency_s": 0.5758}
+{"id": "1318171.jpg", "label": 16, "pred": 25, "raw": "A320", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 5, "latency_s": 0.3771}
+{"id": "0187247.jpg", "label": 16, "pred": 16, "raw": "767-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1326, "output_tokens": 8, "latency_s": 0.5054}
+{"id": "1876024.jpg", "label": 17, "pred": 17, "raw": "767-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5248}
+{"id": "1561406.jpg", "label": 17, "pred": 17, "raw": "767-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 2279, "output_tokens": 8, "latency_s": 0.6393}
+{"id": "2066993.jpg", "label": 17, "pred": 17, "raw": "767-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5301}
+{"id": "1634276.jpg", "label": 17, "pred": 17, "raw": "767-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5278}
+{"id": "0367941.jpg", "label": 17, "pred": 17, "raw": "767-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 8, "latency_s": 0.58}
+{"id": "1366758.jpg", "label": 17, "pred": 16, "raw": "Boeing 767-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 11, "latency_s": 0.7279}
+{"id": "0256997.jpg", "label": 17, "pred": 16, "raw": "767-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5228}
+{"id": "1146228.jpg", "label": 17, "pred": 16, "raw": "767-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 8, "latency_s": 0.5161}
+{"id": "1474094.jpg", "label": 17, "pred": 17, "raw": "Boeing 767-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 11, "latency_s": 0.7215}
+{"id": "1053316.jpg", "label": 17, "pred": 17, "raw": "767-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5201}
+{"id": "2243382.jpg", "label": 18, "pred": 16, "raw": "767-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 8, "latency_s": 0.5728}
+{"id": "0176131.jpg", "label": 18, "pred": 16, "raw": "767-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5293}
+{"id": "1232270.jpg", "label": 18, "pred": 16, "raw": "767-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1810, "output_tokens": 8, "latency_s": 0.5826}
+{"id": "1363578.jpg", "label": 18, "pred": 16, "raw": "767-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5257}
+{"id": "1906071.jpg", "label": 18, "pred": 16, "raw": "767-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5263}
+{"id": "2082475.jpg", "label": 18, "pred": 3, "raw": "737-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5249}
+{"id": "1635235.jpg", "label": 18, "pred": 17, "raw": "767-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5284}
+{"id": "1127995.jpg", "label": 18, "pred": 16, "raw": "767-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5256}
+{"id": "0867007.jpg", "label": 18, "pred": 16, "raw": "767-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5244}
+{"id": "2209439.jpg", "label": 18, "pred": 16, "raw": "767-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1810, "output_tokens": 8, "latency_s": 0.5752}
+{"id": "0174925.jpg", "label": 19, "pred": 16, "raw": "767-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5209}
+{"id": "2215391.jpg", "label": 19, "pred": 19, "raw": "777-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 8, "latency_s": 0.518}
+{"id": "0305715.jpg", "label": 19, "pred": 19, "raw": "777-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1563, "output_tokens": 8, "latency_s": 0.5303}
+{"id": "1325459.jpg", "label": 19, "pred": 16, "raw": "767-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5245}
+{"id": "1842168.jpg", "label": 19, "pred": 17, "raw": "767-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5242}
+{"id": "0136489.jpg", "label": 19, "pred": 16, "raw": "767-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1422, "output_tokens": 8, "latency_s": 0.518}
+{"id": "0846180.jpg", "label": 19, "pred": 17, "raw": "767-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 2172, "output_tokens": 8, "latency_s": 0.6255}
+{"id": "0445392.jpg", "label": 19, "pred": 19, "raw": "777-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 8, "latency_s": 0.5164}
+{"id": "1530788.jpg", "label": 19, "pred": 8, "raw": "737-800", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5273}
+{"id": "1376815.jpg", "label": 19, "pred": 17, "raw": "767-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 2098, "output_tokens": 8, "latency_s": 0.616}
+{"id": "0885092.jpg", "label": 20, "pred": 17, "raw": "767-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1526, "output_tokens": 8, "latency_s": 0.5192}
+{"id": "1418226.jpg", "label": 20, "pred": 17, "raw": "767-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1810, "output_tokens": 8, "latency_s": 0.5735}
+{"id": "1914684.jpg", "label": 20, "pred": 16, "raw": "767-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5176}
+{"id": "1700930.jpg", "label": 20, "pred": 19, "raw": "777-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 8, "latency_s": 0.572}
+{"id": "1630525.jpg", "label": 20, "pred": 19, "raw": "777-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 8, "latency_s": 0.5703}
+{"id": "2225263.jpg", "label": 20, "pred": 17, "raw": "767-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 8, "latency_s": 0.5699}
+{"id": "2026614.jpg", "label": 20, "pred": 17, "raw": "767-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 8, "latency_s": 0.5714}
+{"id": "1919891.jpg", "label": 20, "pred": 17, "raw": "767-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 8, "latency_s": 0.5709}
+{"id": "1760948.jpg", "label": 20, "pred": 17, "raw": "767-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5244}
+{"id": "2234645.jpg", "label": 20, "pred": 17, "raw": "767-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 8, "latency_s": 0.5765}
+{"id": "1135502.jpg", "label": 21, "pred": 21, "raw": "A300B4", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 7, "latency_s": 0.4738}
+{"id": "0434370.jpg", "label": 21, "pred": 21, "raw": "A300B4", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1734, "output_tokens": 7, "latency_s": 0.5246}
+{"id": "0203220.jpg", "label": 21, "pred": 21, "raw": "A300B4", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1526, "output_tokens": 7, "latency_s": 0.4774}
+{"id": "1511271.jpg", "label": 21, "pred": 21, "raw": "A300B4", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 7, "latency_s": 0.4746}
+{"id": "0064072.jpg", "label": 21, "pred": 21, "raw": "A300B4", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1197, "output_tokens": 7, "latency_s": 0.4457}
+{"id": "0066532.jpg", "label": 21, "pred": 21, "raw": "A300B4", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1222, "output_tokens": 7, "latency_s": 0.4446}
+{"id": "1429799.jpg", "label": 21, "pred": 27, "raw": "A330-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 9, "latency_s": 0.6232}
+{"id": "0487371.jpg", "label": 21, "pred": 21, "raw": "A300B4", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 7, "latency_s": 0.4735}
+{"id": "0063096.jpg", "label": 21, "pred": 21, "raw": "A300B4", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1172, "output_tokens": 7, "latency_s": 0.4479}
+{"id": "0187226.jpg", "label": 21, "pred": 21, "raw": "A300B4", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1326, "output_tokens": 7, "latency_s": 0.4536}
+{"id": "0383679.jpg", "label": 22, "pred": 16, "raw": "767-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1734, "output_tokens": 8, "latency_s": 0.5714}
+{"id": "0062719.jpg", "label": 22, "pred": 21, "raw": "A300B4", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1122, "output_tokens": 7, "latency_s": 0.4302}
+{"id": "0174858.jpg", "label": 22, "pred": 21, "raw": "A300B4", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1526, "output_tokens": 7, "latency_s": 0.4731}
+{"id": "1223291.jpg", "label": 22, "pred": 27, "raw": "A330-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 2472, "output_tokens": 9, "latency_s": 0.7166}
+{"id": "0123340.jpg", "label": 22, "pred": 22, "raw": "A310", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1504, "output_tokens": 5, "latency_s": 0.3745}
+{"id": "0525862.jpg", "label": 22, "pred": 21, "raw": "A300B4", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 7, "latency_s": 0.4724}
+{"id": "0201677.jpg", "label": 22, "pred": 21, "raw": "A300B4", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 7, "latency_s": 0.4719}
+{"id": "1200647.jpg", "label": 22, "pred": 22, "raw": "A310", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1686, "output_tokens": 5, "latency_s": 0.4167}
+{"id": "1195650.jpg", "label": 22, "pred": 27, "raw": "A330-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1810, "output_tokens": 9, "latency_s": 0.6296}
+{"id": "0903308.jpg", "label": 22, "pred": 21, "raw": "A300B4", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1526, "output_tokens": 7, "latency_s": 0.4774}
+{"id": "1535566.jpg", "label": 23, "pred": 25, "raw": "A320", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 5, "latency_s": 0.3754}
+{"id": "1707575.jpg", "label": 23, "pred": 24, "raw": "A319", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 5, "latency_s": 0.4263}
+{"id": "1882508.jpg", "label": 23, "pred": 22, "raw": "A310", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 5, "latency_s": 0.426}
+{"id": "1927186.jpg", "label": 23, "pred": 24, "raw": "A319", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 5, "latency_s": 0.4255}
+{"id": "0864663.jpg", "label": 23, "pred": 24, "raw": "A319", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 5, "latency_s": 0.3732}
+{"id": "2164953.jpg", "label": 23, "pred": 23, "raw": "A318", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 5, "latency_s": 0.4253}
+{"id": "1335573.jpg", "label": 23, "pred": 22, "raw": "A310", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 5, "latency_s": 0.3751}
+{"id": "1093247.jpg", "label": 23, "pred": 24, "raw": "A319", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1548, "output_tokens": 5, "latency_s": 0.3819}
+{"id": "1252026.jpg", "label": 23, "pred": 24, "raw": "A319", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 5, "latency_s": 0.3746}
+{"id": "1055149.jpg", "label": 23, "pred": 23, "raw": "A318", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1810, "output_tokens": 5, "latency_s": 0.4303}
+{"id": "1092270.jpg", "label": 24, "pred": 24, "raw": "A319", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 2439, "output_tokens": 5, "latency_s": 0.5241}
+{"id": "0701751.jpg", "label": 24, "pred": 24, "raw": "A319", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 5, "latency_s": 0.3776}
+{"id": "2183458.jpg", "label": 24, "pred": 24, "raw": "A319", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 5, "latency_s": 0.4295}
+{"id": "1691816.jpg", "label": 24, "pred": 22, "raw": "A310", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 5, "latency_s": 0.3753}
+{"id": "0649605.jpg", "label": 24, "pred": 25, "raw": "A320", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 2522, "output_tokens": 5, "latency_s": 0.5298}
+{"id": "0454592.jpg", "label": 24, "pred": 25, "raw": "A320", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 5, "latency_s": 0.3764}
+{"id": "1172324.jpg", "label": 24, "pred": 25, "raw": "A320", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1548, "output_tokens": 5, "latency_s": 0.3811}
+{"id": "1940832.jpg", "label": 24, "pred": 24, "raw": "A319", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 5, "latency_s": 0.379}
+{"id": "1838645.jpg", "label": 24, "pred": 24, "raw": "A319", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 5, "latency_s": 0.3783}
+{"id": "0959262.jpg", "label": 24, "pred": 25, "raw": "A320", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 5, "latency_s": 0.3774}
+{"id": "1109377.jpg", "label": 25, "pred": 25, "raw": "A320", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 5, "latency_s": 0.3792}
+{"id": "0412223.jpg", "label": 25, "pred": 24, "raw": "A319", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1797, "output_tokens": 5, "latency_s": 0.4338}
+{"id": "1739566.jpg", "label": 25, "pred": 25, "raw": "A320", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 5, "latency_s": 0.3761}
+{"id": "0067618.jpg", "label": 25, "pred": 21, "raw": "A300B4", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1197, "output_tokens": 7, "latency_s": 0.4446}
+{"id": "1139750.jpg", "label": 25, "pred": 25, "raw": "A320", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 5, "latency_s": 0.3771}
+{"id": "1885833.jpg", "label": 25, "pred": 25, "raw": "A320", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 5, "latency_s": 0.3765}
+{"id": "2186944.jpg", "label": 25, "pred": 8, "raw": "737-800", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5248}
+{"id": "2211026.jpg", "label": 25, "pred": 25, "raw": "A320", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 5, "latency_s": 0.3764}
+{"id": "1768872.jpg", "label": 25, "pred": 25, "raw": "A320", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 5, "latency_s": 0.3766}
+{"id": "1036863.jpg", "label": 25, "pred": 25, "raw": "A320", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 5, "latency_s": 0.3775}
+{"id": "0447769.jpg", "label": 26, "pred": 25, "raw": "A320", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 5, "latency_s": 0.3755}
+{"id": "1461862.jpg", "label": 26, "pred": 26, "raw": "A321", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 5, "latency_s": 0.3776}
+{"id": "0182727.jpg", "label": 26, "pred": 25, "raw": "A320", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1526, "output_tokens": 5, "latency_s": 0.3793}
+{"id": "1222601.jpg", "label": 26, "pred": 25, "raw": "A320", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 5, "latency_s": 0.3778}
+{"id": "1469738.jpg", "label": 26, "pred": 26, "raw": "A321", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 5, "latency_s": 0.378}
+{"id": "0740504.jpg", "label": 26, "pred": 26, "raw": "A321", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1558, "output_tokens": 5, "latency_s": 0.3832}
+{"id": "1129148.jpg", "label": 26, "pred": 26, "raw": "A321-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 2098, "output_tokens": 9, "latency_s": 0.6673}
+{"id": "1366856.jpg", "label": 26, "pred": 26, "raw": "A321", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 5, "latency_s": 0.4276}
+{"id": "0361611.jpg", "label": 26, "pred": 26, "raw": "A321", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 5, "latency_s": 0.4306}
+{"id": "1611219.jpg", "label": 26, "pred": 26, "raw": "A321", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 2279, "output_tokens": 5, "latency_s": 0.4896}
+{"id": "2175403.jpg", "label": 27, "pred": 27, "raw": "A330-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 9, "latency_s": 0.5686}
+{"id": "1856980.jpg", "label": 27, "pred": 27, "raw": "A330-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 9, "latency_s": 0.6212}
+{"id": "1459418.jpg", "label": 27, "pred": 17, "raw": "767-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1526, "output_tokens": 8, "latency_s": 0.5198}
+{"id": "1682813.jpg", "label": 27, "pred": 25, "raw": "A320", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 5, "latency_s": 0.3743}
+{"id": "1413316.jpg", "label": 27, "pred": 27, "raw": "A330-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 9, "latency_s": 0.5683}
+{"id": "1884889.jpg", "label": 27, "pred": 27, "raw": "A330-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1902, "output_tokens": 9, "latency_s": 0.6336}
+{"id": "1193361.jpg", "label": 27, "pred": 21, "raw": "A300B4", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 7, "latency_s": 0.4707}
+{"id": "1106412.jpg", "label": 27, "pred": 27, "raw": "A330-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 9, "latency_s": 0.568}
+{"id": "0350198.jpg", "label": 27, "pred": 21, "raw": "A300B4", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 7, "latency_s": 0.4683}
+{"id": "0067863.jpg", "label": 27, "pred": 27, "raw": "A330-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1272, "output_tokens": 9, "latency_s": 0.5408}
+{"id": "1966252.jpg", "label": 28, "pred": 27, "raw": "A330-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 9, "latency_s": 0.619}
+{"id": "0065291.jpg", "label": 28, "pred": 25, "raw": "A320", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1247, "output_tokens": 5, "latency_s": 0.3463}
+{"id": "1500991.jpg", "label": 28, "pred": 27, "raw": "A330-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 9, "latency_s": 0.5721}
+{"id": "1320344.jpg", "label": 28, "pred": 27, "raw": "A330-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 9, "latency_s": 0.5769}
+{"id": "1910575.jpg", "label": 28, "pred": 27, "raw": "A330-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 9, "latency_s": 0.574}
+{"id": "2120031.jpg", "label": 28, "pred": 27, "raw": "A330-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 9, "latency_s": 0.5743}
+{"id": "1427275.jpg", "label": 28, "pred": 27, "raw": "A330-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 9, "latency_s": 0.5748}
+{"id": "0819081.jpg", "label": 28, "pred": 27, "raw": "A330-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 2472, "output_tokens": 9, "latency_s": 0.7199}
+{"id": "2103081.jpg", "label": 28, "pred": 27, "raw": "A330-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 9, "latency_s": 0.575}
+{"id": "1037982.jpg", "label": 28, "pred": 27, "raw": "A330-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1526, "output_tokens": 9, "latency_s": 0.5738}
+{"id": "0719790.jpg", "label": 29, "pred": 29, "raw": "A340-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 9, "latency_s": 0.5712}
+{"id": "0862199.jpg", "label": 29, "pred": 29, "raw": "A340-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1942, "output_tokens": 9, "latency_s": 0.6534}
+{"id": "1054022.jpg", "label": 29, "pred": 21, "raw": "A300B4", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 7, "latency_s": 0.4767}
+{"id": "1764565.jpg", "label": 29, "pred": 27, "raw": "A330-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 2098, "output_tokens": 9, "latency_s": 0.6641}
+{"id": "1543509.jpg", "label": 29, "pred": 29, "raw": "A340-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1902, "output_tokens": 9, "latency_s": 0.6372}
+{"id": "0115074.jpg", "label": 29, "pred": 21, "raw": "A300B4", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1462, "output_tokens": 7, "latency_s": 0.4722}
+{"id": "0710667.jpg", "label": 29, "pred": 21, "raw": "A300B4", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 7, "latency_s": 0.4754}
+{"id": "0155576.jpg", "label": 29, "pred": 21, "raw": "A300B4", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1462, "output_tokens": 7, "latency_s": 0.4705}
+{"id": "0939501.jpg", "label": 29, "pred": 29, "raw": "A340-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 9, "latency_s": 0.573}
+{"id": "0143336.jpg", "label": 29, "pred": 21, "raw": "A300B4", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 7, "latency_s": 0.4776}
+{"id": "0558237.jpg", "label": 30, "pred": 21, "raw": "A300B4", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 7, "latency_s": 0.4769}
+{"id": "1718898.jpg", "label": 30, "pred": 21, "raw": "A300B4", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 7, "latency_s": 0.4791}
+{"id": "0906211.jpg", "label": 30, "pred": 31, "raw": "A340-500", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 9, "latency_s": 0.5732}
+{"id": "0447935.jpg", "label": 30, "pred": 29, "raw": "A340-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 9, "latency_s": 0.5756}
+{"id": "1094693.jpg", "label": 30, "pred": 29, "raw": "A340-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 9, "latency_s": 0.575}
+{"id": "1250249.jpg", "label": 30, "pred": 21, "raw": "A300B4", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 7, "latency_s": 0.4751}
+{"id": "0949944.jpg", "label": 30, "pred": 27, "raw": "A330-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1526, "output_tokens": 9, "latency_s": 0.5735}
+{"id": "1750520.jpg", "label": 30, "pred": 21, "raw": "A300B4", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 7, "latency_s": 0.4769}
+{"id": "1194421.jpg", "label": 30, "pred": 29, "raw": "A340-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 9, "latency_s": 0.575}
+{"id": "2170875.jpg", "label": 30, "pred": 27, "raw": "A330-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 9, "latency_s": 0.5748}
+{"id": "2054362.jpg", "label": 31, "pred": 30, "raw": "A340-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 9, "latency_s": 0.5794}
+{"id": "0727657.jpg", "label": 31, "pred": 27, "raw": "A330-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 9, "latency_s": 0.5743}
+{"id": "2084805.jpg", "label": 31, "pred": 29, "raw": "A340-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 9, "latency_s": 0.6329}
+{"id": "2047539.jpg", "label": 31, "pred": 27, "raw": "A330-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 9, "latency_s": 0.6286}
+{"id": "1469692.jpg", "label": 31, "pred": 27, "raw": "A330-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 9, "latency_s": 0.6294}
+{"id": "1308386.jpg", "label": 31, "pred": 31, "raw": "A340-500", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 9, "latency_s": 0.5734}
+{"id": "0633233.jpg", "label": 31, "pred": 30, "raw": "A340-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 9, "latency_s": 0.5765}
+{"id": "1110733.jpg", "label": 31, "pred": 8, "raw": "737-800", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5246}
+{"id": "0959085.jpg", "label": 31, "pred": 21, "raw": "A300B4", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1558, "output_tokens": 7, "latency_s": 0.4837}
+{"id": "1291233.jpg", "label": 31, "pred": 29, "raw": "A340-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 9, "latency_s": 0.5738}
+{"id": "1231196.jpg", "label": 32, "pred": 29, "raw": "A340-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 9, "latency_s": 0.5742}
+{"id": "1373275.jpg", "label": 32, "pred": 30, "raw": "A340-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 9, "latency_s": 0.5772}
+{"id": "0770351.jpg", "label": 32, "pred": 29, "raw": "A340-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1581, "output_tokens": 9, "latency_s": 0.5833}
+{"id": "2130085.jpg", "label": 32, "pred": 32, "raw": "A340-600", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 9, "latency_s": 0.6214}
+{"id": "1794927.jpg", "label": 32, "pred": 29, "raw": "A340-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 9, "latency_s": 0.62}
+{"id": "2212521.jpg", "label": 32, "pred": 30, "raw": "A340-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 9, "latency_s": 0.6211}
+{"id": "1260329.jpg", "label": 32, "pred": 27, "raw": "A330-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 9, "latency_s": 0.5676}
+{"id": "1820323.jpg", "label": 32, "pred": 32, "raw": "A340-600", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 9, "latency_s": 0.5666}
+{"id": "2040834.jpg", "label": 32, "pred": 30, "raw": "A340-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1604, "output_tokens": 9, "latency_s": 0.5843}
+{"id": "1573406.jpg", "label": 32, "pred": 32, "raw": "A340-600", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 2279, "output_tokens": 9, "latency_s": 0.6805}
+{"id": "1617066.jpg", "label": 33, "pred": 33, "raw": "A380", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 5, "latency_s": 0.4266}
+{"id": "1788036.jpg", "label": 33, "pred": 33, "raw": "A380", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 5, "latency_s": 0.3752}
+{"id": "1647304.jpg", "label": 33, "pred": 33, "raw": "A380", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 2279, "output_tokens": 5, "latency_s": 0.4877}
+{"id": "1195232.jpg", "label": 33, "pred": 32, "raw": "A340-600", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1526, "output_tokens": 9, "latency_s": 0.573}
+{"id": "2257341.jpg", "label": 33, "pred": 33, "raw": "A380", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 5, "latency_s": 0.4274}
+{"id": "1921950.jpg", "label": 33, "pred": 32, "raw": "A340-600", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1638, "output_tokens": 9, "latency_s": 0.5853}
+{"id": "2188600.jpg", "label": 33, "pred": 33, "raw": "A380", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 5, "latency_s": 0.3741}
+{"id": "1941845.jpg", "label": 33, "pred": 33, "raw": "A380", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1848, "output_tokens": 5, "latency_s": 0.4319}
+{"id": "2199048.jpg", "label": 33, "pred": 31, "raw": "A340-500", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1604, "output_tokens": 9, "latency_s": 0.5808}
+{"id": "2251118.jpg", "label": 33, "pred": 33, "raw": "A380", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 5, "latency_s": 0.376}
+{"id": "0523021.jpg", "label": 34, "pred": 35, "raw": "ATR-72", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 6, "latency_s": 0.4223}
+{"id": "0967960.jpg", "label": 34, "pred": 35, "raw": "ATR-72", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 6, "latency_s": 0.4204}
+{"id": "0114437.jpg", "label": 34, "pred": 34, "raw": "ATR-42", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1247, "output_tokens": 6, "latency_s": 0.3919}
+{"id": "1570251.jpg", "label": 34, "pred": 35, "raw": "ATR-72", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1902, "output_tokens": 6, "latency_s": 0.4864}
+{"id": "1459209.jpg", "label": 34, "pred": 35, "raw": "ATR-72", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 6, "latency_s": 0.4773}
+{"id": "0730742.jpg", "label": 34, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1558, "output_tokens": 11, "latency_s": 0.6747}
+{"id": "1023312.jpg", "label": 34, "pred": 35, "raw": "ATR-72", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 6, "latency_s": 0.4272}
+{"id": "0311117.jpg", "label": 34, "pred": 35, "raw": "ATR-72", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1558, "output_tokens": 6, "latency_s": 0.4311}
+{"id": "2176403.jpg", "label": 34, "pred": 34, "raw": "ATR-42", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 6, "latency_s": 0.4264}
+{"id": "0066977.jpg", "label": 34, "pred": 34, "raw": "ATR-42", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1222, "output_tokens": 6, "latency_s": 0.3967}
+{"id": "1842068.jpg", "label": 35, "pred": 35, "raw": "ATR-72", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 6, "latency_s": 0.4258}
+{"id": "0109458.jpg", "label": 35, "pred": 35, "raw": "ATR-72", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1247, "output_tokens": 6, "latency_s": 0.3993}
+{"id": "0921924.jpg", "label": 35, "pred": 35, "raw": "ATR-72", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 6, "latency_s": 0.4276}
+{"id": "1471166.jpg", "label": 35, "pred": 35, "raw": "ATR-72", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 6, "latency_s": 0.4245}
+{"id": "1901216.jpg", "label": 35, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 11, "latency_s": 0.7248}
+{"id": "1381988.jpg", "label": 35, "pred": 35, "raw": "ATR-72", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 2472, "output_tokens": 6, "latency_s": 0.5778}
+{"id": "2196365.jpg", "label": 35, "pred": 35, "raw": "ATR-72", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 6, "latency_s": 0.4752}
+{"id": "0931109.jpg", "label": 35, "pred": 35, "raw": "ATR-72", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 2279, "output_tokens": 6, "latency_s": 0.5374}
+{"id": "1323666.jpg", "label": 35, "pred": 35, "raw": "ATR-72", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 6, "latency_s": 0.4281}
+{"id": "1222169.jpg", "label": 35, "pred": 35, "raw": "ATR-72", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 6, "latency_s": 0.4241}
+{"id": "0737315.jpg", "label": 36, "pred": 36, "raw": "An-12", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 5, "latency_s": 0.3756}
+{"id": "0767799.jpg", "label": 36, "pred": 36, "raw": "An-12", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 5, "latency_s": 0.3768}
+{"id": "1691785.jpg", "label": 36, "pred": 36, "raw": "An-12", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 5, "latency_s": 0.377}
+{"id": "0894379.jpg", "label": 36, "pred": 42, "raw": "C-130", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 6, "latency_s": 0.4286}
+{"id": "0755283.jpg", "label": 36, "pred": 36, "raw": "An-12", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 5, "latency_s": 0.3755}
+{"id": "0918727.jpg", "label": 36, "pred": 36, "raw": "An-12", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 5, "latency_s": 0.3748}
+{"id": "0987259.jpg", "label": 36, "pred": 36, "raw": "An-12", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 5, "latency_s": 0.3739}
+{"id": "1639639.jpg", "label": 36, "pred": 36, "raw": "An-12", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 5, "latency_s": 0.4294}
+{"id": "0645934.jpg", "label": 36, "pred": 36, "raw": "An-12", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 5, "latency_s": 0.3775}
+{"id": "0814904.jpg", "label": 36, "pred": 36, "raw": "An-12", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 5, "latency_s": 0.3758}
+{"id": "0959053.jpg", "label": 37, "pred": 35, "raw": "ATR-72", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 6, "latency_s": 0.4278}
+{"id": "2004307.jpg", "label": 37, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 11, "latency_s": 0.6711}
+{"id": "1407338.jpg", "label": 37, "pred": 94, "raw": "Saab 340", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 7, "latency_s": 0.5288}
+{"id": "1746124.jpg", "label": 37, "pred": 29, "raw": "A340-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 9, "latency_s": 0.5744}
+{"id": "1782057.jpg", "label": 37, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 11, "latency_s": 0.6738}
+{"id": "1926379.jpg", "label": 37, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 11, "latency_s": 0.673}
+{"id": "0977327.jpg", "label": 37, "pred": 34, "raw": "ATR-42", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 6, "latency_s": 0.4249}
+{"id": "0418706.jpg", "label": 37, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1558, "output_tokens": 11, "latency_s": 0.6817}
+{"id": "0894325.jpg", "label": 37, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 11, "latency_s": 0.6728}
+{"id": "0967804.jpg", "label": 37, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 11, "latency_s": 0.6728}
+{"id": "1950528.jpg", "label": 38, "pred": 35, "raw": "ATR-72", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 6, "latency_s": 0.4817}
+{"id": "0963962.jpg", "label": 38, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 11, "latency_s": 0.6774}
+{"id": "0094398.jpg", "label": 38, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1222, "output_tokens": 11, "latency_s": 0.6426}
+{"id": "0586973.jpg", "label": 38, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1526, "output_tokens": 11, "latency_s": 0.6705}
+{"id": "0136185.jpg", "label": 38, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 11, "latency_s": 0.6713}
+{"id": "2147406.jpg", "label": 38, "pred": 35, "raw": "ATR-72", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 6, "latency_s": 0.4804}
+{"id": "0356192.jpg", "label": 38, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 11, "latency_s": 0.6734}
+{"id": "2107214.jpg", "label": 38, "pred": 35, "raw": "ATR-72", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 6, "latency_s": 0.425}
+{"id": "0814348.jpg", "label": 38, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1526, "output_tokens": 11, "latency_s": 0.6764}
+{"id": "0462061.jpg", "label": 38, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 11, "latency_s": 0.6723}
+{"id": "0683604.jpg", "label": 39, "pred": 74, "raw": "Falcon 2000", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 8, "latency_s": 0.575}
+{"id": "1158578.jpg", "label": 39, "pred": 75, "raw": "Falcon 900", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 7, "latency_s": 0.4729}
+{"id": "1025167.jpg", "label": 39, "pred": 51, "raw": "Challenger 600", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1462, "output_tokens": 8, "latency_s": 0.5234}
+{"id": "1272007.jpg", "label": 39, "pred": 51, "raw": "Challenger 600", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 2472, "output_tokens": 8, "latency_s": 0.6732}
+{"id": "1655409.jpg", "label": 39, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 11, "latency_s": 0.6747}
+{"id": "1784216.jpg", "label": 39, "pred": 51, "raw": "Challenger 600", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5272}
+{"id": "0753360.jpg", "label": 39, "pred": 51, "raw": "Challenger 600", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5284}
+{"id": "0697871.jpg", "label": 39, "pred": 51, "raw": "Challenger 600", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1734, "output_tokens": 8, "latency_s": 0.5762}
+{"id": "0713916.jpg", "label": 39, "pred": 51, "raw": "Challenger 600", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1810, "output_tokens": 8, "latency_s": 0.5827}
+{"id": "2171063.jpg", "label": 39, "pred": 51, "raw": "Challenger 600", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5282}
+{"id": "0495198.jpg", "label": 40, "pred": 40, "raw": "Beechcraft 1900", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1462, "output_tokens": 10, "latency_s": 0.6237}
+{"id": "0935361.jpg", "label": 40, "pred": 94, "raw": "Saab 340", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 7, "latency_s": 0.4778}
+{"id": "0337963.jpg", "label": 40, "pred": 40, "raw": "Beechcraft 1900", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 10, "latency_s": 0.6203}
+{"id": "0126154.jpg", "label": 40, "pred": 40, "raw": "Beechcraft 1900", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1326, "output_tokens": 10, "latency_s": 0.6025}
+{"id": "0082497.jpg", "label": 40, "pred": 40, "raw": "Beechcraft 1900", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1326, "output_tokens": 10, "latency_s": 0.6078}
+{"id": "0067035.jpg", "label": 40, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1222, "output_tokens": 11, "latency_s": 0.6399}
+{"id": "0457881.jpg", "label": 40, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 11, "latency_s": 0.6697}
+{"id": "1767102.jpg", "label": 40, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 2279, "output_tokens": 11, "latency_s": 0.7852}
+{"id": "0770350.jpg", "label": 40, "pred": 80, "raw": "Gulfstream IV", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1581, "output_tokens": 5, "latency_s": 0.3848}
+{"id": "1036862.jpg", "label": 40, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 11, "latency_s": 0.6703}
+{"id": "1146068.jpg", "label": 41, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 11, "latency_s": 0.6699}
+{"id": "0445395.jpg", "label": 41, "pred": 41, "raw": "Boeing 717", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 7, "latency_s": 0.4723}
+{"id": "0435287.jpg", "label": 41, "pred": 41, "raw": "Boeing 717", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1847, "output_tokens": 7, "latency_s": 0.5359}
+{"id": "1088602.jpg", "label": 41, "pred": 86, "raw": "MD-80", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1581, "output_tokens": 5, "latency_s": 0.3834}
+{"id": "0918624.jpg", "label": 41, "pred": 41, "raw": "Boeing 717", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 2672, "output_tokens": 7, "latency_s": 0.6638}
+{"id": "1379290.jpg", "label": 41, "pred": 41, "raw": "Boeing 717", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1548, "output_tokens": 7, "latency_s": 0.481}
+{"id": "0706180.jpg", "label": 41, "pred": 41, "raw": "Boeing 717", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 7, "latency_s": 0.4734}
+{"id": "0799590.jpg", "label": 41, "pred": 41, "raw": "Boeing 717", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 7, "latency_s": 0.484}
+{"id": "1984367.jpg", "label": 41, "pred": 41, "raw": "Boeing 717", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1515, "output_tokens": 7, "latency_s": 0.4756}
+{"id": "0239583.jpg", "label": 41, "pred": 1, "raw": "727-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1719, "output_tokens": 8, "latency_s": 0.576}
+{"id": "1246917.jpg", "label": 42, "pred": 42, "raw": "C-130", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1535, "output_tokens": 6, "latency_s": 0.432}
+{"id": "0774763.jpg", "label": 42, "pred": 42, "raw": "C-130", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1526, "output_tokens": 6, "latency_s": 0.4267}
+{"id": "2110996.jpg", "label": 42, "pred": 42, "raw": "C-130", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 6, "latency_s": 0.4263}
+{"id": "0911010.jpg", "label": 42, "pred": 42, "raw": "C-130", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 6, "latency_s": 0.4274}
+{"id": "2175630.jpg", "label": 42, "pred": 42, "raw": "C-130", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 6, "latency_s": 0.4263}
+{"id": "0875337.jpg", "label": 42, "pred": 42, "raw": "C-130", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 6, "latency_s": 0.4254}
+{"id": "0681901.jpg", "label": 42, "pred": 42, "raw": "C-130", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1810, "output_tokens": 6, "latency_s": 0.4822}
+{"id": "0464476.jpg", "label": 42, "pred": 42, "raw": "C-130", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1535, "output_tokens": 6, "latency_s": 0.4285}
+{"id": "0883341.jpg", "label": 42, "pred": 42, "raw": "C-130", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1526, "output_tokens": 6, "latency_s": 0.4306}
+{"id": "1256472.jpg", "label": 42, "pred": 42, "raw": "C-130", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 2472, "output_tokens": 6, "latency_s": 0.5702}
+{"id": "1785637.jpg", "label": 43, "pred": 53, "raw": "DC-3", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 4, "latency_s": 0.3789}
+{"id": "0618973.jpg", "label": 43, "pred": 53, "raw": "DC-3", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 4, "latency_s": 0.325}
+{"id": "1345223.jpg", "label": 43, "pred": 53, "raw": "DC-3", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 4, "latency_s": 0.3803}
+{"id": "0458771.jpg", "label": 43, "pred": 53, "raw": "DC-3", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 4, "latency_s": 0.3266}
+{"id": "1044764.jpg", "label": 43, "pred": 53, "raw": "DC-3", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 4, "latency_s": 0.3265}
+{"id": "0068811.jpg", "label": 43, "pred": 53, "raw": "DC-3", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1197, "output_tokens": 4, "latency_s": 0.2957}
+{"id": "0457908.jpg", "label": 43, "pred": 53, "raw": "DC-3", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 4, "latency_s": 0.3261}
+{"id": "0551411.jpg", "label": 43, "pred": 53, "raw": "DC-3", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 4, "latency_s": 0.327}
+{"id": "0879888.jpg", "label": 43, "pred": 53, "raw": "DC-3", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 4, "latency_s": 0.3272}
+{"id": "1028184.jpg", "label": 43, "pred": 54, "raw": "DC-6", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 4, "latency_s": 0.3255}
+{"id": "1636446.jpg", "label": 44, "pred": 45, "raw": "CRJ-700", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 2279, "output_tokens": 7, "latency_s": 0.5841}
+{"id": "2183366.jpg", "label": 44, "pred": 45, "raw": "CRJ-700", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 7, "latency_s": 0.5231}
+{"id": "0880309.jpg", "label": 44, "pred": 44, "raw": "CRJ-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 2358, "output_tokens": 7, "latency_s": 0.6023}
+{"id": "2231271.jpg", "label": 44, "pred": 51, "raw": "Challenger 600", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5205}
+{"id": "1426707.jpg", "label": 44, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 11, "latency_s": 0.7268}
+{"id": "0227144.jpg", "label": 44, "pred": 44, "raw": "CRJ-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1430, "output_tokens": 7, "latency_s": 0.4702}
+{"id": "1182683.jpg", "label": 44, "pred": 45, "raw": "CRJ-700", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 7, "latency_s": 0.4745}
+{"id": "0701629.jpg", "label": 44, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 11, "latency_s": 0.6726}
+{"id": "1299978.jpg", "label": 44, "pred": 45, "raw": "CRJ-700", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 2472, "output_tokens": 7, "latency_s": 0.6231}
+{"id": "1414836.jpg", "label": 44, "pred": 44, "raw": "CRJ-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1548, "output_tokens": 7, "latency_s": 0.4817}
+{"id": "1246713.jpg", "label": 45, "pred": 45, "raw": "CRJ-700", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1581, "output_tokens": 7, "latency_s": 0.4849}
+{"id": "1109944.jpg", "label": 45, "pred": 45, "raw": "CRJ-700", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 7, "latency_s": 0.5266}
+{"id": "0243476.jpg", "label": 45, "pred": 51, "raw": "Challenger 600", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1422, "output_tokens": 8, "latency_s": 0.5164}
+{"id": "2124891.jpg", "label": 45, "pred": 44, "raw": "CRJ-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1604, "output_tokens": 7, "latency_s": 0.4903}
+{"id": "0354453.jpg", "label": 45, "pred": 45, "raw": "CRJ-700", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1658, "output_tokens": 7, "latency_s": 0.491}
+{"id": "0988559.jpg", "label": 45, "pred": 45, "raw": "CRJ-700", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 7, "latency_s": 0.4725}
+{"id": "0209760.jpg", "label": 45, "pred": 44, "raw": "CRJ-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 7, "latency_s": 0.4749}
+{"id": "1152155.jpg", "label": 45, "pred": 46, "raw": "CRJ-900", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1581, "output_tokens": 7, "latency_s": 0.4818}
+{"id": "1717925.jpg", "label": 45, "pred": 46, "raw": "CRJ-900", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 7, "latency_s": 0.4714}
+{"id": "0312421.jpg", "label": 45, "pred": 51, "raw": "Challenger 600", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1502, "output_tokens": 8, "latency_s": 0.5173}
+{"id": "2167369.jpg", "label": 46, "pred": 46, "raw": "CRJ-900", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 7, "latency_s": 0.5288}
+{"id": "1155014.jpg", "label": 46, "pred": 44, "raw": "CRJ-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1581, "output_tokens": 7, "latency_s": 0.4844}
+{"id": "2200403.jpg", "label": 46, "pred": 45, "raw": "CRJ-700", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 7, "latency_s": 0.4757}
+{"id": "1869389.jpg", "label": 46, "pred": 44, "raw": "CRJ-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 7, "latency_s": 0.5258}
+{"id": "1806584.jpg", "label": 46, "pred": 45, "raw": "CRJ-700", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 7, "latency_s": 0.4744}
+{"id": "1810935.jpg", "label": 46, "pred": 45, "raw": "CRJ-700", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 7, "latency_s": 0.5284}
+{"id": "1540396.jpg", "label": 46, "pred": 46, "raw": "CRJ-900", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 7, "latency_s": 0.4697}
+{"id": "1292386.jpg", "label": 46, "pred": 44, "raw": "CRJ-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 7, "latency_s": 0.5202}
+{"id": "1861815.jpg", "label": 46, "pred": 44, "raw": "CRJ-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 7, "latency_s": 0.4715}
+{"id": "1483143.jpg", "label": 46, "pred": 45, "raw": "CRJ-700", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 7, "latency_s": 0.5219}
+{"id": "1605923.jpg", "label": 47, "pred": 47, "raw": "Cessna 172", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5205}
+{"id": "1194001.jpg", "label": 47, "pred": 47, "raw": "Cessna 172", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5216}
+{"id": "1125994.jpg", "label": 47, "pred": 47, "raw": "Cessna 172", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 8, "latency_s": 0.5181}
+{"id": "1283206.jpg", "label": 47, "pred": 47, "raw": "Cessna 172", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.519}
+{"id": "1928115.jpg", "label": 47, "pred": 47, "raw": "Cessna 172", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1747, "output_tokens": 8, "latency_s": 0.5695}
+{"id": "1623632.jpg", "label": 47, "pred": 47, "raw": "Cessna 172", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 2279, "output_tokens": 8, "latency_s": 0.6324}
+{"id": "1690728.jpg", "label": 47, "pred": 47, "raw": "Cessna 172", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5174}
+{"id": "1395799.jpg", "label": 47, "pred": 47, "raw": "Cessna 172", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1902, "output_tokens": 8, "latency_s": 0.5848}
+{"id": "0544844.jpg", "label": 47, "pred": 47, "raw": "Cessna 172", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1620, "output_tokens": 8, "latency_s": 0.534}
+{"id": "2204066.jpg", "label": 47, "pred": 47, "raw": "Cessna 172", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 8, "latency_s": 0.5718}
+{"id": "1606037.jpg", "label": 48, "pred": 49, "raw": "Cessna 525", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 2279, "output_tokens": 8, "latency_s": 0.64}
+{"id": "1525673.jpg", "label": 48, "pred": 47, "raw": "Cessna 172", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1558, "output_tokens": 8, "latency_s": 0.5278}
+{"id": "2111853.jpg", "label": 48, "pred": 47, "raw": "Cessna 172", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5226}
+{"id": "1337428.jpg", "label": 48, "pred": 40, "raw": "Beechcraft 1900", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 10, "latency_s": 0.676}
+{"id": "2151013.jpg", "label": 48, "pred": 48, "raw": "Cessna 208", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.522}
+{"id": "2107238.jpg", "label": 48, "pred": 48, "raw": "Cessna 208", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.522}
+{"id": "1382000.jpg", "label": 48, "pred": 47, "raw": "Cessna 172", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 2390, "output_tokens": 8, "latency_s": 0.663}
+{"id": "0523033.jpg", "label": 48, "pred": 40, "raw": "Beechcraft 1900", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 10, "latency_s": 0.6223}
+{"id": "2139351.jpg", "label": 48, "pred": 49, "raw": "Cessna 525", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5253}
+{"id": "1031503.jpg", "label": 48, "pred": 40, "raw": "Beechcraft 1900", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 10, "latency_s": 0.6183}
+{"id": "2018768.jpg", "label": 49, "pred": 74, "raw": "Falcon 2000", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1929, "output_tokens": 8, "latency_s": 0.6015}
+{"id": "1927638.jpg", "label": 49, "pred": 51, "raw": "Challenger 600", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 2472, "output_tokens": 8, "latency_s": 0.6759}
+{"id": "1861737.jpg", "label": 49, "pred": 51, "raw": "Challenger 600", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 8, "latency_s": 0.5716}
+{"id": "1095184.jpg", "label": 49, "pred": -1, "raw": "Citation CJ1+", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 6, "latency_s": 0.4745}
+{"id": "1762803.jpg", "label": 49, "pred": -1, "raw": "Citation CJ2", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1526, "output_tokens": 5, "latency_s": 0.38}
+{"id": "2190848.jpg", "label": 49, "pred": 74, "raw": "Falcon 2000", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5242}
+{"id": "2266336.jpg", "label": 49, "pred": 51, "raw": "Challenger 600", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5235}
+{"id": "2228978.jpg", "label": 49, "pred": 51, "raw": "Challenger 600", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 8, "latency_s": 0.578}
+{"id": "0859229.jpg", "label": 49, "pred": 74, "raw": "Falcon 2000", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.523}
+{"id": "1124590.jpg", "label": 49, "pred": 51, "raw": "Challenger 600", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5236}
+{"id": "1333183.jpg", "label": 50, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 11, "latency_s": 0.6749}
+{"id": "1062970.jpg", "label": 50, "pred": 45, "raw": "CRJ-700", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1558, "output_tokens": 7, "latency_s": 0.4827}
+{"id": "1388499.jpg", "label": 50, "pred": 51, "raw": "Challenger 600", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5203}
+{"id": "1336582.jpg", "label": 50, "pred": 51, "raw": "Challenger 600", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 2358, "output_tokens": 8, "latency_s": 0.6508}
+{"id": "1329158.jpg", "label": 50, "pred": 51, "raw": "Challenger 600", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5208}
+{"id": "1508811.jpg", "label": 50, "pred": 51, "raw": "Challenger 600", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5207}
+{"id": "2175263.jpg", "label": 50, "pred": 70, "raw": "Embraer Legacy 600", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 9, "latency_s": 0.5695}
+{"id": "1934357.jpg", "label": 50, "pred": 51, "raw": "Challenger 600", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5227}
+{"id": "1362530.jpg", "label": 50, "pred": 51, "raw": "Challenger 600", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 2390, "output_tokens": 8, "latency_s": 0.6569}
+{"id": "1279709.jpg", "label": 50, "pred": 51, "raw": "Challenger 600", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5227}
+{"id": "0126141.jpg", "label": 51, "pred": 51, "raw": "Challenger 600", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1382, "output_tokens": 8, "latency_s": 0.5065}
+{"id": "1379044.jpg", "label": 51, "pred": 51, "raw": "Challenger 600", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.52}
+{"id": "0780417.jpg", "label": 51, "pred": 51, "raw": "Challenger 600", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1526, "output_tokens": 8, "latency_s": 0.5244}
+{"id": "0988971.jpg", "label": 51, "pred": 51, "raw": "Challenger 600", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5228}
+{"id": "1223342.jpg", "label": 51, "pred": 51, "raw": "Challenger 600", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 2472, "output_tokens": 8, "latency_s": 0.6737}
+{"id": "0065328.jpg", "label": 51, "pred": 51, "raw": "Challenger 600", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1298, "output_tokens": 8, "latency_s": 0.502}
+{"id": "1468661.jpg", "label": 51, "pred": 51, "raw": "Challenger 600", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1902, "output_tokens": 8, "latency_s": 0.5896}
+{"id": "1444712.jpg", "label": 51, "pred": 51, "raw": "Challenger 600", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 2472, "output_tokens": 8, "latency_s": 0.6714}
+{"id": "1853951.jpg", "label": 51, "pred": 51, "raw": "Challenger 600", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5262}
+{"id": "1423648.jpg", "label": 51, "pred": 51, "raw": "Challenger 600", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1590, "output_tokens": 8, "latency_s": 0.5347}
+{"id": "0043890.jpg", "label": 52, "pred": 52, "raw": "DC-10", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1482, "output_tokens": 5, "latency_s": 0.3735}
+{"id": "0536340.jpg", "label": 52, "pred": 86, "raw": "MD-80", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1696, "output_tokens": 5, "latency_s": 0.4209}
+{"id": "0574287.jpg", "label": 52, "pred": 52, "raw": "DC-10", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 5, "latency_s": 0.3758}
+{"id": "0923550.jpg", "label": 52, "pred": 21, "raw": "A300B4", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 7, "latency_s": 0.4726}
+{"id": "1314181.jpg", "label": 52, "pred": 16, "raw": "767-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1526, "output_tokens": 8, "latency_s": 0.5263}
+{"id": "0187248.jpg", "label": 52, "pred": 52, "raw": "DC-10", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1354, "output_tokens": 5, "latency_s": 0.3616}
+{"id": "0066521.jpg", "label": 52, "pred": 16, "raw": "767-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1222, "output_tokens": 8, "latency_s": 0.4923}
+{"id": "1017202.jpg", "label": 52, "pred": 21, "raw": "A300B4", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 7, "latency_s": 0.4752}
+{"id": "0063059.jpg", "label": 52, "pred": 16, "raw": "767-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1197, "output_tokens": 8, "latency_s": 0.489}
+{"id": "0568803.jpg", "label": 52, "pred": 52, "raw": "DC-10", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 5, "latency_s": 0.3741}
+{"id": "2223262.jpg", "label": 53, "pred": 43, "raw": "C-47", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 5, "latency_s": 0.4296}
+{"id": "1036828.jpg", "label": 53, "pred": 54, "raw": "DC-6", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 4, "latency_s": 0.3273}
+{"id": "1751866.jpg", "label": 53, "pred": 53, "raw": "DC-3", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 4, "latency_s": 0.3282}
+{"id": "0539191.jpg", "label": 53, "pred": 53, "raw": "DC-3", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1620, "output_tokens": 4, "latency_s": 0.3436}
+{"id": "0554722.jpg", "label": 53, "pred": 53, "raw": "DC-3", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 4, "latency_s": 0.3286}
+{"id": "1139864.jpg", "label": 53, "pred": 53, "raw": "DC-3", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 4, "latency_s": 0.326}
+{"id": "0767912.jpg", "label": 53, "pred": 53, "raw": "DC-3", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 4, "latency_s": 0.3269}
+{"id": "0236037.jpg", "label": 53, "pred": 54, "raw": "DC-6", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1362, "output_tokens": 4, "latency_s": 0.3129}
+{"id": "0773531.jpg", "label": 53, "pred": 53, "raw": "DC-3", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 4, "latency_s": 0.3281}
+{"id": "1274483.jpg", "label": 53, "pred": 53, "raw": "DC-3", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1604, "output_tokens": 4, "latency_s": 0.3427}
+{"id": "1316035.jpg", "label": 54, "pred": 54, "raw": "DC-6", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 4, "latency_s": 0.3283}
+{"id": "0725711.jpg", "label": 54, "pred": 54, "raw": "DC-6", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 4, "latency_s": 0.3272}
+{"id": "1292390.jpg", "label": 54, "pred": 54, "raw": "DC-6", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 4, "latency_s": 0.3268}
+{"id": "0725666.jpg", "label": 54, "pred": 54, "raw": "DC-6", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 4, "latency_s": 0.3263}
+{"id": "0554640.jpg", "label": 54, "pred": 54, "raw": "DC-6", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1658, "output_tokens": 4, "latency_s": 0.3466}
+{"id": "0956802.jpg", "label": 54, "pred": 43, "raw": "C-47", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 5, "latency_s": 0.377}
+{"id": "0554718.jpg", "label": 54, "pred": 54, "raw": "DC-6", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1526, "output_tokens": 4, "latency_s": 0.3295}
+{"id": "1785545.jpg", "label": 54, "pred": 54, "raw": "DC-6", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 4, "latency_s": 0.3794}
+{"id": "1568883.jpg", "label": 54, "pred": 54, "raw": "DC-6", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 2279, "output_tokens": 4, "latency_s": 0.4411}
+{"id": "0539791.jpg", "label": 54, "pred": 54, "raw": "DC-6", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1734, "output_tokens": 4, "latency_s": 0.3771}
+{"id": "0765750.jpg", "label": 55, "pred": 0, "raw": "707-320", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 8, "latency_s": 0.5229}
+{"id": "0640660.jpg", "label": 55, "pred": 2, "raw": "737-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 2422, "output_tokens": 8, "latency_s": 0.6657}
+{"id": "1201877.jpg", "label": 55, "pred": 55, "raw": "DC-8", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 4, "latency_s": 0.3268}
+{"id": "0177063.jpg", "label": 55, "pred": 0, "raw": "707-320", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.525}
+{"id": "0993951.jpg", "label": 55, "pred": 55, "raw": "DC-8", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 4, "latency_s": 0.3277}
+{"id": "1343589.jpg", "label": 55, "pred": 17, "raw": "767-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1548, "output_tokens": 8, "latency_s": 0.5324}
+{"id": "0109630.jpg", "label": 55, "pred": 0, "raw": "707-320", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1332, "output_tokens": 8, "latency_s": 0.5061}
+{"id": "0718917.jpg", "label": 55, "pred": 0, "raw": "707-320", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 8, "latency_s": 0.5782}
+{"id": "0880592.jpg", "label": 55, "pred": 16, "raw": "767-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 8, "latency_s": 0.5246}
+{"id": "0643700.jpg", "label": 55, "pred": 13, "raw": "747-400", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.528}
+{"id": "0477027.jpg", "label": 56, "pred": 2, "raw": "737-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 8, "latency_s": 0.5784}
+{"id": "0116702.jpg", "label": 56, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1197, "output_tokens": 11, "latency_s": 0.6464}
+{"id": "0564155.jpg", "label": 56, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1620, "output_tokens": 11, "latency_s": 0.6897}
+{"id": "0182190.jpg", "label": 56, "pred": 56, "raw": "DC-9-30", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1462, "output_tokens": 7, "latency_s": 0.4744}
+{"id": "0907380.jpg", "label": 56, "pred": 1, "raw": "727-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 8, "latency_s": 0.5275}
+{"id": "0064793.jpg", "label": 56, "pred": 2, "raw": "737-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1298, "output_tokens": 8, "latency_s": 0.5045}
+{"id": "1745942.jpg", "label": 56, "pred": 86, "raw": "MD-80", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 5, "latency_s": 0.3782}
+{"id": "0457831.jpg", "label": 56, "pred": 2, "raw": "737-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 8, "latency_s": 0.5269}
+{"id": "0409535.jpg", "label": 56, "pred": 86, "raw": "MD-80", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1810, "output_tokens": 5, "latency_s": 0.4338}
+{"id": "0875346.jpg", "label": 56, "pred": 1, "raw": "727-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 8, "latency_s": 0.5252}
+{"id": "0788163.jpg", "label": 57, "pred": 95, "raw": "Spitfire", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1526, "output_tokens": 4, "latency_s": 0.3306}
+{"id": "1529298.jpg", "label": 57, "pred": 57, "raw": "DH-82", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 5, "latency_s": 0.3776}
+{"id": "0730318.jpg", "label": 57, "pred": 57, "raw": "DH-82", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1810, "output_tokens": 5, "latency_s": 0.4296}
+{"id": "2215054.jpg", "label": 57, "pred": 57, "raw": "DH-82", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 5, "latency_s": 0.426}
+{"id": "1260718.jpg", "label": 57, "pred": 57, "raw": "DH-82", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 5, "latency_s": 0.374}
+{"id": "1744483.jpg", "label": 57, "pred": 57, "raw": "DH-82", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 5, "latency_s": 0.3741}
+{"id": "1979290.jpg", "label": 57, "pred": 47, "raw": "Cessna 172", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 8, "latency_s": 0.5717}
+{"id": "1115130.jpg", "label": 57, "pred": 57, "raw": "DH-82", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1526, "output_tokens": 5, "latency_s": 0.377}
+{"id": "1369785.jpg", "label": 57, "pred": 57, "raw": "DH-82", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1526, "output_tokens": 5, "latency_s": 0.375}
+{"id": "1928845.jpg", "label": 57, "pred": 57, "raw": "DH-82", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 5, "latency_s": 0.4281}
+{"id": "1369769.jpg", "label": 58, "pred": 47, "raw": "Cessna 172", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5185}
+{"id": "2158197.jpg", "label": 58, "pred": 57, "raw": "DH-82", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 5, "latency_s": 0.3779}
+{"id": "1382206.jpg", "label": 58, "pred": 47, "raw": "Cessna 172", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5282}
+{"id": "2199430.jpg", "label": 58, "pred": 57, "raw": "DH-82", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 5, "latency_s": 0.4305}
+{"id": "1570890.jpg", "label": 58, "pred": 47, "raw": "Cessna 172", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5264}
+{"id": "2165387.jpg", "label": 58, "pred": 57, "raw": "DH-82", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 5, "latency_s": 0.3784}
+{"id": "1513734.jpg", "label": 58, "pred": 47, "raw": "Cessna 172", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5267}
+{"id": "1533267.jpg", "label": 58, "pred": 57, "raw": "DH-82", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 5, "latency_s": 0.3779}
+{"id": "1378086.jpg", "label": 58, "pred": 57, "raw": "DH-82", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 5, "latency_s": 0.3789}
+{"id": "1738373.jpg", "label": 58, "pred": 47, "raw": "Cessna 172", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5284}
+{"id": "0076795.jpg", "label": 59, "pred": 40, "raw": "Beechcraft 1900", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1272, "output_tokens": 10, "latency_s": 0.5977}
+{"id": "0908027.jpg", "label": 59, "pred": 40, "raw": "Beechcraft 1900", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1526, "output_tokens": 10, "latency_s": 0.6258}
+{"id": "0303914.jpg", "label": 59, "pred": 40, "raw": "Beechcraft 1900", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1548, "output_tokens": 10, "latency_s": 0.627}
+{"id": "2004744.jpg", "label": 59, "pred": 59, "raw": "DHC-6", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 5, "latency_s": 0.3764}
+{"id": "2220794.jpg", "label": 59, "pred": 59, "raw": "DHC-6", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 5, "latency_s": 0.4288}
+{"id": "0738985.jpg", "label": 59, "pred": 59, "raw": "DHC-6", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 5, "latency_s": 0.3759}
+{"id": "2066356.jpg", "label": 59, "pred": 59, "raw": "DHC-6", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 5, "latency_s": 0.4287}
+{"id": "1977444.jpg", "label": 59, "pred": 40, "raw": "Beechcraft 1900", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 10, "latency_s": 0.6762}
+{"id": "1999441.jpg", "label": 59, "pred": 59, "raw": "DHC-6", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1558, "output_tokens": 5, "latency_s": 0.3833}
+{"id": "0735947.jpg", "label": 59, "pred": 40, "raw": "Beechcraft 1900", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1810, "output_tokens": 10, "latency_s": 0.6797}
+{"id": "0218791.jpg", "label": 60, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1462, "output_tokens": 11, "latency_s": 0.6721}
+{"id": "1136120.jpg", "label": 60, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 11, "latency_s": 0.6729}
+{"id": "0210366.jpg", "label": 60, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 11, "latency_s": 0.6727}
+{"id": "1772163.jpg", "label": 60, "pred": 61, "raw": "DHC-8-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 2279, "output_tokens": 9, "latency_s": 0.6881}
+{"id": "1378720.jpg", "label": 60, "pred": 61, "raw": "DHC-8-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 2472, "output_tokens": 9, "latency_s": 0.7196}
+{"id": "1422135.jpg", "label": 60, "pred": 61, "raw": "DHC-8-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1581, "output_tokens": 9, "latency_s": 0.5796}
+{"id": "0537423.jpg", "label": 60, "pred": 61, "raw": "DHC-8-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 9, "latency_s": 0.574}
+{"id": "2118163.jpg", "label": 60, "pred": 61, "raw": "DHC-8-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1810, "output_tokens": 9, "latency_s": 0.6314}
+{"id": "1088366.jpg", "label": 60, "pred": 61, "raw": "DHC-8-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 9, "latency_s": 0.5738}
+{"id": "0693515.jpg", "label": 60, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1734, "output_tokens": 11, "latency_s": 0.7255}
+{"id": "2009849.jpg", "label": 61, "pred": 35, "raw": "ATR-72", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 6, "latency_s": 0.4795}
+{"id": "0066278.jpg", "label": 61, "pred": 94, "raw": "Saab 340", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1222, "output_tokens": 7, "latency_s": 0.4445}
+{"id": "1837424.jpg", "label": 61, "pred": 94, "raw": "Saab 340", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 7, "latency_s": 0.4777}
+{"id": "2169125.jpg", "label": 61, "pred": 61, "raw": "DHC-8-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 9, "latency_s": 0.6281}
+{"id": "0255361.jpg", "label": 61, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 11, "latency_s": 0.6746}
+{"id": "0485221.jpg", "label": 61, "pred": 61, "raw": "DHC-8-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1696, "output_tokens": 9, "latency_s": 0.6213}
+{"id": "0457863.jpg", "label": 61, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 11, "latency_s": 0.6756}
+{"id": "0522866.jpg", "label": 61, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 11, "latency_s": 0.6726}
+{"id": "1143419.jpg", "label": 61, "pred": 61, "raw": "DHC-8-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 9, "latency_s": 0.5723}
+{"id": "1885840.jpg", "label": 61, "pred": 35, "raw": "ATR-72", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 6, "latency_s": 0.4256}
+{"id": "1928761.jpg", "label": 62, "pred": -1, "raw": "Robin DR400", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 6, "latency_s": 0.4763}
+{"id": "1295011.jpg", "label": 62, "pred": 49, "raw": "Cessna 525", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5253}
+{"id": "2011071.jpg", "label": 62, "pred": 47, "raw": "Cessna 172", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5279}
+{"id": "2083823.jpg", "label": 62, "pred": 49, "raw": "Cessna 525", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 8, "latency_s": 0.5736}
+{"id": "1423710.jpg", "label": 62, "pred": 91, "raw": "Piper PA-28", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 7, "latency_s": 0.4732}
+{"id": "1586850.jpg", "label": 62, "pred": 47, "raw": "Cessna 172", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5196}
+{"id": "1385878.jpg", "label": 62, "pred": 49, "raw": "Cessna 525", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1526, "output_tokens": 8, "latency_s": 0.5203}
+{"id": "1348956.jpg", "label": 62, "pred": 49, "raw": "Cessna 525", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1558, "output_tokens": 8, "latency_s": 0.5266}
+{"id": "1388205.jpg", "label": 62, "pred": -1, "raw": "Rabin", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 3, "latency_s": 0.278}
+{"id": "1821967.jpg", "label": 62, "pred": 49, "raw": "Cessna 525", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1526, "output_tokens": 8, "latency_s": 0.5236}
+{"id": "1270714.jpg", "label": 63, "pred": 94, "raw": "Saab 340", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 2472, "output_tokens": 7, "latency_s": 0.6252}
+{"id": "0155602.jpg", "label": 63, "pred": 35, "raw": "ATR-72", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1462, "output_tokens": 6, "latency_s": 0.4213}
+{"id": "1092039.jpg", "label": 63, "pred": 34, "raw": "ATR-42", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 6, "latency_s": 0.4786}
+{"id": "0517628.jpg", "label": 63, "pred": 35, "raw": "ATR-72", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 6, "latency_s": 0.4257}
+{"id": "1268480.jpg", "label": 63, "pred": 94, "raw": "Saab 340", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 2472, "output_tokens": 7, "latency_s": 0.6206}
+{"id": "1931138.jpg", "label": 63, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 11, "latency_s": 0.6727}
+{"id": "0326676.jpg", "label": 63, "pred": 94, "raw": "Saab 340", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1558, "output_tokens": 7, "latency_s": 0.4861}
+{"id": "0628815.jpg", "label": 63, "pred": 94, "raw": "Saab 340", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 2467, "output_tokens": 7, "latency_s": 0.6225}
+{"id": "0690637.jpg", "label": 63, "pred": 94, "raw": "Saab 340", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1558, "output_tokens": 7, "latency_s": 0.4785}
+{"id": "0517627.jpg", "label": 63, "pred": 35, "raw": "ATR-72", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 6, "latency_s": 0.4257}
+{"id": "1634373.jpg", "label": 64, "pred": 67, "raw": "EMB-120", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 7, "latency_s": 0.4797}
+{"id": "2107061.jpg", "label": 64, "pred": 69, "raw": "ERJ 145", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 7, "latency_s": 0.4757}
+{"id": "1943476.jpg", "label": 64, "pred": 67, "raw": "EMB-120", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1638, "output_tokens": 7, "latency_s": 0.4954}
+{"id": "1602628.jpg", "label": 64, "pred": -1, "raw": "EMB-170", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 7, "latency_s": 0.4747}
+{"id": "1676582.jpg", "label": 64, "pred": 65, "raw": "E-190", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 6, "latency_s": 0.48}
+{"id": "0661734.jpg", "label": 64, "pred": 69, "raw": "ERJ 145", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1558, "output_tokens": 7, "latency_s": 0.4794}
+{"id": "1900937.jpg", "label": 64, "pred": 69, "raw": "ERJ 145", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 7, "latency_s": 0.5301}
+{"id": "1375264.jpg", "label": 64, "pred": 46, "raw": "CRJ-900", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1581, "output_tokens": 7, "latency_s": 0.4859}
+{"id": "0717995.jpg", "label": 64, "pred": 69, "raw": "ERJ 145", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 7, "latency_s": 0.4778}
+{"id": "1953630.jpg", "label": 64, "pred": 69, "raw": "ERJ 145", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 7, "latency_s": 0.5311}
+{"id": "2057962.jpg", "label": 65, "pred": 65, "raw": "E-190", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 6, "latency_s": 0.4808}
+{"id": "1364919.jpg", "label": 65, "pred": 65, "raw": "E-190", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1548, "output_tokens": 6, "latency_s": 0.4362}
+{"id": "1529275.jpg", "label": 65, "pred": -1, "raw": "EMBRAER 190", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 2472, "output_tokens": 9, "latency_s": 0.724}
+{"id": "2056248.jpg", "label": 65, "pred": 25, "raw": "A320", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 5, "latency_s": 0.4311}
+{"id": "1860580.jpg", "label": 65, "pred": 69, "raw": "ERJ 145", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1604, "output_tokens": 7, "latency_s": 0.4933}
+{"id": "1714026.jpg", "label": 65, "pred": 25, "raw": "A320", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 5, "latency_s": 0.3782}
+{"id": "2113949.jpg", "label": 65, "pred": 65, "raw": "E-190", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 6, "latency_s": 0.48}
+{"id": "2200427.jpg", "label": 65, "pred": 25, "raw": "A320", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 5, "latency_s": 0.3787}
+{"id": "1086833.jpg", "label": 65, "pred": 65, "raw": "E-190", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1604, "output_tokens": 6, "latency_s": 0.4413}
+{"id": "1759298.jpg", "label": 65, "pred": 65, "raw": "E-190", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 2098, "output_tokens": 6, "latency_s": 0.5208}
+{"id": "1981537.jpg", "label": 66, "pred": 46, "raw": "CRJ-900", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 7, "latency_s": 0.5301}
+{"id": "1922722.jpg", "label": 66, "pred": 25, "raw": "A320", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 5, "latency_s": 0.4294}
+{"id": "1841489.jpg", "label": 66, "pred": 65, "raw": "E-190", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 6, "latency_s": 0.4772}
+{"id": "2114112.jpg", "label": 66, "pred": 69, "raw": "ERJ 145", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 7, "latency_s": 0.5286}
+{"id": "2060949.jpg", "label": 66, "pred": 65, "raw": "E-190", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1929, "output_tokens": 6, "latency_s": 0.5029}
+{"id": "2209714.jpg", "label": 66, "pred": 24, "raw": "A319", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1929, "output_tokens": 5, "latency_s": 0.4524}
+{"id": "1971194.jpg", "label": 66, "pred": 65, "raw": "E-190", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 6, "latency_s": 0.4788}
+{"id": "1330195.jpg", "label": 66, "pred": 69, "raw": "ERJ 145", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 7, "latency_s": 0.4747}
+{"id": "1796759.jpg", "label": 66, "pred": 24, "raw": "A319", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 5, "latency_s": 0.3764}
+{"id": "1912564.jpg", "label": 66, "pred": 24, "raw": "A319", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 5, "latency_s": 0.4304}
+{"id": "1594735.jpg", "label": 67, "pred": 67, "raw": "EMB-120", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 2279, "output_tokens": 7, "latency_s": 0.5897}
+{"id": "0657816.jpg", "label": 67, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 2232, "output_tokens": 11, "latency_s": 0.784}
+{"id": "0911625.jpg", "label": 67, "pred": 94, "raw": "Saab 340", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 2390, "output_tokens": 7, "latency_s": 0.6174}
+{"id": "1347334.jpg", "label": 67, "pred": 94, "raw": "Saab 340", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1548, "output_tokens": 7, "latency_s": 0.4832}
+{"id": "1776806.jpg", "label": 67, "pred": 61, "raw": "DHC-8-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 2279, "output_tokens": 9, "latency_s": 0.6913}
+{"id": "0091361.jpg", "label": 67, "pred": 94, "raw": "Saab 340", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1197, "output_tokens": 7, "latency_s": 0.448}
+{"id": "0400394.jpg", "label": 67, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1734, "output_tokens": 11, "latency_s": 0.7271}
+{"id": "0977345.jpg", "label": 67, "pred": 94, "raw": "Saab 340", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 7, "latency_s": 0.4769}
+{"id": "0334474.jpg", "label": 67, "pred": 94, "raw": "Saab 340", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1526, "output_tokens": 7, "latency_s": 0.4789}
+{"id": "0525387.jpg", "label": 67, "pred": 61, "raw": "DHC-8-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 2472, "output_tokens": 9, "latency_s": 0.7222}
+{"id": "1847170.jpg", "label": 68, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 11, "latency_s": 0.6697}
+{"id": "2167865.jpg", "label": 68, "pred": 44, "raw": "CRJ-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1929, "output_tokens": 7, "latency_s": 0.5494}
+{"id": "0993482.jpg", "label": 68, "pred": 44, "raw": "CRJ-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 7, "latency_s": 0.4717}
+{"id": "1531429.jpg", "label": 68, "pred": 69, "raw": "ERJ 145", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 7, "latency_s": 0.4706}
+{"id": "1898331.jpg", "label": 68, "pred": 44, "raw": "CRJ-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 7, "latency_s": 0.5233}
+{"id": "0249029.jpg", "label": 68, "pred": 44, "raw": "CRJ-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1462, "output_tokens": 7, "latency_s": 0.4668}
+{"id": "1736110.jpg", "label": 68, "pred": 93, "raw": "Saab 2000", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 8, "latency_s": 0.5723}
+{"id": "1385706.jpg", "label": 68, "pred": 44, "raw": "CRJ-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 7, "latency_s": 0.4713}
+{"id": "2021346.jpg", "label": 68, "pred": 44, "raw": "CRJ-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 7, "latency_s": 0.5233}
+{"id": "0619179.jpg", "label": 68, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 11, "latency_s": 0.6641}
+{"id": "1746035.jpg", "label": 69, "pred": 44, "raw": "CRJ-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 7, "latency_s": 0.4717}
+{"id": "1935311.jpg", "label": 69, "pred": 69, "raw": "ERJ 145", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1638, "output_tokens": 7, "latency_s": 0.4941}
+{"id": "1236292.jpg", "label": 69, "pred": 44, "raw": "CRJ-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1581, "output_tokens": 7, "latency_s": 0.4828}
+{"id": "0752805.jpg", "label": 69, "pred": 69, "raw": "ERJ 145", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 7, "latency_s": 0.4753}
+{"id": "1014303.jpg", "label": 69, "pred": 44, "raw": "CRJ-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 2472, "output_tokens": 7, "latency_s": 0.6224}
+{"id": "0109449.jpg", "label": 69, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1222, "output_tokens": 11, "latency_s": 0.6421}
+{"id": "0382232.jpg", "label": 69, "pred": 44, "raw": "CRJ-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 7, "latency_s": 0.5259}
+{"id": "1106865.jpg", "label": 69, "pred": 69, "raw": "ERJ 145", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 2472, "output_tokens": 7, "latency_s": 0.6223}
+{"id": "1156842.jpg", "label": 69, "pred": 44, "raw": "CRJ-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 7, "latency_s": 0.4816}
+{"id": "0950305.jpg", "label": 69, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 11, "latency_s": 0.6719}
+{"id": "0395611.jpg", "label": 70, "pred": 51, "raw": "Challenger 600", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1680, "output_tokens": 8, "latency_s": 0.567}
+{"id": "2255569.jpg", "label": 70, "pred": 51, "raw": "Challenger 600", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.525}
+{"id": "1896163.jpg", "label": 70, "pred": 51, "raw": "Challenger 600", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 8, "latency_s": 0.5749}
+{"id": "1376737.jpg", "label": 70, "pred": 70, "raw": "Embraer Legacy 600", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 9, "latency_s": 0.6282}
+{"id": "2173324.jpg", "label": 70, "pred": 51, "raw": "Challenger 600", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 8, "latency_s": 0.5771}
+{"id": "1895796.jpg", "label": 70, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 11, "latency_s": 0.6745}
+{"id": "1206417.jpg", "label": 70, "pred": 70, "raw": "Embraer Legacy 600", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 9, "latency_s": 0.5736}
+{"id": "0404487.jpg", "label": 70, "pred": 70, "raw": "Embraer Legacy 600", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1442, "output_tokens": 9, "latency_s": 0.57}
+{"id": "2080691.jpg", "label": 70, "pred": 51, "raw": "Challenger 600", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 8, "latency_s": 0.574}
+{"id": "1030353.jpg", "label": 70, "pred": 70, "raw": "Embraer Legacy 600", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 9, "latency_s": 0.5761}
+{"id": "1469089.jpg", "label": 71, "pred": 71, "raw": "Eurofighter Typhoon", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 5, "latency_s": 0.3747}
+{"id": "1240217.jpg", "label": 71, "pred": 71, "raw": "Eurofighter Typhoon", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1526, "output_tokens": 5, "latency_s": 0.3796}
+{"id": "2105989.jpg", "label": 71, "pred": 71, "raw": "Eurofighter Typhoon", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 5, "latency_s": 0.4287}
+{"id": "0382062.jpg", "label": 71, "pred": 71, "raw": "Eurofighter Typhoon", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1442, "output_tokens": 5, "latency_s": 0.3711}
+{"id": "1709263.jpg", "label": 71, "pred": 71, "raw": "Eurofighter Typhoon", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 5, "latency_s": 0.3781}
+{"id": "1997801.jpg", "label": 71, "pred": 71, "raw": "Eurofighter Typhoon", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 5, "latency_s": 0.43}
+{"id": "0368356.jpg", "label": 71, "pred": 71, "raw": "Eurofighter Typhoon", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1810, "output_tokens": 5, "latency_s": 0.4313}
+{"id": "1499880.jpg", "label": 71, "pred": 71, "raw": "Eurofighter Typhoon", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1902, "output_tokens": 5, "latency_s": 0.4426}
+{"id": "1716063.jpg", "label": 71, "pred": 71, "raw": "Eurofighter Typhoon", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 5, "latency_s": 0.3777}
+{"id": "2158616.jpg", "label": 71, "pred": 71, "raw": "Eurofighter Typhoon", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 5, "latency_s": 0.3755}
+{"id": "1375880.jpg", "label": 72, "pred": 72, "raw": "F-16A/B", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1836, "output_tokens": 7, "latency_s": 0.5388}
+{"id": "1912107.jpg", "label": 72, "pred": 71, "raw": "Eurofighter Typhoon", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 5, "latency_s": 0.4318}
+{"id": "1499818.jpg", "label": 72, "pred": 71, "raw": "Eurofighter Typhoon", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1902, "output_tokens": 5, "latency_s": 0.4449}
+{"id": "1611465.jpg", "label": 72, "pred": 71, "raw": "Eurofighter Typhoon", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 5, "latency_s": 0.43}
+{"id": "1596547.jpg", "label": 72, "pred": 71, "raw": "Eurofighter Typhoon", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1902, "output_tokens": 5, "latency_s": 0.4431}
+{"id": "1859060.jpg", "label": 72, "pred": 71, "raw": "Eurofighter Typhoon", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1902, "output_tokens": 5, "latency_s": 0.4432}
+{"id": "0725553.jpg", "label": 72, "pred": 72, "raw": "F-16A/B", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 7, "latency_s": 0.5277}
+{"id": "0895308.jpg", "label": 72, "pred": 72, "raw": "F-16A/B", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1526, "output_tokens": 7, "latency_s": 0.4778}
+{"id": "1089047.jpg", "label": 72, "pred": 72, "raw": "F-16A/B", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1526, "output_tokens": 7, "latency_s": 0.4788}
+{"id": "1946049.jpg", "label": 72, "pred": 72, "raw": "F-16A/B", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 7, "latency_s": 0.5266}
+{"id": "0141433.jpg", "label": 73, "pred": 73, "raw": "F/A-18", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1354, "output_tokens": 6, "latency_s": 0.4119}
+{"id": "1120498.jpg", "label": 73, "pred": 73, "raw": "F/A-18", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1581, "output_tokens": 6, "latency_s": 0.4365}
+{"id": "1768791.jpg", "label": 73, "pred": 73, "raw": "F/A-18", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 6, "latency_s": 0.429}
+{"id": "1133481.jpg", "label": 73, "pred": 73, "raw": "F/A-18", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1604, "output_tokens": 6, "latency_s": 0.4398}
+{"id": "2118958.jpg", "label": 73, "pred": 71, "raw": "Eurofighter Typhoon", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 5, "latency_s": 0.4291}
+{"id": "1931272.jpg", "label": 73, "pred": 73, "raw": "F/A-18", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 6, "latency_s": 0.4264}
+{"id": "1243068.jpg", "label": 73, "pred": 73, "raw": "F/A-18", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 6, "latency_s": 0.4237}
+{"id": "1817155.jpg", "label": 73, "pred": 73, "raw": "F/A-18", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1706, "output_tokens": 6, "latency_s": 0.4721}
+{"id": "1592595.jpg", "label": 73, "pred": 73, "raw": "F/A-18", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1902, "output_tokens": 6, "latency_s": 0.4906}
+{"id": "0890438.jpg", "label": 73, "pred": 73, "raw": "F/A-18", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1462, "output_tokens": 6, "latency_s": 0.4228}
+{"id": "0973382.jpg", "label": 74, "pred": 51, "raw": "Challenger 600", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 2358, "output_tokens": 8, "latency_s": 0.6547}
+{"id": "1889569.jpg", "label": 74, "pred": 51, "raw": "Challenger 600", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.526}
+{"id": "1236365.jpg", "label": 74, "pred": 51, "raw": "Challenger 600", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 2472, "output_tokens": 8, "latency_s": 0.6759}
+{"id": "1418775.jpg", "label": 74, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 11, "latency_s": 0.667}
+{"id": "1223416.jpg", "label": 74, "pred": 51, "raw": "Challenger 600", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 2472, "output_tokens": 8, "latency_s": 0.6759}
+{"id": "2223316.jpg", "label": 74, "pred": 74, "raw": "Falcon 2000", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5253}
+{"id": "1714324.jpg", "label": 74, "pred": 51, "raw": "Challenger 600", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 8, "latency_s": 0.5768}
+{"id": "0945365.jpg", "label": 74, "pred": 51, "raw": "Challenger 600", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5244}
+{"id": "1236413.jpg", "label": 74, "pred": 51, "raw": "Challenger 600", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 2472, "output_tokens": 8, "latency_s": 0.6706}
+{"id": "0440127.jpg", "label": 74, "pred": 74, "raw": "Falcon 2000", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1797, "output_tokens": 8, "latency_s": 0.5764}
+{"id": "1344355.jpg", "label": 75, "pred": 51, "raw": "Challenger 600", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1581, "output_tokens": 8, "latency_s": 0.5338}
+{"id": "2123950.jpg", "label": 75, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 11, "latency_s": 0.721}
+{"id": "0624127.jpg", "label": 75, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 11, "latency_s": 0.6747}
+{"id": "1390758.jpg", "label": 75, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 11, "latency_s": 0.6733}
+{"id": "1838164.jpg", "label": 75, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 11, "latency_s": 0.7202}
+{"id": "1386248.jpg", "label": 75, "pred": 51, "raw": "Challenger 600", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5204}
+{"id": "1870831.jpg", "label": 75, "pred": 51, "raw": "Challenger 600", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5233}
+{"id": "0547319.jpg", "label": 75, "pred": 51, "raw": "Challenger 600", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.526}
+{"id": "1231579.jpg", "label": 75, "pred": 51, "raw": "Challenger 600", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5276}
+{"id": "0489925.jpg", "label": 75, "pred": 51, "raw": "Challenger 600", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1526, "output_tokens": 8, "latency_s": 0.5283}
+{"id": "2266079.jpg", "label": 76, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1929, "output_tokens": 11, "latency_s": 0.7444}
+{"id": "1455403.jpg", "label": 76, "pred": 78, "raw": "Fokker 70", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 2472, "output_tokens": 7, "latency_s": 0.6208}
+{"id": "0980397.jpg", "label": 76, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 11, "latency_s": 0.6758}
+{"id": "1448036.jpg", "label": 76, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 2098, "output_tokens": 11, "latency_s": 0.7705}
+{"id": "1779674.jpg", "label": 76, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 11, "latency_s": 0.6729}
+{"id": "0995426.jpg", "label": 76, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 11, "latency_s": 0.6753}
+{"id": "1236355.jpg", "label": 76, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 2472, "output_tokens": 11, "latency_s": 0.8129}
+{"id": "1355825.jpg", "label": 76, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 11, "latency_s": 0.6665}
+{"id": "1115393.jpg", "label": 76, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 11, "latency_s": 0.6656}
+{"id": "1208469.jpg", "label": 76, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1810, "output_tokens": 11, "latency_s": 0.7302}
+{"id": "0487379.jpg", "label": 77, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 11, "latency_s": 0.6731}
+{"id": "1407349.jpg", "label": 77, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 11, "latency_s": 0.7283}
+{"id": "0744239.jpg", "label": 77, "pred": 35, "raw": "ATR-72", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 6, "latency_s": 0.4252}
+{"id": "0384109.jpg", "label": 77, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 11, "latency_s": 0.724}
+{"id": "0550328.jpg", "label": 77, "pred": 94, "raw": "Saab 340", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 7, "latency_s": 0.4774}
+{"id": "0143349.jpg", "label": 77, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1526, "output_tokens": 11, "latency_s": 0.6739}
+{"id": "0945369.jpg", "label": 77, "pred": 36, "raw": "An-12", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 5, "latency_s": 0.3776}
+{"id": "1117094.jpg", "label": 77, "pred": 77, "raw": "Fokker 50", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 7, "latency_s": 0.5291}
+{"id": "0856823.jpg", "label": 77, "pred": 94, "raw": "Saab 340", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1902, "output_tokens": 7, "latency_s": 0.5366}
+{"id": "1127319.jpg", "label": 77, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 11, "latency_s": 0.6681}
+{"id": "1313340.jpg", "label": 78, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 2472, "output_tokens": 11, "latency_s": 0.8157}
+{"id": "1007850.jpg", "label": 78, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1558, "output_tokens": 11, "latency_s": 0.6845}
+{"id": "1385467.jpg", "label": 78, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 11, "latency_s": 0.6715}
+{"id": "1000027.jpg", "label": 78, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 11, "latency_s": 0.6671}
+{"id": "0761965.jpg", "label": 78, "pred": 94, "raw": "Saab 340", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 7, "latency_s": 0.4736}
+{"id": "1997674.jpg", "label": 78, "pred": 78, "raw": "Fokker 70", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 7, "latency_s": 0.5287}
+{"id": "0955770.jpg", "label": 78, "pred": 78, "raw": "Fokker 70", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 2172, "output_tokens": 7, "latency_s": 0.5806}
+{"id": "0078141.jpg", "label": 78, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1272, "output_tokens": 11, "latency_s": 0.6481}
+{"id": "0445578.jpg", "label": 78, "pred": 78, "raw": "Fokker 70", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 7, "latency_s": 0.4744}
+{"id": "1129248.jpg", "label": 78, "pred": 78, "raw": "Fokker 70", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 2472, "output_tokens": 7, "latency_s": 0.6236}
+{"id": "0984408.jpg", "label": 79, "pred": 51, "raw": "Challenger 600", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.528}
+{"id": "2006677.jpg", "label": 79, "pred": 51, "raw": "Challenger 600", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1604, "output_tokens": 8, "latency_s": 0.54}
+{"id": "1291218.jpg", "label": 79, "pred": 51, "raw": "Challenger 600", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1548, "output_tokens": 8, "latency_s": 0.5328}
+{"id": "1883938.jpg", "label": 79, "pred": 51, "raw": "Challenger 600", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5249}
+{"id": "1413237.jpg", "label": 79, "pred": 51, "raw": "Challenger 600", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 8, "latency_s": 0.5758}
+{"id": "2091951.jpg", "label": 79, "pred": 51, "raw": "Challenger 600", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 8, "latency_s": 0.5844}
+{"id": "0880314.jpg", "label": 79, "pred": 51, "raw": "Challenger 600", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 2472, "output_tokens": 8, "latency_s": 0.6711}
+{"id": "1973455.jpg", "label": 79, "pred": 51, "raw": "Challenger 600", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 8, "latency_s": 0.574}
+{"id": "2054780.jpg", "label": 79, "pred": 51, "raw": "Challenger 600", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5245}
+{"id": "1200888.jpg", "label": 79, "pred": 8, "raw": "737-800", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1614, "output_tokens": 8, "latency_s": 0.5422}
+{"id": "0918179.jpg", "label": 80, "pred": 51, "raw": "Challenger 600", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.524}
+{"id": "1125617.jpg", "label": 80, "pred": 74, "raw": "Falcon 2000", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 8, "latency_s": 0.5275}
+{"id": "1698699.jpg", "label": 80, "pred": 51, "raw": "Challenger 600", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1526, "output_tokens": 8, "latency_s": 0.5292}
+{"id": "1173014.jpg", "label": 80, "pred": 75, "raw": "Falcon 900", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 7, "latency_s": 0.5272}
+{"id": "1985180.jpg", "label": 80, "pred": 75, "raw": "Falcon 900", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 7, "latency_s": 0.5281}
+{"id": "0543870.jpg", "label": 80, "pred": 51, "raw": "Challenger 600", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5173}
+{"id": "1385093.jpg", "label": 80, "pred": 51, "raw": "Challenger 600", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5199}
+{"id": "2160088.jpg", "label": 80, "pred": 51, "raw": "Challenger 600", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5203}
+{"id": "2099873.jpg", "label": 80, "pred": 51, "raw": "Challenger 600", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 8, "latency_s": 0.5775}
+{"id": "0795231.jpg", "label": 80, "pred": 75, "raw": "Falcon 900", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 7, "latency_s": 0.4722}
+{"id": "1400629.jpg", "label": 81, "pred": 51, "raw": "Challenger 600", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5232}
+{"id": "0965713.jpg", "label": 81, "pred": 51, "raw": "Challenger 600", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5231}
+{"id": "1047407.jpg", "label": 81, "pred": 51, "raw": "Challenger 600", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 2472, "output_tokens": 8, "latency_s": 0.6714}
+{"id": "1658586.jpg", "label": 81, "pred": 74, "raw": "Falcon 2000", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 2279, "output_tokens": 8, "latency_s": 0.6366}
+{"id": "1921656.jpg", "label": 81, "pred": 75, "raw": "Falcon 900", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 7, "latency_s": 0.524}
+{"id": "1244306.jpg", "label": 81, "pred": 51, "raw": "Challenger 600", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 2472, "output_tokens": 8, "latency_s": 0.6707}
+{"id": "1546282.jpg", "label": 81, "pred": 75, "raw": "Falcon 900", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 2279, "output_tokens": 7, "latency_s": 0.589}
+{"id": "1091663.jpg", "label": 81, "pred": 51, "raw": "Challenger 600", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1548, "output_tokens": 8, "latency_s": 0.5286}
+{"id": "1063148.jpg", "label": 81, "pred": 81, "raw": "Gulfstream V", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 5, "latency_s": 0.3756}
+{"id": "0492487.jpg", "label": 81, "pred": 75, "raw": "Falcon 900", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 7, "latency_s": 0.4751}
+{"id": "1969071.jpg", "label": 82, "pred": 82, "raw": "Hawk T1", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 5, "latency_s": 0.3797}
+{"id": "0680033.jpg", "label": 82, "pred": 82, "raw": "Hawk T1", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1696, "output_tokens": 5, "latency_s": 0.4235}
+{"id": "1711730.jpg", "label": 82, "pred": 82, "raw": "Hawk T1", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 5, "latency_s": 0.3795}
+{"id": "1203397.jpg", "label": 82, "pred": 82, "raw": "Hawk T1", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 5, "latency_s": 0.3782}
+{"id": "1203398.jpg", "label": 82, "pred": 82, "raw": "Hawk T1", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 5, "latency_s": 0.3789}
+{"id": "1736173.jpg", "label": 82, "pred": 82, "raw": "Hawk T1", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 5, "latency_s": 0.3797}
+{"id": "1258557.jpg", "label": 82, "pred": 82, "raw": "Hawk T1", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1902, "output_tokens": 5, "latency_s": 0.4432}
+{"id": "2171897.jpg", "label": 82, "pred": 82, "raw": "Hawk T1", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 5, "latency_s": 0.3759}
+{"id": "1780364.jpg", "label": 82, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 11, "latency_s": 0.6662}
+{"id": "1759330.jpg", "label": 82, "pred": 82, "raw": "Hawk T1", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1526, "output_tokens": 5, "latency_s": 0.3785}
+{"id": "0065838.jpg", "label": 83, "pred": 83, "raw": "Il-76", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1197, "output_tokens": 5, "latency_s": 0.3445}
+{"id": "0523183.jpg", "label": 83, "pred": 83, "raw": "Il-76", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 5, "latency_s": 0.3763}
+{"id": "0523246.jpg", "label": 83, "pred": 83, "raw": "Il-76", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 5, "latency_s": 0.3761}
+{"id": "1869891.jpg", "label": 83, "pred": 83, "raw": "Il-76", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 5, "latency_s": 0.43}
+{"id": "0809559.jpg", "label": 83, "pred": 83, "raw": "Il-76", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 5, "latency_s": 0.3763}
+{"id": "1446340.jpg", "label": 83, "pred": 83, "raw": "Il-76", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 5, "latency_s": 0.4281}
+{"id": "0902147.jpg", "label": 83, "pred": 83, "raw": "Il-76", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 5, "latency_s": 0.3758}
+{"id": "0812685.jpg", "label": 83, "pred": 83, "raw": "Il-76", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 5, "latency_s": 0.3746}
+{"id": "1725715.jpg", "label": 83, "pred": 83, "raw": "Il-76", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 5, "latency_s": 0.4274}
+{"id": "0523093.jpg", "label": 83, "pred": 83, "raw": "Il-76", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 5, "latency_s": 0.3746}
+{"id": "0061401.jpg", "label": 84, "pred": 56, "raw": "DC-9-30", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1281, "output_tokens": 7, "latency_s": 0.4555}
+{"id": "0923566.jpg", "label": 84, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 11, "latency_s": 0.6655}
+{"id": "0814401.jpg", "label": 84, "pred": 84, "raw": "L-1011", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 7, "latency_s": 0.4756}
+{"id": "0396497.jpg", "label": 84, "pred": 52, "raw": "DC-10", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1696, "output_tokens": 5, "latency_s": 0.4245}
+{"id": "0103331.jpg", "label": 84, "pred": 84, "raw": "L-1011", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1222, "output_tokens": 7, "latency_s": 0.4446}
+{"id": "0114397.jpg", "label": 84, "pred": 16, "raw": "767-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1172, "output_tokens": 8, "latency_s": 0.4902}
+{"id": "0149342.jpg", "label": 84, "pred": 16, "raw": "767-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1242, "output_tokens": 8, "latency_s": 0.4954}
+{"id": "0220011.jpg", "label": 84, "pred": 21, "raw": "A300B4", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1422, "output_tokens": 7, "latency_s": 0.4676}
+{"id": "0089346.jpg", "label": 84, "pred": 10, "raw": "747-100", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1354, "output_tokens": 8, "latency_s": 0.5039}
+{"id": "0350210.jpg", "label": 84, "pred": 17, "raw": "767-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 8, "latency_s": 0.5211}
+{"id": "2241569.jpg", "label": 85, "pred": 52, "raw": "DC-10", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 5, "latency_s": 0.3754}
+{"id": "0812098.jpg", "label": 85, "pred": 17, "raw": "767-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 8, "latency_s": 0.5212}
+{"id": "0467409.jpg", "label": 85, "pred": 85, "raw": "MD-11", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 5, "latency_s": 0.3739}
+{"id": "2009833.jpg", "label": 85, "pred": 52, "raw": "DC-10", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 5, "latency_s": 0.3734}
+{"id": "1226609.jpg", "label": 85, "pred": 85, "raw": "MD-11", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1581, "output_tokens": 5, "latency_s": 0.3812}
+{"id": "2221709.jpg", "label": 85, "pred": 17, "raw": "767-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 8, "latency_s": 0.5721}
+{"id": "0275804.jpg", "label": 85, "pred": 52, "raw": "DC-10", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1422, "output_tokens": 5, "latency_s": 0.3671}
+{"id": "2211315.jpg", "label": 85, "pred": 17, "raw": "767-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5198}
+{"id": "1122540.jpg", "label": 85, "pred": 17, "raw": "767-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 8, "latency_s": 0.5242}
+{"id": "0276024.jpg", "label": 85, "pred": 30, "raw": "A340-300", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1724, "output_tokens": 9, "latency_s": 0.6259}
+{"id": "0338178.jpg", "label": 86, "pred": 41, "raw": "Boeing 717", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 7, "latency_s": 0.4744}
+{"id": "0921024.jpg", "label": 86, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 11, "latency_s": 0.6693}
+{"id": "0447810.jpg", "label": 86, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 11, "latency_s": 0.6699}
+{"id": "0233762.jpg", "label": 86, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1526, "output_tokens": 11, "latency_s": 0.6743}
+{"id": "2248944.jpg", "label": 86, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1810, "output_tokens": 11, "latency_s": 0.73}
+{"id": "2116518.jpg", "label": 86, "pred": 41, "raw": "Boeing 717", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 7, "latency_s": 0.5277}
+{"id": "1251237.jpg", "label": 86, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 2472, "output_tokens": 11, "latency_s": 0.8205}
+{"id": "0979472.jpg", "label": 86, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 11, "latency_s": 0.6715}
+{"id": "0328522.jpg", "label": 86, "pred": 56, "raw": "DC-9-30", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1442, "output_tokens": 7, "latency_s": 0.4689}
+{"id": "1386647.jpg", "label": 86, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 11, "latency_s": 0.7276}
+{"id": "0255295.jpg", "label": 87, "pred": 51, "raw": "Challenger 600", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1422, "output_tokens": 8, "latency_s": 0.5188}
+{"id": "2021840.jpg", "label": 87, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 11, "latency_s": 0.7294}
+{"id": "0756253.jpg", "label": 87, "pred": 87, "raw": "MD-87", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 5, "latency_s": 0.3769}
+{"id": "1026719.jpg", "label": 87, "pred": 87, "raw": "MD-87", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 2472, "output_tokens": 5, "latency_s": 0.5236}
+{"id": "1197109.jpg", "label": 87, "pred": 1, "raw": "727-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 8, "latency_s": 0.5217}
+{"id": "0078427.jpg", "label": 87, "pred": 40, "raw": "Beechcraft 1900", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1298, "output_tokens": 10, "latency_s": 0.6029}
+{"id": "0880568.jpg", "label": 87, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 11, "latency_s": 0.6723}
+{"id": "0874951.jpg", "label": 87, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 11, "latency_s": 0.672}
+{"id": "1063410.jpg", "label": 87, "pred": 41, "raw": "Boeing 717", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 7, "latency_s": 0.4742}
+{"id": "0866092.jpg", "label": 87, "pred": 86, "raw": "MD-80", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 5, "latency_s": 0.3772}
+{"id": "0275792.jpg", "label": 88, "pred": 55, "raw": "DC-8", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1392, "output_tokens": 4, "latency_s": 0.3136}
+{"id": "0227589.jpg", "label": 88, "pred": 56, "raw": "DC-9-30", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1392, "output_tokens": 7, "latency_s": 0.4584}
+{"id": "1073029.jpg", "label": 88, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 11, "latency_s": 0.6714}
+{"id": "0765747.jpg", "label": 88, "pred": 2, "raw": "737-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 8, "latency_s": 0.5212}
+{"id": "0699510.jpg", "label": 88, "pred": 2, "raw": "737-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1526, "output_tokens": 8, "latency_s": 0.5316}
+{"id": "0524796.jpg", "label": 88, "pred": 22, "raw": "A310", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1526, "output_tokens": 5, "latency_s": 0.3783}
+{"id": "1154577.jpg", "label": 88, "pred": 1, "raw": "727-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1581, "output_tokens": 8, "latency_s": 0.5322}
+{"id": "1602022.jpg", "label": 88, "pred": 86, "raw": "MD-80", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1604, "output_tokens": 5, "latency_s": 0.391}
+{"id": "1950564.jpg", "label": 88, "pred": 2, "raw": "737-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1604, "output_tokens": 8, "latency_s": 0.5406}
+{"id": "1283508.jpg", "label": 88, "pred": 41, "raw": "Boeing 717", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 7, "latency_s": 0.4721}
+{"id": "0738976.jpg", "label": 89, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 11, "latency_s": 0.6697}
+{"id": "0573366.jpg", "label": 89, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 11, "latency_s": 0.6741}
+{"id": "0312409.jpg", "label": 89, "pred": 40, "raw": "Beechcraft 1900", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1515, "output_tokens": 10, "latency_s": 0.6247}
+{"id": "0262656.jpg", "label": 89, "pred": 40, "raw": "Beechcraft 1900", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1422, "output_tokens": 10, "latency_s": 0.6207}
+{"id": "0447752.jpg", "label": 89, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 11, "latency_s": 0.6716}
+{"id": "0824980.jpg", "label": 89, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 2522, "output_tokens": 11, "latency_s": 0.8264}
+{"id": "1225993.jpg", "label": 89, "pred": 94, "raw": "Saab 340", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 7, "latency_s": 0.4751}
+{"id": "1620007.jpg", "label": 89, "pred": 94, "raw": "Saab 340", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 7, "latency_s": 0.4754}
+{"id": "1575768.jpg", "label": 89, "pred": 94, "raw": "Saab 340", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1526, "output_tokens": 7, "latency_s": 0.4755}
+{"id": "1146074.jpg", "label": 89, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 11, "latency_s": 0.6686}
+{"id": "2186731.jpg", "label": 90, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 11, "latency_s": 0.7242}
+{"id": "1265817.jpg", "label": 90, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1526, "output_tokens": 11, "latency_s": 0.674}
+{"id": "1058210.jpg", "label": 90, "pred": 40, "raw": "Beechcraft 1900", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 10, "latency_s": 0.6752}
+{"id": "1316268.jpg", "label": 90, "pred": -1, "raw": "King Air", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1526, "output_tokens": 3, "latency_s": 0.2807}
+{"id": "1425043.jpg", "label": 90, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 11, "latency_s": 0.671}
+{"id": "1571390.jpg", "label": 90, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 11, "latency_s": 0.671}
+{"id": "1366119.jpg", "label": 90, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 11, "latency_s": 0.6751}
+{"id": "1620836.jpg", "label": 90, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 11, "latency_s": 0.6729}
+{"id": "2137721.jpg", "label": 90, "pred": 40, "raw": "Beechcraft 1900", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 10, "latency_s": 0.6222}
+{"id": "1925943.jpg", "label": 90, "pred": 40, "raw": "Beechcraft 1900", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 10, "latency_s": 0.6262}
+{"id": "1673633.jpg", "label": 91, "pred": 47, "raw": "Cessna 172", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5244}
+{"id": "0996666.jpg", "label": 91, "pred": 47, "raw": "Cessna 172", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1558, "output_tokens": 8, "latency_s": 0.5336}
+{"id": "1928766.jpg", "label": 91, "pred": 49, "raw": "Cessna 525", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 8, "latency_s": 0.5838}
+{"id": "1254806.jpg", "label": 91, "pred": 49, "raw": "Cessna 525", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1526, "output_tokens": 8, "latency_s": 0.5284}
+{"id": "1490907.jpg", "label": 91, "pred": 40, "raw": "Beechcraft 1900", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 10, "latency_s": 0.6203}
+{"id": "1465113.jpg", "label": 91, "pred": 49, "raw": "Cessna 525", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5235}
+{"id": "1216713.jpg", "label": 91, "pred": 47, "raw": "Cessna 172", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5241}
+{"id": "1010412.jpg", "label": 91, "pred": 47, "raw": "Cessna 172", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5272}
+{"id": "1646930.jpg", "label": 91, "pred": 47, "raw": "Cessna 172", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5245}
+{"id": "1292176.jpg", "label": 91, "pred": 47, "raw": "Cessna 172", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1526, "output_tokens": 8, "latency_s": 0.5257}
+{"id": "1658296.jpg", "label": 92, "pred": 49, "raw": "Cessna 525", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5272}
+{"id": "2144149.jpg", "label": 92, "pred": 92, "raw": "SR-20", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 5, "latency_s": 0.3787}
+{"id": "2123466.jpg", "label": 92, "pred": 92, "raw": "SR-20", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 5, "latency_s": 0.3778}
+{"id": "1927265.jpg", "label": 92, "pred": 47, "raw": "Cessna 172", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.5255}
+{"id": "1849793.jpg", "label": 92, "pred": 92, "raw": "SR-20", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 5, "latency_s": 0.38}
+{"id": "1168408.jpg", "label": 92, "pred": 92, "raw": "SR-20", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 5, "latency_s": 0.3782}
+{"id": "1465151.jpg", "label": 92, "pred": 49, "raw": "Cessna 525", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 8, "latency_s": 0.527}
+{"id": "1658839.jpg", "label": 92, "pred": 92, "raw": "SR-20", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 5, "latency_s": 0.3797}
+{"id": "2151715.jpg", "label": 92, "pred": 92, "raw": "SR-20", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 5, "latency_s": 0.3764}
+{"id": "2143595.jpg", "label": 92, "pred": 92, "raw": "SR-20", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 5, "latency_s": 0.3778}
+{"id": "2094478.jpg", "label": 93, "pred": 94, "raw": "Saab 340", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 7, "latency_s": 0.475}
+{"id": "0492491.jpg", "label": 93, "pred": 94, "raw": "Saab 340", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 7, "latency_s": 0.4775}
+{"id": "2136389.jpg", "label": 93, "pred": 93, "raw": "Saab 2000", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 8, "latency_s": 0.5763}
+{"id": "0936826.jpg", "label": 93, "pred": 94, "raw": "Saab 340", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1526, "output_tokens": 7, "latency_s": 0.4826}
+{"id": "0967849.jpg", "label": 93, "pred": 94, "raw": "Saab 340", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 7, "latency_s": 0.4766}
+{"id": "0788134.jpg", "label": 93, "pred": 94, "raw": "Saab 340", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 7, "latency_s": 0.4751}
+{"id": "0939487.jpg", "label": 93, "pred": 35, "raw": "ATR-72", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 6, "latency_s": 0.4288}
+{"id": "1386609.jpg", "label": 93, "pred": 65, "raw": "E-190", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 6, "latency_s": 0.4827}
+{"id": "0257281.jpg", "label": 93, "pred": 94, "raw": "Saab 340", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1462, "output_tokens": 7, "latency_s": 0.4732}
+{"id": "1290986.jpg", "label": 93, "pred": 94, "raw": "Saab 340", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1614, "output_tokens": 7, "latency_s": 0.4956}
+{"id": "0174870.jpg", "label": 94, "pred": 94, "raw": "Saab 340", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1558, "output_tokens": 7, "latency_s": 0.4822}
+{"id": "0184349.jpg", "label": 94, "pred": 94, "raw": "Saab 340", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1526, "output_tokens": 7, "latency_s": 0.4816}
+{"id": "0447764.jpg", "label": 94, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 11, "latency_s": 0.6704}
+{"id": "0488490.jpg", "label": 94, "pred": 94, "raw": "Saab 340", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 7, "latency_s": 0.472}
+{"id": "0255288.jpg", "label": 94, "pred": 94, "raw": "Saab 340", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1422, "output_tokens": 7, "latency_s": 0.4704}
+{"id": "1351194.jpg", "label": 94, "pred": 94, "raw": "Saab 340", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 7, "latency_s": 0.5294}
+{"id": "1008788.jpg", "label": 94, "pred": 10, "raw": "747-100", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1581, "output_tokens": 8, "latency_s": 0.5328}
+{"id": "0097765.jpg", "label": 94, "pred": 94, "raw": "Saab 340", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1298, "output_tokens": 7, "latency_s": 0.458}
+{"id": "0977245.jpg", "label": 94, "pred": 94, "raw": "Saab 340", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 7, "latency_s": 0.4788}
+{"id": "0973105.jpg", "label": 94, "pred": 94, "raw": "Saab 340", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 7, "latency_s": 0.4771}
+{"id": "1578664.jpg", "label": 95, "pred": 95, "raw": "Spitfire", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1526, "output_tokens": 4, "latency_s": 0.3296}
+{"id": "2043684.jpg", "label": 95, "pred": 95, "raw": "Spitfire", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1848, "output_tokens": 4, "latency_s": 0.388}
+{"id": "1237253.jpg", "label": 95, "pred": 95, "raw": "Spitfire", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 4, "latency_s": 0.3277}
+{"id": "1898052.jpg", "label": 95, "pred": 95, "raw": "Spitfire", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1590, "output_tokens": 4, "latency_s": 0.3358}
+{"id": "1859259.jpg", "label": 95, "pred": 95, "raw": "Spitfire", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1902, "output_tokens": 4, "latency_s": 0.3932}
+{"id": "0881971.jpg", "label": 95, "pred": 95, "raw": "Spitfire", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 4, "latency_s": 0.3282}
+{"id": "2041565.jpg", "label": 95, "pred": 95, "raw": "Spitfire", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 4, "latency_s": 0.3276}
+{"id": "0912525.jpg", "label": 95, "pred": 95, "raw": "Spitfire", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 4, "latency_s": 0.3284}
+{"id": "0717614.jpg", "label": 95, "pred": 95, "raw": "Spitfire", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1734, "output_tokens": 4, "latency_s": 0.3771}
+{"id": "1859059.jpg", "label": 95, "pred": 95, "raw": "Spitfire", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1902, "output_tokens": 4, "latency_s": 0.3941}
+{"id": "1125997.jpg", "label": 96, "pred": 71, "raw": "Eurofighter Typhoon", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1526, "output_tokens": 5, "latency_s": 0.3807}
+{"id": "1961222.jpg", "label": 96, "pred": 96, "raw": "Tornado", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 3, "latency_s": 0.3312}
+{"id": "1611095.jpg", "label": 96, "pred": 96, "raw": "Tornado", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 3, "latency_s": 0.3307}
+{"id": "1940190.jpg", "label": 96, "pred": 96, "raw": "Tornado", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 3, "latency_s": 0.3311}
+{"id": "1376307.jpg", "label": 96, "pred": 96, "raw": "Tornado", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1902, "output_tokens": 3, "latency_s": 0.3441}
+{"id": "1966899.jpg", "label": 96, "pred": 96, "raw": "Tornado", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 3, "latency_s": 0.3305}
+{"id": "0749197.jpg", "label": 96, "pred": 96, "raw": "Tornado", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1526, "output_tokens": 3, "latency_s": 0.2806}
+{"id": "1979664.jpg", "label": 96, "pred": 96, "raw": "Tornado", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 3, "latency_s": 0.3309}
+{"id": "1349345.jpg", "label": 96, "pred": 96, "raw": "Tornado", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1902, "output_tokens": 3, "latency_s": 0.3435}
+{"id": "2080681.jpg", "label": 96, "pred": 71, "raw": "Eurofighter Typhoon", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 5, "latency_s": 0.4298}
+{"id": "0829813.jpg", "label": 97, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 11, "latency_s": 0.67}
+{"id": "0523139.jpg", "label": 97, "pred": 97, "raw": "Tu-134", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 6, "latency_s": 0.4265}
+{"id": "1083282.jpg", "label": 97, "pred": 97, "raw": "Tu-134", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 6, "latency_s": 0.4291}
+{"id": "0063293.jpg", "label": 97, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1197, "output_tokens": 11, "latency_s": 0.6443}
+{"id": "0923714.jpg", "label": 97, "pred": 97, "raw": "Tu-134", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 6, "latency_s": 0.4274}
+{"id": "0522967.jpg", "label": 97, "pred": 97, "raw": "Tu-134", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 6, "latency_s": 0.4251}
+{"id": "0836257.jpg", "label": 97, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 11, "latency_s": 0.6678}
+{"id": "0894205.jpg", "label": 97, "pred": 97, "raw": "Tu-134", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 6, "latency_s": 0.4287}
+{"id": "0738982.jpg", "label": 97, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 11, "latency_s": 0.665}
+{"id": "0693457.jpg", "label": 97, "pred": 97, "raw": "Tu-134", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 6, "latency_s": 0.4298}
+{"id": "0582362.jpg", "label": 98, "pred": 98, "raw": "Tu-154", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 6, "latency_s": 0.4272}
+{"id": "0064200.jpg", "label": 98, "pred": 52, "raw": "DC-10", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1247, "output_tokens": 5, "latency_s": 0.3466}
+{"id": "0879893.jpg", "label": 98, "pred": 98, "raw": "Tu-154", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 6, "latency_s": 0.4221}
+{"id": "1204567.jpg", "label": 98, "pred": 98, "raw": "Tu-154", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 6, "latency_s": 0.4791}
+{"id": "0337964.jpg", "label": 98, "pred": 98, "raw": "Tu-154", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 6, "latency_s": 0.4267}
+{"id": "0523189.jpg", "label": 98, "pred": 98, "raw": "Tu-154", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 6, "latency_s": 0.4278}
+{"id": "1415738.jpg", "label": 98, "pred": 98, "raw": "Tu-154", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 6, "latency_s": 0.4814}
+{"id": "0984879.jpg", "label": 98, "pred": 98, "raw": "Tu-154", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 6, "latency_s": 0.4275}
+{"id": "0522973.jpg", "label": 98, "pred": 98, "raw": "Tu-154", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 6, "latency_s": 0.4237}
+{"id": "0936117.jpg", "label": 98, "pred": 98, "raw": "Tu-154", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 2472, "output_tokens": 6, "latency_s": 0.5729}
+{"id": "0523227.jpg", "label": 99, "pred": 99, "raw": "Yak-42", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 6, "latency_s": 0.4251}
+{"id": "0198448.jpg", "label": 99, "pred": 98, "raw": "Tu-154", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 6, "latency_s": 0.425}
+{"id": "1296580.jpg", "label": 99, "pred": 99, "raw": "Yak-42", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1581, "output_tokens": 6, "latency_s": 0.4339}
+{"id": "0944176.jpg", "label": 99, "pred": 98, "raw": "Tu-154", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 6, "latency_s": 0.429}
+{"id": "0197892.jpg", "label": 99, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1462, "output_tokens": 11, "latency_s": 0.6664}
+{"id": "0445606.jpg", "label": 99, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 11, "latency_s": 0.6703}
+{"id": "1885835.jpg", "label": 99, "pred": 99, "raw": "Yak-42", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 6, "latency_s": 0.4258}
+{"id": "0784479.jpg", "label": 99, "pred": 99, "raw": "Yak-42", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1494, "output_tokens": 6, "latency_s": 0.4254}
+{"id": "0995387.jpg", "label": 99, "pred": 99, "raw": "Yak-42", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1473, "output_tokens": 6, "latency_s": 0.4248}
+{"id": "0383400.jpg", "label": 99, "pred": 37, "raw": "BAE 146-200", "candidates": null, "gt_in_candidates": true, "references": [], "input_tokens": 1772, "output_tokens": 11, "latency_s": 0.7235}

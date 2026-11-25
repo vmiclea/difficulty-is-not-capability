@@ -1,0 +1,98 @@
+{"id": "6485_199", "present": 0, "raw": "no. the man in the image is a golfer, but he is not wearing a hat.", "input_tokens": 1841, "output_tokens": 19, "reasoning_tokens": 90}
+{"id": "6485_200", "present": 1, "raw": "yes, the image exactly matches the description. it shows a person on a golf course, and in the background, there is a go", "input_tokens": 1841, "output_tokens": 51, "reasoning_tokens": 124}
+{"id": "6485_201", "present": 0, "raw": "no.\n\nthe image shows a man on a golf course putting a golf ball on the green. nothing related to golf, including the bal", "input_tokens": 1840, "output_tokens": 35, "reasoning_tokens": 119}
+{"id": "6485_383", "present": 1, "raw": "yes", "input_tokens": 1842, "output_tokens": 1, "reasoning_tokens": 102}
+{"id": "3191_100", "present": 0, "raw": "no. the image shows a cable car on tracks on a street. it is not \"hanging in the air.\"", "input_tokens": 1842, "output_tokens": 23, "reasoning_tokens": 116}
+{"id": "3191_101", "present": 1, "raw": "yes", "input_tokens": 1846, "output_tokens": 1, "reasoning_tokens": 67}
+{"id": "3191_102", "present": 0, "raw": "no.\n\nwhile the image features a san francisco cable car, which is a type of cable-driven vehicle, it is not a funicular.", "input_tokens": 1840, "output_tokens": 101, "reasoning_tokens": 126}
+{"id": "3191_350", "present": 0, "raw": "no. the image shows a cable car with several people inside and standing on the outside running boards.", "input_tokens": 1842, "output_tokens": 20, "reasoning_tokens": 68}
+{"id": "4468_139", "present": 1, "raw": "yes", "input_tokens": 1846, "output_tokens": 1, "reasoning_tokens": 100}
+{"id": "4468_140", "present": 1, "raw": "yes", "input_tokens": 1851, "output_tokens": 0, "reasoning_tokens": 103}
+{"id": "4468_141", "present": 0, "raw": "no, the description does not exactly match the image.\n\nwhile the image shows a person with a tennis racket, her feet are", "input_tokens": 1846, "output_tokens": 40, "reasoning_tokens": 64}
+{"id": "4468_363", "present": 0, "raw": "no, the description does not exactly match the image.\n\nthe person's feet are on the ground, not \"left the ground\".", "input_tokens": 1848, "output_tokens": 28, "reasoning_tokens": 115}
+{"id": "6859_208", "present": 0, "raw": "no, the image does not exactly match the description.\n\nthe image shows a mailbox-like container, but it is marked with t", "input_tokens": 1324, "output_tokens": 40, "reasoning_tokens": 108}
+{"id": "6859_209", "present": 0, "raw": "no, the mailbox in the image is black, not red.", "input_tokens": 1322, "output_tokens": 13, "reasoning_tokens": 89}
+{"id": "6859_210", "present": 0, "raw": "no, the mailbox in the image is black, not green.", "input_tokens": 1322, "output_tokens": 13, "reasoning_tokens": 89}
+{"id": "6859_386", "present": 1, "raw": "yes, the image exactly matches the description.\n\nthe image shows a mailbox-like object. the text \"not for deposit of mai", "input_tokens": 1325, "output_tokens": 54, "reasoning_tokens": 89}
+{"id": "7441_226", "present": 1, "raw": "yes", "input_tokens": 1325, "output_tokens": 1, "reasoning_tokens": 97}
+{"id": "7441_227", "present": 0, "raw": "no, the image does not exactly match the description.\n\nthe image shows a seal in the water, not on the shore.", "input_tokens": 1325, "output_tokens": 26, "reasoning_tokens": 86}
+{"id": "7441_228", "present": 0, "raw": "no. the seal is facing the camera, not up to the sky.", "input_tokens": 1327, "output_tokens": 15, "reasoning_tokens": 98}
+{"id": "7441_392", "present": 0, "raw": "no. the image shows a seal that is clearly in the water, which contradicts the description \"a seal not in the water\".", "input_tokens": 1326, "output_tokens": 26, "reasoning_tokens": 87}
+{"id": "5097_157", "present": 0, "raw": "no", "input_tokens": 1842, "output_tokens": 1, "reasoning_tokens": 102}
+{"id": "5097_158", "present": 0, "raw": "no.\n\nthe image shows a child in a single-person toddler swing, not a swing bench which is designed to seat multiple peop", "input_tokens": 1838, "output_tokens": 28, "reasoning_tokens": 95}
+{"id": "5097_159", "present": 1, "raw": "yes", "input_tokens": 1840, "output_tokens": 1, "reasoning_tokens": 91}
+{"id": "5097_369", "present": 0, "raw": "no. the image shows a young child sitting in a swing, so the swing is not empty.", "input_tokens": 1840, "output_tokens": 20, "reasoning_tokens": 68}
+{"id": "7846_238", "present": 0, "raw": "no, the description \"you can see the moon on the crater\" does not exactly match the image.\n\nwhile you can see a large, c", "input_tokens": 1328, "output_tokens": 71, "reasoning_tokens": 98}
+{"id": "7846_239", "present": 1, "raw": "yes", "input_tokens": 1324, "output_tokens": 1, "reasoning_tokens": 87}
+{"id": "7846_240", "present": 1, "raw": "yes", "input_tokens": 1326, "output_tokens": 1, "reasoning_tokens": 79}
+{"id": "7846_396", "present": 1, "raw": "yes", "input_tokens": 1328, "output_tokens": 1, "reasoning_tokens": 90}
+{"id": "201_7", "present": 1, "raw": "yes", "input_tokens": 1839, "output_tokens": 1, "reasoning_tokens": 69}
+{"id": "201_8", "present": 0, "raw": "no. the main basketball player in the foreground has one foot on the ground and one knee raised. he does not have both f", "input_tokens": 1845, "output_tokens": 30, "reasoning_tokens": 102}
+{"id": "201_9", "present": 1, "raw": "yes", "input_tokens": 1842, "output_tokens": 1, "reasoning_tokens": 89}
+{"id": "201_319", "present": 0, "raw": "no. the image shows multiple people, including a boy in the foreground, holding and touching basketballs. the descriptio", "input_tokens": 1838, "output_tokens": 31, "reasoning_tokens": 80}
+{"id": "8863_267", "present": 1, "raw": "yes", "input_tokens": 1847, "output_tokens": 1, "reasoning_tokens": 67}
+{"id": "8863_268", "present": 0, "raw": "no. the image shows two young people practicing kendo, a japanese martial art, not fencing. while they are athletes wear", "input_tokens": 1842, "output_tokens": 81, "reasoning_tokens": 70}
+{"id": "8863_269", "present": 1, "raw": "yes", "input_tokens": 1845, "output_tokens": 1, "reasoning_tokens": 66}
+{"id": "8863_406", "present": 0, "raw": "no. the image shows two kendo athletes, and both are wearing helmets (called 'men' in kendo). the description specifies ", "input_tokens": 1842, "output_tokens": 40, "reasoning_tokens": 118}
+{"id": "4793_148", "present": 1, "raw": "yes", "input_tokens": 1843, "output_tokens": 1, "reasoning_tokens": 103}
+{"id": "4793_149", "present": 0, "raw": "no", "input_tokens": 1839, "output_tokens": 1, "reasoning_tokens": 102}
+{"id": "4793_150", "present": 1, "raw": "yes", "input_tokens": 1842, "output_tokens": 1, "reasoning_tokens": 109}
+{"id": "4793_366", "present": 0, "raw": "no, nothing in the image exactly matches the description.\n\nin the distance, on the right side of the slope, there are a ", "input_tokens": 1847, "output_tokens": 88, "reasoning_tokens": 107}
+{"id": "1829_55", "present": 1, "raw": "yes", "input_tokens": 1323, "output_tokens": 1, "reasoning_tokens": 102}
+{"id": "1829_56", "present": 0, "raw": "no", "input_tokens": 1323, "output_tokens": 1, "reasoning_tokens": 77}
+{"id": "1829_57", "present": 0, "raw": "no", "input_tokens": 1323, "output_tokens": 1, "reasoning_tokens": 79}
+{"id": "1829_335", "present": 1, "raw": "yes", "input_tokens": 1326, "output_tokens": 1, "reasoning_tokens": 83}
+{"id": "5660_175", "present": 0, "raw": "no.\n\nthe image shows a giant panda, but it is not depicted in the act of eating. it appears to be sitting or walking on ", "input_tokens": 1324, "output_tokens": 32, "reasoning_tokens": 90}
+{"id": "5660_176", "present": 1, "raw": "yes", "input_tokens": 1327, "output_tokens": 1, "reasoning_tokens": 88}
+{"id": "5660_177", "present": 0, "raw": "no", "input_tokens": 1325, "output_tokens": 1, "reasoning_tokens": 49}
+{"id": "5660_375", "present": 0, "raw": "no", "input_tokens": 1329, "output_tokens": 1, "reasoning_tokens": 71}
+{"id": "5995_184", "present": 1, "raw": "yes", "input_tokens": 1840, "output_tokens": 1, "reasoning_tokens": 92}
+{"id": "5995_185", "present": 1, "raw": "yes", "input_tokens": 1841, "output_tokens": 1, "reasoning_tokens": 51}
+{"id": "5995_186", "present": 1, "raw": "yes", "input_tokens": 1840, "output_tokens": 1, "reasoning_tokens": 93}
+{"id": "5995_378", "present": 0, "raw": "no. the rock climber in the image is wearing a white helmet.", "input_tokens": 1841, "output_tokens": 14, "reasoning_tokens": 108}
+{"id": "8371_253", "present": 1, "raw": "yes", "input_tokens": 1850, "output_tokens": 1, "reasoning_tokens": 100}
+{"id": "8371_254", "present": 0, "raw": "no. the image shows a person wearing a horse mask playing an accordion, which is a musical performance, not acrobatics. ", "input_tokens": 1845, "output_tokens": 53, "reasoning_tokens": 101}
+{"id": "8371_401", "present": 0, "raw": "no, the image does not exactly match the description.\n\nwhile there is a street performer, there are several people in th", "input_tokens": 1841, "output_tokens": 80, "reasoning_tokens": 89}
+{"id": "3167_100", "present": 1, "raw": "yes", "input_tokens": 1842, "output_tokens": 1, "reasoning_tokens": 113}
+{"id": "3167_101", "present": 0, "raw": "no.\n\nthe image shows a cable car (an aerial tramway) suspended from cables high above a mountainous, desert landscape. i", "input_tokens": 1846, "output_tokens": 126, "reasoning_tokens": 103}
+{"id": "3167_102", "present": 0, "raw": "no. the image shows a cable car (an aerial tramway), not a funicular.\n\na funicular has carriages that are pulled up a st", "input_tokens": 1840, "output_tokens": 73, "reasoning_tokens": 84}
+{"id": "3167_350", "present": 0, "raw": "no. the cable car in the image clearly has people inside it.", "input_tokens": 1842, "output_tokens": 14, "reasoning_tokens": 80}
+{"id": "7471_226", "present": 0, "raw": "no, the image does not exactly match the description.\n\nthe image shows several seals (or elephant seals) resting on a sa", "input_tokens": 1841, "output_tokens": 33, "reasoning_tokens": 85}
+{"id": "7471_227", "present": 1, "raw": "yes", "input_tokens": 1841, "output_tokens": 1, "reasoning_tokens": 64}
+{"id": "7471_228", "present": 0, "raw": "no, nothing in the image exactly matches the description.\n\nthe seal in the foreground is lying on its side with its head", "input_tokens": 1843, "output_tokens": 49, "reasoning_tokens": 54}
+{"id": "7471_392", "present": 1, "raw": "yes", "input_tokens": 1842, "output_tokens": 1, "reasoning_tokens": 95}
+{"id": "2095_67", "present": 0, "raw": "no, the image does not exactly match the description.\n\nwhile the image does show a watch, it is not placed on a table or", "input_tokens": 1844, "output_tokens": 54, "reasoning_tokens": 98}
+{"id": "2095_68", "present": 1, "raw": "yes", "input_tokens": 1847, "output_tokens": 1, "reasoning_tokens": 96}
+{"id": "2095_69", "present": 0, "raw": "no. the watch in the image has a main dial and a date window, but it does not have any small dials (also known as subdia", "input_tokens": 1844, "output_tokens": 34, "reasoning_tokens": 100}
+{"id": "2095_339", "present": 1, "raw": "yes", "input_tokens": 1842, "output_tokens": 1, "reasoning_tokens": 68}
+{"id": "7290_220", "present": 0, "raw": "no, the image does not exactly match the description.\n\nthe image shows a bald eagle, but it is perched on a tree branch,", "input_tokens": 1838, "output_tokens": 60, "reasoning_tokens": 101}
+{"id": "7290_221", "present": 1, "raw": "yes", "input_tokens": 1841, "output_tokens": 1, "reasoning_tokens": 65}
+{"id": "7290_222", "present": 1, "raw": "yes", "input_tokens": 1842, "output_tokens": 1, "reasoning_tokens": 95}
+{"id": "7290_390", "present": 0, "raw": "no. the image shows an eagle with its wings spread.", "input_tokens": 1840, "output_tokens": 12, "reasoning_tokens": 87}
+{"id": "4720_145", "present": 0, "raw": "no.\n\nthe image shows people playing volleyball on a sandy beach, which is an outdoor setting. the description specifies ", "input_tokens": 1326, "output_tokens": 33, "reasoning_tokens": 63}
+{"id": "4720_146", "present": 0, "raw": "no. the image shows people playing volleyball on a beach, not in a room. also, no player is shown with both feet off the", "input_tokens": 1336, "output_tokens": 34, "reasoning_tokens": 64}
+{"id": "4720_147", "present": 0, "raw": "no.\n\nhere's a breakdown of the mismatches:\n\n*   **\"indoor\"**: the image clearly shows an outdoor beach setting, not an i", "input_tokens": 1326, "output_tokens": 87, "reasoning_tokens": 61}
+{"id": "4720_365", "present": 0, "raw": "no, the image does not exactly match the description.\n\nhere's a breakdown of the mismatches:\n\n*   **\"indoor volleyball\"*", "input_tokens": 1326, "output_tokens": 145, "reasoning_tokens": 99}
+{"id": "1321_40", "present": 0, "raw": "no. while there are hot dogs in the image, there are no visible vegetables on them. the man is adding ketchup and has mu", "input_tokens": 1840, "output_tokens": 42, "reasoning_tokens": 99}
+{"id": "1321_41", "present": 1, "raw": "yes, there is a hot dog with sauce on its surface in the image.\n\nspecifically, the man wearing the hot dog hat is squeez", "input_tokens": 1843, "output_tokens": 62, "reasoning_tokens": 92}
+{"id": "1321_42", "present": 0, "raw": "no. while there is a depiction of a hot dog (a type of sausage) on the man's hat, and it has a reddish color, it is part", "input_tokens": 1838, "output_tokens": 58, "reasoning_tokens": 82}
+{"id": "1321_330", "present": 0, "raw": "no", "input_tokens": 1842, "output_tokens": 1, "reasoning_tokens": 85}
+{"id": "9350_279", "present": 0, "raw": "no, the image does not exactly match the description \"person covered with armor.\"\n\nthe image shows a person in a detaile", "input_tokens": 1840, "output_tokens": 95, "reasoning_tokens": 76}
+{"id": "9350_280", "present": 0, "raw": "no.", "input_tokens": 1844, "output_tokens": 2, "reasoning_tokens": 48}
+{"id": "9350_410", "present": 0, "raw": "no.\n\nthe image shows a person in a cosplay costume of the character skull kid from the video game \"the legend of zelda: ", "input_tokens": 1844, "output_tokens": 97, "reasoning_tokens": 87}
+{"id": "4631_142", "present": 0, "raw": "no. the image shows a woman holding a standard tennis racket, not a table tennis racket.", "input_tokens": 1844, "output_tokens": 19, "reasoning_tokens": 97}
+{"id": "4631_143", "present": 0, "raw": "no. the image shows a woman playing tennis on a tennis court, not table tennis.", "input_tokens": 1841, "output_tokens": 18, "reasoning_tokens": 96}
+{"id": "4631_144", "present": 0, "raw": "no.", "input_tokens": 1845, "output_tokens": 2, "reasoning_tokens": 83}
+{"id": "4631_364", "present": 0, "raw": "no.\n\nthe image shows a female tennis player on a tennis court during a match, not a person at a table tennis table.", "input_tokens": 1852, "output_tokens": 27, "reasoning_tokens": 76}
+{"id": "998_28", "present": 0, "raw": "no.\n\nthe image shows a classroom or lecture hall setting, but there is no blackboard full of words. there is a white pro", "input_tokens": 1844, "output_tokens": 55, "reasoning_tokens": 114}
+{"id": "998_29", "present": 0, "raw": "no. in the background, there is a white projection screen, but there is nothing pasted on it.", "input_tokens": 1843, "output_tokens": 21, "reasoning_tokens": 88}
+{"id": "998_30", "present": 0, "raw": "no. the image shows adults, not children, in what appears to be a conference, workshop, or university lecture hall, not ", "input_tokens": 1843, "output_tokens": 39, "reasoning_tokens": 75}
+{"id": "998_326", "present": 0, "raw": "no, there is a whiteboard in the background of the classroom, but it is not completely empty; it appears to have some fa", "input_tokens": 1846, "output_tokens": 35, "reasoning_tokens": 87}
+{"id": "821_22", "present": 1, "raw": "yes", "input_tokens": 1324, "output_tokens": 1, "reasoning_tokens": 87}
+{"id": "821_23", "present": 0, "raw": "no.\n\nthe image shows a cat, but it appears to be inside a dark green, fuzzy cat tunnel or bed, not on a sofa.", "input_tokens": 1325, "output_tokens": 30, "reasoning_tokens": 100}
+{"id": "821_24", "present": 1, "raw": "yes", "input_tokens": 1328, "output_tokens": 1, "reasoning_tokens": 62}
+{"id": "821_324", "present": 0, "raw": "no.\n\nthe cat in the image appears to be looking directly at the camera, not away from it.", "input_tokens": 1330, "output_tokens": 22, "reasoning_tokens": 80}
+{"id": "2821_88", "present": 0, "raw": "no", "input_tokens": 1327, "output_tokens": 1, "reasoning_tokens": 60}
+{"id": "2821_89", "present": 0, "raw": "no", "input_tokens": 1322, "output_tokens": 1, "reasoning_tokens": 95}
+{"id": "2821_90", "present": 0, "raw": "no, the description \"skirt worn by a dancer\" does not exactly match what is shown. the dancers are wearing full-length d", "input_tokens": 1326, "output_tokens": 35, "reasoning_tokens": 94}
+{"id": "2821_346", "present": 1, "raw": "yes", "input_tokens": 1327, "output_tokens": 1, "reasoning_tokens": 110}

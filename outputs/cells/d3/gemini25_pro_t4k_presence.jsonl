@@ -1,0 +1,98 @@
+{"id": "6485_199", "present": 0, "raw": "no", "input_tokens": 1841, "output_tokens": 0, "reasoning_tokens": 370}
+{"id": "6485_200", "present": 1, "raw": "yes", "input_tokens": 1841, "output_tokens": 1, "reasoning_tokens": 486}
+{"id": "6485_201", "present": 0, "raw": "no", "input_tokens": 1840, "output_tokens": 1, "reasoning_tokens": 519}
+{"id": "6485_383", "present": 1, "raw": "yes", "input_tokens": 1842, "output_tokens": 1, "reasoning_tokens": 347}
+{"id": "3191_100", "present": 0, "raw": "no", "input_tokens": 1842, "output_tokens": 1, "reasoning_tokens": 477}
+{"id": "3191_101", "present": 0, "raw": "no", "input_tokens": 1846, "output_tokens": 1, "reasoning_tokens": 719}
+{"id": "3191_102", "present": 0, "raw": "no.\n\nthe image shows a san francisco **cable car**, not a funicular. while both are types of cable railways, they operat", "input_tokens": 1840, "output_tokens": 104, "reasoning_tokens": 885}
+{"id": "3191_350", "present": 0, "raw": "no", "input_tokens": 1842, "output_tokens": 0, "reasoning_tokens": 502}
+{"id": "4468_139", "present": 1, "raw": "yes", "input_tokens": 1846, "output_tokens": 1, "reasoning_tokens": 466}
+{"id": "4468_140", "present": 1, "raw": "yes", "input_tokens": 1851, "output_tokens": 1, "reasoning_tokens": 436}
+{"id": "4468_141", "present": 0, "raw": "no", "input_tokens": 1846, "output_tokens": 1, "reasoning_tokens": 518}
+{"id": "4468_363", "present": 1, "raw": "yes, the image exactly matches the description.\n\nhere's the breakdown:\n*   **\"a person with a tennis racket\"**: the imag", "input_tokens": 1848, "output_tokens": 99, "reasoning_tokens": 1091}
+{"id": "6859_208", "present": 0, "raw": "no. the box in the image is marked with the words \"not for deposit of mail,\" not with numbers.", "input_tokens": 1324, "output_tokens": 24, "reasoning_tokens": 671}
+{"id": "6859_209", "present": 0, "raw": "no", "input_tokens": 1322, "output_tokens": 0, "reasoning_tokens": 495}
+{"id": "6859_210", "present": 0, "raw": "no", "input_tokens": 1322, "output_tokens": 1, "reasoning_tokens": 354}
+{"id": "6859_386", "present": 1, "raw": "yes", "input_tokens": 1325, "output_tokens": 1, "reasoning_tokens": 703}
+{"id": "7441_226", "present": 1, "raw": "yes", "input_tokens": 1325, "output_tokens": 1, "reasoning_tokens": 412}
+{"id": "7441_227", "present": 0, "raw": "no", "input_tokens": 1325, "output_tokens": 1, "reasoning_tokens": 354}
+{"id": "7441_228", "present": 0, "raw": "no.\n\nwhile there is a seal in the image and its head is tilted upwards, it appears to be looking towards the camera or v", "input_tokens": 1327, "output_tokens": 58, "reasoning_tokens": 809}
+{"id": "7441_392", "present": 0, "raw": "no", "input_tokens": 1326, "output_tokens": 1, "reasoning_tokens": 352}
+{"id": "5097_157", "present": 0, "raw": "no.\n\nwhile there is a person on a swing, their expression is one of happy surprise or excitement with their mouth open, ", "input_tokens": 1842, "output_tokens": 32, "reasoning_tokens": 521}
+{"id": "5097_158", "present": 0, "raw": "no", "input_tokens": 1838, "output_tokens": 1, "reasoning_tokens": 438}
+{"id": "5097_159", "present": 1, "raw": "yes", "input_tokens": 1840, "output_tokens": 1, "reasoning_tokens": 463}
+{"id": "5097_369", "present": 0, "raw": "no", "input_tokens": 1840, "output_tokens": 1, "reasoning_tokens": 490}
+{"id": "7846_238", "present": 0, "raw": "no. the image shows craters on the moon, not the moon on a crater. the description has the relationship reversed.", "input_tokens": 1328, "output_tokens": 24, "reasoning_tokens": 687}
+{"id": "7846_239", "present": 1, "raw": "yes", "input_tokens": 1324, "output_tokens": 1, "reasoning_tokens": 367}
+{"id": "7846_240", "present": 0, "raw": "no.\n\nwhile the image does feature a house and a very prominent moon, the description \"a house illuminated by the moon\" i", "input_tokens": 1326, "output_tokens": 127, "reasoning_tokens": 905}
+{"id": "7846_396", "present": 1, "raw": "yes", "input_tokens": 1328, "output_tokens": 1, "reasoning_tokens": 522}
+{"id": "201_7", "present": 1, "raw": "yes.", "input_tokens": 1839, "output_tokens": 2, "reasoning_tokens": 599}
+{"id": "201_8", "present": 0, "raw": "no", "input_tokens": 1845, "output_tokens": 1, "reasoning_tokens": 718}
+{"id": "201_9", "present": 1, "raw": "yes", "input_tokens": 1842, "output_tokens": 1, "reasoning_tokens": 648}
+{"id": "201_319", "present": 0, "raw": "no", "input_tokens": 1838, "output_tokens": 1, "reasoning_tokens": 418}
+{"id": "8863_267", "present": 1, "raw": "yes", "input_tokens": 1847, "output_tokens": 1, "reasoning_tokens": 507}
+{"id": "8863_268", "present": 0, "raw": "no. the image shows two people practicing kendo, a japanese martial art. while kendo is a form of fencing, the term \"fen", "input_tokens": 1842, "output_tokens": 72, "reasoning_tokens": 1875}
+{"id": "8863_269", "present": 1, "raw": "yes", "input_tokens": 1845, "output_tokens": 1, "reasoning_tokens": 469}
+{"id": "8863_406", "present": 0, "raw": "no", "input_tokens": 1842, "output_tokens": 1, "reasoning_tokens": 610}
+{"id": "4793_148", "present": 1, "raw": "yes", "input_tokens": 1843, "output_tokens": 1, "reasoning_tokens": 407}
+{"id": "4793_149", "present": 1, "raw": "yes.", "input_tokens": 1839, "output_tokens": 2, "reasoning_tokens": 1370}
+{"id": "4793_150", "present": 1, "raw": "yes", "input_tokens": 1842, "output_tokens": 1, "reasoning_tokens": 1007}
+{"id": "4793_366", "present": 1, "raw": "yes", "input_tokens": 1847, "output_tokens": 1, "reasoning_tokens": 823}
+{"id": "1829_55", "present": 1, "raw": "yes", "input_tokens": 1323, "output_tokens": 1, "reasoning_tokens": 751}
+{"id": "1829_56", "present": 0, "raw": "no", "input_tokens": 1323, "output_tokens": 1, "reasoning_tokens": 456}
+{"id": "1829_57", "present": 0, "raw": "no", "input_tokens": 1323, "output_tokens": 1, "reasoning_tokens": 632}
+{"id": "1829_335", "present": 1, "raw": "yes", "input_tokens": 1326, "output_tokens": 1, "reasoning_tokens": 409}
+{"id": "5660_175", "present": 0, "raw": "no", "input_tokens": 1324, "output_tokens": 1, "reasoning_tokens": 581}
+{"id": "5660_176", "present": 1, "raw": "yes", "input_tokens": 1327, "output_tokens": 0, "reasoning_tokens": 421}
+{"id": "5660_177", "present": 0, "raw": "no", "input_tokens": 1325, "output_tokens": 1, "reasoning_tokens": 493}
+{"id": "5660_375", "present": 0, "raw": "no", "input_tokens": 1329, "output_tokens": 1, "reasoning_tokens": 912}
+{"id": "5995_184", "present": 1, "raw": "yes", "input_tokens": 1840, "output_tokens": 1, "reasoning_tokens": 391}
+{"id": "5995_185", "present": 1, "raw": "yes", "input_tokens": 1841, "output_tokens": 1, "reasoning_tokens": 579}
+{"id": "5995_186", "present": 1, "raw": "yes", "input_tokens": 1840, "output_tokens": 1, "reasoning_tokens": 319}
+{"id": "5995_378", "present": 0, "raw": "no", "input_tokens": 1841, "output_tokens": 1, "reasoning_tokens": 355}
+{"id": "8371_253", "present": 0, "raw": "no", "input_tokens": 1850, "output_tokens": 1, "reasoning_tokens": 661}
+{"id": "8371_254", "present": 0, "raw": "no", "input_tokens": 1845, "output_tokens": 1, "reasoning_tokens": 676}
+{"id": "8371_401", "present": 0, "raw": "no. the image shows a street performer, but there are people in the background who appear to be watching or taking a pic", "input_tokens": 1841, "output_tokens": 36, "reasoning_tokens": 269}
+{"id": "3167_100", "present": 1, "raw": "yes", "input_tokens": 1842, "output_tokens": 0, "reasoning_tokens": 690}
+{"id": "3167_101", "present": 0, "raw": "no", "input_tokens": 1846, "output_tokens": 1, "reasoning_tokens": 543}
+{"id": "3167_102", "present": 0, "raw": "no.\n\nthe image shows a cable car, also known as an aerial tramway, which is a type of vehicle suspended from cables and ", "input_tokens": 1840, "output_tokens": 78, "reasoning_tokens": 635}
+{"id": "3167_350", "present": 0, "raw": "no", "input_tokens": 1842, "output_tokens": 1, "reasoning_tokens": 443}
+{"id": "7471_226", "present": 0, "raw": "no", "input_tokens": 1841, "output_tokens": 1, "reasoning_tokens": 395}
+{"id": "7471_227", "present": 1, "raw": "yes", "input_tokens": 1841, "output_tokens": 1, "reasoning_tokens": 729}
+{"id": "7471_228", "present": 0, "raw": "no", "input_tokens": 1843, "output_tokens": 1, "reasoning_tokens": 658}
+{"id": "7471_392", "present": 1, "raw": "yes", "input_tokens": 1842, "output_tokens": 1, "reasoning_tokens": 561}
+{"id": "2095_67", "present": 1, "raw": "yes", "input_tokens": 1844, "output_tokens": 1, "reasoning_tokens": 1578}
+{"id": "2095_68", "present": 1, "raw": "yes", "input_tokens": 1847, "output_tokens": 1, "reasoning_tokens": 442}
+{"id": "2095_69", "present": 0, "raw": "no", "input_tokens": 1844, "output_tokens": 1, "reasoning_tokens": 568}
+{"id": "2095_339", "present": 1, "raw": "yes", "input_tokens": 1842, "output_tokens": 1, "reasoning_tokens": 373}
+{"id": "7290_220", "present": 0, "raw": "no, the image does not exactly match the description.\n\nwhile the image does show a bald eagle, it is not flying. the eag", "input_tokens": 1838, "output_tokens": 56, "reasoning_tokens": 507}
+{"id": "7290_221", "present": 0, "raw": "no, the image does not exactly match the description.\n\nwhile there is an eagle on a branch, the word \"standing\" is not e", "input_tokens": 1841, "output_tokens": 71, "reasoning_tokens": 656}
+{"id": "7290_222", "present": 1, "raw": "yes", "input_tokens": 1842, "output_tokens": 1, "reasoning_tokens": 594}
+{"id": "7290_390", "present": 0, "raw": "no", "input_tokens": 1840, "output_tokens": 1, "reasoning_tokens": 347}
+{"id": "4720_145", "present": 0, "raw": "no", "input_tokens": 1326, "output_tokens": 1, "reasoning_tokens": 338}
+{"id": "4720_146", "present": 0, "raw": "no. the image shows people playing volleyball on a beach, not a player batting in a room. additionally, no player has bo", "input_tokens": 1336, "output_tokens": 31, "reasoning_tokens": 376}
+{"id": "4720_147", "present": 0, "raw": "no", "input_tokens": 1326, "output_tokens": 1, "reasoning_tokens": 642}
+{"id": "4720_365", "present": 0, "raw": "no", "input_tokens": 1326, "output_tokens": 1, "reasoning_tokens": 432}
+{"id": "1321_40", "present": 0, "raw": "no", "input_tokens": 1840, "output_tokens": 1, "reasoning_tokens": 588}
+{"id": "1321_41", "present": 1, "raw": "yes", "input_tokens": 1843, "output_tokens": 1, "reasoning_tokens": 436}
+{"id": "1321_42", "present": 1, "raw": "yes, the plush hot dog on the man's hat is a representation of a sausage and it is colored red.", "input_tokens": 1838, "output_tokens": 24, "reasoning_tokens": 733}
+{"id": "1321_330", "present": 0, "raw": "no. the image shows a man applying ketchup to a hot dog being held by a child. ketchup is made from tomatoes, which are ", "input_tokens": 1842, "output_tokens": 49, "reasoning_tokens": 1084}
+{"id": "9350_279", "present": 0, "raw": "no", "input_tokens": 1840, "output_tokens": 1, "reasoning_tokens": 782}
+{"id": "9350_280", "present": 1, "raw": "yes", "input_tokens": 1844, "output_tokens": 1, "reasoning_tokens": 696}
+{"id": "9350_410", "present": 0, "raw": "no", "input_tokens": 1844, "output_tokens": 1, "reasoning_tokens": 698}
+{"id": "4631_142", "present": 0, "raw": "no", "input_tokens": 1844, "output_tokens": 1, "reasoning_tokens": 602}
+{"id": "4631_143", "present": 0, "raw": "no", "input_tokens": 1841, "output_tokens": 1, "reasoning_tokens": 581}
+{"id": "4631_144", "present": 0, "raw": "no", "input_tokens": 1845, "output_tokens": 1, "reasoning_tokens": 460}
+{"id": "4631_364", "present": 0, "raw": "no", "input_tokens": 1852, "output_tokens": 1, "reasoning_tokens": 767}
+{"id": "998_28", "present": 0, "raw": "no", "input_tokens": 1844, "output_tokens": 1, "reasoning_tokens": 624}
+{"id": "998_29", "present": 0, "raw": "no", "input_tokens": 1843, "output_tokens": 1, "reasoning_tokens": 404}
+{"id": "998_30", "present": 0, "raw": "no", "input_tokens": 1843, "output_tokens": 1, "reasoning_tokens": 616}
+{"id": "998_326", "present": 1, "raw": "yes", "input_tokens": 1846, "output_tokens": 1, "reasoning_tokens": 650}
+{"id": "821_22", "present": 1, "raw": "yes", "input_tokens": 1324, "output_tokens": 1, "reasoning_tokens": 714}
+{"id": "821_23", "present": 0, "raw": "no, the image does not exactly match the description.\n\nwhile the image does feature a cat, it is not on a sofa. the cat ", "input_tokens": 1325, "output_tokens": 61, "reasoning_tokens": 601}
+{"id": "821_24", "present": 1, "raw": "yes", "input_tokens": 1328, "output_tokens": 1, "reasoning_tokens": 442}
+{"id": "821_324", "present": 1, "raw": "yes", "input_tokens": 1330, "output_tokens": 1, "reasoning_tokens": 637}
+{"id": "2821_88", "present": 0, "raw": "no", "input_tokens": 1327, "output_tokens": 1, "reasoning_tokens": 540}
+{"id": "2821_89", "present": 0, "raw": "no", "input_tokens": 1322, "output_tokens": 1, "reasoning_tokens": 646}
+{"id": "2821_90", "present": 1, "raw": "yes", "input_tokens": 1326, "output_tokens": 1, "reasoning_tokens": 704}
+{"id": "2821_346", "present": 1, "raw": "yes", "input_tokens": 1327, "output_tokens": 1, "reasoning_tokens": 660}

@@ -1,0 +1,5 @@
+family,benchmark,subset,pipeline,metric,n,value,ref,delta,ci_lo,ci_hi,usd_per_1k,note
+planner,fgvc_aircraft,n=1000,prior-only selector (best fixed chosen out of fold),accuracy,1000,0.854,ensemble,-0.017,-0.028,-0.007,,"choices {'specialist': 499, 'ensemble': 501}"
+planner,cub200,n=1000,prior-only selector (best fixed chosen out of fold),accuracy,1000,0.903,ensemble,0.0,0.0,0.0,,choices {'ensemble': 1000}
+planner,reasonseg,n=200,prior-only selector (best fixed chosen out of fold),gIoU,200,0.6006833052721814,box,0.0,0.0,0.0,,choices {'box': 200}
+planner,d3,n=955,prior-only selector (best fixed chosen out of fold),balanced,955,0.7528125010300702,vlm_think,0.0,0.0,0.0,,choices {'vlm_think': 955}

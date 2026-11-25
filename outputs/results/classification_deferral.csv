@@ -1,0 +1,406 @@
+dataset,stage0,resolver,budget,encoder_acc,hybrid_acc,delta,ci_lo,ci_hi,ci_lo_nested,ci_hi_nested,routed,resolver_acc_on_routed,usd_per_1k_images,gpu_s_per_1k_images,selection,selected_budget
+cub200,siglip2_so400m16@384-lp-s42,gemini25_flash_t0:classaware-siglip2_so400m16@384+anon,0%,0.88,0.88,0.0,0.0,0.0,,,0,,0.0,0.0,,
+cub200,siglip2_so400m16@384-lp-s42,gemini25_flash_t0:classaware-siglip2_so400m16@384+anon,10%,0.88,0.867,-0.013,-0.024,-0.002,,,100,0.41,0.0335,0.0,,
+cub200,siglip2_so400m16@384-lp-s42,gemini25_flash_t0:classaware-siglip2_so400m16@384+anon,20%,0.88,0.855,-0.025,-0.041,-0.009,,,200,0.475,0.067,0.0,,
+cub200,siglip2_so400m16@384-lp-s42,gemini25_flash_t0:classaware-siglip2_so400m16@384+anon,30%,0.88,0.836,-0.044,-0.063,-0.025,,,300,0.53,0.1005,0.0,,
+cub200,siglip2_so400m16@384-lp-s42,gemini25_flash_t0:classaware-siglip2_so400m16@384+anon,40%,0.88,0.815,-0.065,-0.086,-0.043,,,400,0.5775,0.134,0.0,,
+cub200,siglip2_so400m16@384-lp-s42,gemini25_flash_t0:classaware-siglip2_so400m16@384+anon,selected,0.88,0.8792,-0.0008,-0.0012,-0.0003,-0.009,0.0,2,,0.0008,0.0,cross-fit,0% (mode; 98%)
+cub200,siglip2_so400m16@384-lp-s42,gemini25_flash_t0:classaware-siglip2_so400m16@384+anon,holdout,0.88,0.8769,0.0,0.0,0.0,,,,,,,holdout,0% (chosen on the development half; reported on the held-out half)
+cub200,siglip2_so400m16@384-lp-s42,gemini25_flash_t0:classaware-siglip2_so400m16@384+poc,0%,0.88,0.88,0.0,0.0,0.0,,,0,,0.0,0.0,,
+cub200,siglip2_so400m16@384-lp-s42,gemini25_flash_t0:classaware-siglip2_so400m16@384+poc,10%,0.88,0.883,0.003,-0.004,0.011,,,100,0.57,0.0359,0.0,,
+cub200,siglip2_so400m16@384-lp-s42,gemini25_flash_t0:classaware-siglip2_so400m16@384+poc,20%,0.88,0.883,0.003,-0.006,0.013,,,200,0.615,0.0719,0.0,,
+cub200,siglip2_so400m16@384-lp-s42,gemini25_flash_t0:classaware-siglip2_so400m16@384+poc,30%,0.88,0.883,0.003,-0.007,0.013,,,300,0.6867,0.1078,0.0,,
+cub200,siglip2_so400m16@384-lp-s42,gemini25_flash_t0:classaware-siglip2_so400m16@384+poc,40%,0.88,0.883,0.003,-0.007,0.013,,,400,0.7475,0.1438,0.0,,
+cub200,siglip2_so400m16@384-lp-s42,gemini25_flash_t0:classaware-siglip2_so400m16@384+poc,selected,0.88,0.8799,-0.0001,-0.0068,0.0067,-0.0054,0.0104,140,,0.0503,0.0,cross-fit,10% (mode; 48%)
+cub200,siglip2_so400m16@384-lp-s42,gemini25_flash_t0:classaware-siglip2_so400m16@384+poc,holdout,0.88,0.8769,0.0,0.0,0.0,,,,,,,holdout,0% (chosen on the development half; reported on the held-out half)
+cub200,siglip2_so400m16@384-lp-s42,gemini25_flash_t0:classaware-siglip2_so400m16@384,0%,0.88,0.88,0.0,0.0,0.0,,,0,,0.0,0.0,,
+cub200,siglip2_so400m16@384-lp-s42,gemini25_flash_t0:classaware-siglip2_so400m16@384,10%,0.88,0.875,-0.005,-0.016,0.006,,,100,0.49,0.0344,0.0,,
+cub200,siglip2_so400m16@384-lp-s42,gemini25_flash_t0:classaware-siglip2_so400m16@384,20%,0.88,0.869,-0.011,-0.026,0.004,,,200,0.545,0.0687,0.0,,
+cub200,siglip2_so400m16@384-lp-s42,gemini25_flash_t0:classaware-siglip2_so400m16@384,30%,0.88,0.862,-0.018,-0.035,-0.001,,,300,0.6167,0.1031,0.0,,
+cub200,siglip2_so400m16@384-lp-s42,gemini25_flash_t0:classaware-siglip2_so400m16@384,40%,0.88,0.853,-0.027,-0.045,-0.009,,,400,0.6725,0.1374,0.0,,
+cub200,siglip2_so400m16@384-lp-s42,gemini25_flash_t0:classaware-siglip2_so400m16@384,selected,0.88,0.8768,-0.0032,-0.0054,-0.0012,-0.012,0.0008,22,,0.0077,0.0,cross-fit,0% (mode; 85%)
+cub200,siglip2_so400m16@384-lp-s42,gemini25_flash_t0:classaware-siglip2_so400m16@384,holdout,0.88,0.8769,0.0,0.0,0.0,,,,,,,holdout,0% (chosen on the development half; reported on the held-out half)
+cub200,siglip2_so400m16@384-lp-s42,gemini25_flash_t0,0%,0.88,0.88,0.0,0.0,0.0,,,0,,0.0,0.0,,
+cub200,siglip2_so400m16@384-lp-s42,gemini25_flash_t0,10%,0.88,0.874,-0.006,-0.017,0.005,,,100,0.48,0.0403,0.0,,
+cub200,siglip2_so400m16@384-lp-s42,gemini25_flash_t0,20%,0.88,0.869,-0.011,-0.027,0.004,,,200,0.545,0.0805,0.0,,
+cub200,siglip2_so400m16@384-lp-s42,gemini25_flash_t0,30%,0.88,0.86,-0.02,-0.038,-0.002,,,300,0.61,0.1208,0.0,,
+cub200,siglip2_so400m16@384-lp-s42,gemini25_flash_t0,40%,0.88,0.85,-0.03,-0.049,-0.01,,,400,0.665,0.161,0.0,,
+cub200,siglip2_so400m16@384-lp-s42,gemini25_flash_t0,selected,0.88,0.8762,-0.0038,-0.0063,-0.0014,-0.0114,0.001,27,,0.0111,0.0,cross-fit,0% (mode; 82%)
+cub200,siglip2_so400m16@384-lp-s42,gemini25_flash_t0,holdout,0.88,0.8769,0.0,0.0,0.0,,,,,,,holdout,0% (chosen on the development half; reported on the held-out half)
+cub200,siglip2_so400m16@384-lp-s42,gemini25_flash_t16k,0%,0.88,0.88,0.0,0.0,0.0,,,0,,0.0,0.0,,
+cub200,siglip2_so400m16@384-lp-s42,gemini25_flash_t16k,10%,0.88,0.871,-0.009,-0.02,0.002,,,100,0.45,0.2825,0.0,,
+cub200,siglip2_so400m16@384-lp-s42,gemini25_flash_t16k,20%,0.88,0.867,-0.013,-0.029,0.003,,,200,0.535,0.565,0.0,,
+cub200,siglip2_so400m16@384-lp-s42,gemini25_flash_t16k,30%,0.88,0.86,-0.02,-0.038,-0.002,,,300,0.61,0.8475,0.0,,
+cub200,siglip2_so400m16@384-lp-s42,gemini25_flash_t16k,40%,0.88,0.854,-0.026,-0.046,-0.006,,,400,0.675,1.13,0.0,,
+cub200,siglip2_so400m16@384-lp-s42,gemini25_flash_t16k,selected,0.88,0.8772,-0.0028,-0.0046,-0.0011,-0.0124,0.0,15,,0.0424,0.0,cross-fit,0% (mode; 90%)
+cub200,siglip2_so400m16@384-lp-s42,gemini25_flash_t16k,holdout,0.88,0.8769,0.0,0.0,0.0,,,,,,,holdout,0% (chosen on the development half; reported on the held-out half)
+cub200,siglip2_so400m16@384-lp-s42,gemini25_flash_t1k,0%,0.88,0.88,0.0,0.0,0.0,,,0,,0.0,0.0,,
+cub200,siglip2_so400m16@384-lp-s42,gemini25_flash_t1k,10%,0.88,0.871,-0.009,-0.02,0.002,,,100,0.45,0.2102,0.0,,
+cub200,siglip2_so400m16@384-lp-s42,gemini25_flash_t1k,20%,0.88,0.861,-0.019,-0.035,-0.003,,,200,0.505,0.4204,0.0,,
+cub200,siglip2_so400m16@384-lp-s42,gemini25_flash_t1k,30%,0.88,0.851,-0.029,-0.048,-0.009,,,300,0.58,0.6305,0.0,,
+cub200,siglip2_so400m16@384-lp-s42,gemini25_flash_t1k,40%,0.88,0.837,-0.043,-0.063,-0.022,,,400,0.6325,0.8407,0.0,,
+cub200,siglip2_so400m16@384-lp-s42,gemini25_flash_t1k,selected,0.88,0.8773,-0.0027,-0.0044,-0.0011,-0.0114,0.0,12,,0.0263,0.0,cross-fit,0% (mode; 90%)
+cub200,siglip2_so400m16@384-lp-s42,gemini25_flash_t1k,holdout,0.88,0.8769,0.0,0.0,0.0,,,,,,,holdout,0% (chosen on the development half; reported on the held-out half)
+cub200,siglip2_so400m16@384-lp-s42,gemini25_flash_t4k,0%,0.88,0.88,0.0,0.0,0.0,,,0,,0.0,0.0,,
+cub200,siglip2_so400m16@384-lp-s42,gemini25_flash_t4k,10%,0.88,0.872,-0.008,-0.019,0.003,,,100,0.46,0.2831,0.0,,
+cub200,siglip2_so400m16@384-lp-s42,gemini25_flash_t4k,20%,0.88,0.86,-0.02,-0.036,-0.004,,,200,0.5,0.5662,0.0,,
+cub200,siglip2_so400m16@384-lp-s42,gemini25_flash_t4k,30%,0.88,0.846,-0.034,-0.053,-0.015,,,300,0.5633,0.8492,0.0,,
+cub200,siglip2_so400m16@384-lp-s42,gemini25_flash_t4k,40%,0.88,0.83,-0.05,-0.071,-0.029,,,400,0.615,1.1323,0.0,,
+cub200,siglip2_so400m16@384-lp-s42,gemini25_flash_t4k,selected,0.88,0.8771,-0.0029,-0.0047,-0.0011,-0.0102,0.0,15,,0.0425,0.0,cross-fit,0% (mode; 88%)
+cub200,siglip2_so400m16@384-lp-s42,gemini25_flash_t4k,holdout,0.88,0.8769,0.0,0.0,0.0,,,,,,,holdout,0% (chosen on the development half; reported on the held-out half)
+cub200,siglip2_so400m16@384-lp-s42,gemini31_pro_high,0%,0.88,0.88,0.0,0.0,0.0,,,0,,0.0,0.0,,
+cub200,siglip2_so400m16@384-lp-s42,gemini31_pro_high,10%,0.88,0.884,0.004,-0.006,0.014,,,100,0.58,4.0167,0.0,,
+cub200,siglip2_so400m16@384-lp-s42,gemini31_pro_high,selected,0.88,0.8807,0.0007,-0.006,0.0074,-0.0054,0.013,67,,2.7113,0.0,cross-fit,10% (mode; 68%)
+cub200,siglip2_so400m16@384-lp-s42,gemini31_pro_high,holdout,0.88,0.8769,0.0,0.0,0.0,,,,,,,holdout,0% (chosen on the development half; reported on the held-out half)
+cub200,siglip2_so400m16@384-lp-s42,gemma4_12b,0%,0.88,0.88,0.0,0.0,0.0,,,0,,0.0,0.0,,
+cub200,siglip2_so400m16@384-lp-s42,gemma4_12b,10%,0.88,0.855,-0.025,-0.038,-0.013,,,100,0.29,0.0,47.5,,
+cub200,siglip2_so400m16@384-lp-s42,gemma4_12b,20%,0.88,0.825,-0.055,-0.073,-0.037,,,200,0.325,0.0,95.0,,
+cub200,siglip2_so400m16@384-lp-s42,gemma4_12b,30%,0.88,0.786,-0.094,-0.117,-0.072,,,300,0.3633,0.0,142.6,,
+cub200,siglip2_so400m16@384-lp-s42,gemma4_12b,40%,0.88,0.75,-0.13,-0.155,-0.106,,,400,0.415,0.0,190.1,,
+cub200,siglip2_so400m16@384-lp-s42,gemma4_12b,selected,0.88,0.88,0.0,0.0,0.0,-0.0044,0.0,0,,0.0,0.0,cross-fit,0% (mode; 100%)
+cub200,siglip2_so400m16@384-lp-s42,gemma4_12b,holdout,0.88,0.8769,0.0,0.0,0.0,,,,,,,holdout,0% (chosen on the development half; reported on the held-out half)
+cub200,siglip2_so400m16@384-lp-s42,qwen3vl_8b:classaware-siglip2_so400m16@384+anon,0%,0.88,0.88,0.0,0.0,0.0,,,0,,0.0,0.0,,
+cub200,siglip2_so400m16@384-lp-s42,qwen3vl_8b:classaware-siglip2_so400m16@384+anon,10%,0.88,0.852,-0.028,-0.04,-0.016,,,100,0.26,0.0,19.6,,
+cub200,siglip2_so400m16@384-lp-s42,qwen3vl_8b:classaware-siglip2_so400m16@384+anon,20%,0.88,0.818,-0.062,-0.08,-0.045,,,200,0.29,0.0,39.1,,
+cub200,siglip2_so400m16@384-lp-s42,qwen3vl_8b:classaware-siglip2_so400m16@384+anon,30%,0.88,0.764,-0.116,-0.139,-0.094,,,300,0.29,0.0,58.7,,
+cub200,siglip2_so400m16@384-lp-s42,qwen3vl_8b:classaware-siglip2_so400m16@384+anon,40%,0.88,0.716,-0.164,-0.19,-0.139,,,400,0.33,0.0,78.3,,
+cub200,siglip2_so400m16@384-lp-s42,qwen3vl_8b:classaware-siglip2_so400m16@384+anon,selected,0.88,0.88,0.0,0.0,0.0,0.0,0.0,0,,0.0,0.0,cross-fit,0% (mode; 100%)
+cub200,siglip2_so400m16@384-lp-s42,qwen3vl_8b:classaware-siglip2_so400m16@384+anon,holdout,0.88,0.8769,0.0,0.0,0.0,,,,,,,holdout,0% (chosen on the development half; reported on the held-out half)
+cub200,siglip2_so400m16@384-lp-s42,qwen3vl_8b:classaware-siglip2_so400m16@384+poc,0%,0.88,0.88,0.0,0.0,0.0,,,0,,0.0,0.0,,
+cub200,siglip2_so400m16@384-lp-s42,qwen3vl_8b:classaware-siglip2_so400m16@384+poc,10%,0.88,0.87,-0.01,-0.02,-0.001,,,100,0.44,0.0,39.9,,
+cub200,siglip2_so400m16@384-lp-s42,qwen3vl_8b:classaware-siglip2_so400m16@384+poc,20%,0.88,0.869,-0.011,-0.023,0.001,,,200,0.545,0.0,79.7,,
+cub200,siglip2_so400m16@384-lp-s42,qwen3vl_8b:classaware-siglip2_so400m16@384+poc,30%,0.88,0.867,-0.013,-0.025,-0.001,,,300,0.6333,0.0,119.6,,
+cub200,siglip2_so400m16@384-lp-s42,qwen3vl_8b:classaware-siglip2_so400m16@384+poc,40%,0.88,0.865,-0.015,-0.027,-0.003,,,400,0.7025,0.0,159.4,,
+cub200,siglip2_so400m16@384-lp-s42,qwen3vl_8b:classaware-siglip2_so400m16@384+poc,selected,0.88,0.8794,-0.0006,-0.001,-0.0002,-0.0082,0.0,5,,0.0,2.0,cross-fit,0% (mode; 98%)
+cub200,siglip2_so400m16@384-lp-s42,qwen3vl_8b:classaware-siglip2_so400m16@384+poc,holdout,0.88,0.8769,0.0,0.0,0.0,,,,,,,holdout,0% (chosen on the development half; reported on the held-out half)
+cub200,siglip2_so400m16@384-lp-s42,qwen3vl_8b:classaware-siglip2_so400m16@384,0%,0.88,0.88,0.0,0.0,0.0,,,0,,0.0,0.0,,
+cub200,siglip2_so400m16@384-lp-s42,qwen3vl_8b:classaware-siglip2_so400m16@384,10%,0.88,0.861,-0.019,-0.032,-0.007,,,100,0.35,0.0,38.2,,
+cub200,siglip2_so400m16@384-lp-s42,qwen3vl_8b:classaware-siglip2_so400m16@384,20%,0.88,0.85,-0.03,-0.047,-0.014,,,200,0.45,0.0,76.5,,
+cub200,siglip2_so400m16@384-lp-s42,qwen3vl_8b:classaware-siglip2_so400m16@384,30%,0.88,0.821,-0.059,-0.08,-0.039,,,300,0.48,0.0,114.7,,
+cub200,siglip2_so400m16@384-lp-s42,qwen3vl_8b:classaware-siglip2_so400m16@384,40%,0.88,0.795,-0.085,-0.109,-0.062,,,400,0.5275,0.0,152.9,,
+cub200,siglip2_so400m16@384-lp-s42,qwen3vl_8b:classaware-siglip2_so400m16@384,selected,0.88,0.88,0.0,0.0,0.0,-0.0082,0.0,0,,0.0,0.0,cross-fit,0% (mode; 100%)
+cub200,siglip2_so400m16@384-lp-s42,qwen3vl_8b:classaware-siglip2_so400m16@384,holdout,0.88,0.8769,0.0,0.0,0.0,,,,,,,holdout,0% (chosen on the development half; reported on the held-out half)
+cub200,siglip2_so400m16@384-lp-s42,qwen3vl_8b:cot,0%,0.88,0.88,0.0,0.0,0.0,,,0,,0.0,0.0,,
+cub200,siglip2_so400m16@384-lp-s42,qwen3vl_8b,0%,0.88,0.88,0.0,0.0,0.0,,,0,,0.0,0.0,,
+cub200,siglip2_so400m16@384-lp-s42,qwen3vl_8b,10%,0.88,0.857,-0.023,-0.036,-0.011,,,100,0.31,0.0,36.6,,
+cub200,siglip2_so400m16@384-lp-s42,qwen3vl_8b,20%,0.88,0.837,-0.043,-0.06,-0.026,,,200,0.385,0.0,73.1,,
+cub200,siglip2_so400m16@384-lp-s42,qwen3vl_8b,30%,0.88,0.804,-0.076,-0.097,-0.054,,,300,0.4233,0.0,109.7,,
+cub200,siglip2_so400m16@384-lp-s42,qwen3vl_8b,40%,0.88,0.769,-0.111,-0.135,-0.087,,,400,0.4625,0.0,146.2,,
+cub200,siglip2_so400m16@384-lp-s42,qwen3vl_8b,selected,0.88,0.88,0.0,0.0,0.0,,,0,,0.0,0.0,validation,0%
+cub200,siglip2_so400m16@384-lp-s42,qwen3vl_8b,holdout,0.88,0.8769,0.0,0.0,0.0,,,,,,,holdout,0% (chosen on the development half; reported on the held-out half)
+cub200,siglip2_so400m16@384-lp-s42,ensemble:dinov3_vitb16@512_siglip2_so400m16@384,0%,0.88,0.88,0.0,0.0,0.0,,,0,,0.0,0.0,,
+cub200,siglip2_so400m16@384-lp-s42,ensemble:dinov3_vitb16@512_siglip2_so400m16@384,10%,0.88,0.889,0.009,0.0,0.019,,,100,0.63,0.0,0.0,,
+cub200,siglip2_so400m16@384-lp-s42,ensemble:dinov3_vitb16@512_siglip2_so400m16@384,20%,0.88,0.898,0.018,0.007,0.03,,,200,0.69,0.0,0.0,,
+cub200,siglip2_so400m16@384-lp-s42,ensemble:dinov3_vitb16@512_siglip2_so400m16@384,30%,0.88,0.902,0.022,0.01,0.035,,,300,0.75,0.0,0.0,,
+cub200,siglip2_so400m16@384-lp-s42,ensemble:dinov3_vitb16@512_siglip2_so400m16@384,40%,0.88,0.903,0.023,0.011,0.036,,,400,0.7975,0.0,0.0,,
+cub200,siglip2_so400m16@384-lp-s42,ensemble:dinov3_vitb16@512_siglip2_so400m16@384,selected,0.88,0.9015,0.0215,0.0096,0.0344,0.0054,0.034,345,,0.0,0.0,cross-fit,40% (mode; 50%)
+cub200,siglip2_so400m16@384-lp-s42,ensemble:dinov3_vitb16@512_siglip2_so400m16@384,holdout,0.88,0.9009,0.0239,0.0103,0.0393,,,,,,,holdout,40% (chosen on the development half; reported on the held-out half)
+cub200,dinov2_vitb14@518-lp-s42,qwen3vl_8b:classaware-dinov2_vitb14@518,0%,0.892,0.892,0.0,0.0,0.0,,,0,,0.0,0.0,,
+cub200,dinov2_vitb14@518-lp-s42,qwen3vl_8b:classaware-dinov2_vitb14@518,10%,0.892,0.893,0.001,-0.011,0.013,,,100,0.42,0.0,36.1,,
+cub200,dinov2_vitb14@518-lp-s42,qwen3vl_8b:classaware-dinov2_vitb14@518,20%,0.892,0.863,-0.029,-0.047,-0.012,,,200,0.455,0.0,72.2,,
+cub200,dinov2_vitb14@518-lp-s42,qwen3vl_8b:classaware-dinov2_vitb14@518,30%,0.892,0.833,-0.059,-0.08,-0.039,,,300,0.5,0.0,108.2,,
+cub200,dinov2_vitb14@518-lp-s42,qwen3vl_8b:classaware-dinov2_vitb14@518,40%,0.892,0.812,-0.08,-0.103,-0.057,,,400,0.55,0.0,144.3,,
+cub200,dinov2_vitb14@518-lp-s42,qwen3vl_8b:classaware-dinov2_vitb14@518,selected,0.892,0.892,0.0,0.0,0.0,,,0,,0.0,0.0,validation,0%
+cub200,dinov2_vitb14@518-lp-s42,qwen3vl_8b:classaware-dinov2_vitb14@518,holdout,0.892,0.8923,-0.0068,-0.0205,0.0068,,,,,,,holdout,10% (chosen on the development half; reported on the held-out half)
+cub200,dinov2_vitb14@518-lp-s42,qwen3vl_8b,0%,0.892,0.892,0.0,0.0,0.0,,,0,,0.0,0.0,,
+cub200,dinov2_vitb14@518-lp-s42,qwen3vl_8b,10%,0.892,0.896,0.004,-0.007,0.015,,,100,0.45,0.0,34.8,,
+cub200,dinov2_vitb14@518-lp-s42,qwen3vl_8b,20%,0.892,0.858,-0.034,-0.053,-0.016,,,200,0.43,0.0,69.7,,
+cub200,dinov2_vitb14@518-lp-s42,qwen3vl_8b,30%,0.892,0.815,-0.077,-0.099,-0.055,,,300,0.44,0.0,104.5,,
+cub200,dinov2_vitb14@518-lp-s42,qwen3vl_8b,40%,0.892,0.775,-0.117,-0.142,-0.092,,,400,0.4575,0.0,139.4,,
+cub200,dinov2_vitb14@518-lp-s42,qwen3vl_8b,selected,0.892,0.892,0.0,0.0,0.0,,,0,,0.0,0.0,validation,0%
+cub200,dinov2_vitb14@518-lp-s42,qwen3vl_8b,holdout,0.892,0.8974,-0.0017,-0.0154,0.012,,,,,,,holdout,10% (chosen on the development half; reported on the held-out half)
+cub200,dinov2_vitb14@518-lp-s42,ensemble:dinov2_vitb14@518_siglip2_so400m16@384,0%,0.892,0.892,0.0,0.0,0.0,,,0,,0.0,0.0,,
+cub200,dinov2_vitb14@518-lp-s42,ensemble:dinov2_vitb14@518_siglip2_so400m16@384,10%,0.892,0.897,0.005,-0.004,0.015,,,100,0.46,0.0,0.0,,
+cub200,dinov2_vitb14@518-lp-s42,ensemble:dinov2_vitb14@518_siglip2_so400m16@384,20%,0.892,0.9,0.008,-0.004,0.02,,,200,0.64,0.0,0.0,,
+cub200,dinov2_vitb14@518-lp-s42,ensemble:dinov2_vitb14@518_siglip2_so400m16@384,30%,0.892,0.897,0.005,-0.008,0.017,,,300,0.7133,0.0,0.0,,
+cub200,dinov2_vitb14@518-lp-s42,ensemble:dinov2_vitb14@518_siglip2_so400m16@384,40%,0.892,0.897,0.005,-0.008,0.017,,,400,0.7625,0.0,0.0,,
+cub200,dinov2_vitb14@518-lp-s42,ensemble:dinov2_vitb14@518_siglip2_so400m16@384,selected,0.892,0.8964,0.0044,-0.0055,0.0143,-0.0062,0.017,160,,0.0,0.0,cross-fit,20% (mode; 70%)
+cub200,dinov2_vitb14@518-lp-s42,ensemble:dinov2_vitb14@518_siglip2_so400m16@384,holdout,0.892,0.8957,-0.0034,-0.0188,0.012,,,,,,,holdout,20% (chosen on the development half; reported on the held-out half)
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini25_flash_t0:classaware-siglip2_so400m16@384+anon,0%,0.854,0.854,0.0,0.0,0.0,,,0,,0.0,0.0,,
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini25_flash_t0:classaware-siglip2_so400m16@384+anon,10%,0.854,0.845,-0.009,-0.021,0.003,,,100,0.3,0.0345,0.0,,
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini25_flash_t0:classaware-siglip2_so400m16@384+anon,20%,0.854,0.818,-0.036,-0.055,-0.018,,,200,0.35,0.0691,0.0,,
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini25_flash_t0:classaware-siglip2_so400m16@384+anon,30%,0.854,0.787,-0.067,-0.089,-0.045,,,300,0.4133,0.1036,0.0,,
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini25_flash_t0:classaware-siglip2_so400m16@384+anon,40%,0.854,0.758,-0.096,-0.121,-0.071,,,400,0.445,0.1381,0.0,,
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini25_flash_t0:classaware-siglip2_so400m16@384+anon,selected,0.854,0.8529,-0.0011,-0.0019,-0.0003,-0.0082,0.0,5,,0.0017,0.0,cross-fit,0% (mode; 95%)
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini25_flash_t0:classaware-siglip2_so400m16@384+anon,holdout,0.854,0.878,0.0,0.0,0.0,,,,,,,holdout,0% (chosen on the development half; reported on the held-out half)
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini25_flash_t0:classaware-siglip2_so400m16@384+poc,0%,0.854,0.854,0.0,0.0,0.0,,,0,,0.0,0.0,,
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini25_flash_t0:classaware-siglip2_so400m16@384+poc,10%,0.854,0.862,0.008,0.0,0.016,,,100,0.47,0.037,0.0,,
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini25_flash_t0:classaware-siglip2_so400m16@384+poc,20%,0.854,0.868,0.014,0.004,0.025,,,200,0.6,0.0741,0.0,,
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini25_flash_t0:classaware-siglip2_so400m16@384+poc,30%,0.854,0.87,0.016,0.004,0.028,,,300,0.69,0.1111,0.0,,
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini25_flash_t0:classaware-siglip2_so400m16@384+poc,40%,0.854,0.872,0.018,0.006,0.03,,,400,0.73,0.1482,0.0,,
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini25_flash_t0:classaware-siglip2_so400m16@384+poc,selected,0.854,0.8695,0.0155,0.0046,0.0271,0.0002,0.0266,350,,0.1297,0.0,cross-fit,40% (mode; 70%)
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini25_flash_t0:classaware-siglip2_so400m16@384+poc,holdout,0.854,0.896,0.018,0.0,0.036,,,,,,,holdout,40% (chosen on the development half; reported on the held-out half)
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini25_flash_t0:classaware-siglip2_so400m16@384,0%,0.854,0.854,0.0,0.0,0.0,,,0,,0.0,0.0,,
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini25_flash_t0:classaware-siglip2_so400m16@384,10%,0.854,0.868,0.014,0.002,0.026,,,100,0.53,0.0356,0.0,,
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini25_flash_t0:classaware-siglip2_so400m16@384,20%,0.854,0.862,0.008,-0.008,0.025,,,200,0.57,0.0712,0.0,,
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini25_flash_t0:classaware-siglip2_so400m16@384,30%,0.854,0.842,-0.012,-0.032,0.009,,,300,0.5967,0.1069,0.0,,
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini25_flash_t0:classaware-siglip2_so400m16@384,40%,0.854,0.838,-0.016,-0.039,0.007,,,400,0.645,0.1425,0.0,,
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini25_flash_t0:classaware-siglip2_so400m16@384,selected,0.854,0.8648,0.0107,-0.0003,0.0221,-0.0052,0.0248,107,,0.0383,0.0,cross-fit,10% (mode; 82%)
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini25_flash_t0:classaware-siglip2_so400m16@384,holdout,0.854,0.902,0.024,0.008,0.04,,,,,,,holdout,10% (chosen on the development half; reported on the held-out half)
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini25_flash_t0,0%,0.854,0.854,0.0,0.0,0.0,,,0,,0.0,0.0,,
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini25_flash_t0,10%,0.854,0.869,0.015,0.004,0.027,,,100,0.54,0.0573,0.0,,
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini25_flash_t0,20%,0.854,0.869,0.015,-0.001,0.031,,,200,0.605,0.1145,0.0,,
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini25_flash_t0,30%,0.854,0.863,0.009,-0.01,0.029,,,300,0.6667,0.1718,0.0,,
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini25_flash_t0,40%,0.854,0.851,-0.003,-0.025,0.02,,,400,0.6775,0.2291,0.0,,
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini25_flash_t0,selected,0.854,0.8659,0.0119,-0.0005,0.0248,-0.0042,0.0294,145,,0.083,0.0,cross-fit,10% (mode; 58%)
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini25_flash_t0,holdout,0.854,0.898,0.02,0.004,0.036,,,,,,,holdout,10% (chosen on the development half; reported on the held-out half)
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini25_flash_t16k,0%,0.854,0.854,0.0,0.0,0.0,,,0,,0.0,0.0,,
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini25_flash_t16k,10%,0.854,0.864,0.01,-0.002,0.023,,,100,0.49,0.3227,0.0,,
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini25_flash_t16k,20%,0.854,0.856,0.002,-0.015,0.019,,,200,0.54,0.6454,0.0,,
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini25_flash_t16k,30%,0.854,0.85,-0.004,-0.024,0.017,,,300,0.6233,0.9681,0.0,,
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini25_flash_t16k,40%,0.854,0.836,-0.018,-0.041,0.005,,,400,0.64,1.2908,0.0,,
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini25_flash_t16k,selected,0.854,0.8599,0.0059,-0.0053,0.0171,-0.0092,0.0212,100,,0.3227,0.0,cross-fit,10% (mode; 80%)
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini25_flash_t16k,holdout,0.854,0.892,0.014,-0.002,0.032,,,,,,,holdout,10% (chosen on the development half; reported on the held-out half)
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini25_flash_t1k,0%,0.854,0.854,0.0,0.0,0.0,,,0,,0.0,0.0,,
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini25_flash_t1k,10%,0.854,0.867,0.013,0.002,0.025,,,100,0.52,0.1992,0.0,,
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini25_flash_t1k,20%,0.854,0.862,0.008,-0.009,0.025,,,200,0.57,0.3983,0.0,,
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini25_flash_t1k,30%,0.854,0.847,-0.007,-0.027,0.014,,,300,0.6133,0.5975,0.0,,
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini25_flash_t1k,40%,0.854,0.835,-0.019,-0.042,0.005,,,400,0.6375,0.7966,0.0,,
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini25_flash_t1k,selected,0.854,0.8648,0.0107,-0.001,0.023,-0.0058,0.024,117,,0.234,0.0,cross-fit,10% (mode; 82%)
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini25_flash_t1k,holdout,0.854,0.894,0.016,0.002,0.032,,,,,,,holdout,10% (chosen on the development half; reported on the held-out half)
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini25_flash_t4k,0%,0.854,0.854,0.0,0.0,0.0,,,0,,0.0,0.0,,
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini25_flash_t4k,10%,0.854,0.866,0.012,-0.001,0.025,,,100,0.51,0.2955,0.0,,
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini25_flash_t4k,20%,0.854,0.862,0.008,-0.009,0.026,,,200,0.57,0.5909,0.0,,
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini25_flash_t4k,30%,0.854,0.851,-0.003,-0.023,0.019,,,300,0.6267,0.8864,0.0,,
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini25_flash_t4k,40%,0.854,0.839,-0.015,-0.039,0.009,,,400,0.6475,1.1819,0.0,,
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini25_flash_t4k,selected,0.854,0.8609,0.007,-0.0052,0.0198,-0.0076,0.0242,127,,0.3767,0.0,cross-fit,10% (mode; 62%)
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini25_flash_t4k,holdout,0.854,0.89,0.012,-0.004,0.028,,,,,,,holdout,10% (chosen on the development half; reported on the held-out half)
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini31_pro_high,0%,0.854,0.854,0.0,0.0,0.0,,,0,,0.0,0.0,,
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini31_pro_high,10%,0.854,0.887,0.033,0.021,0.046,,,100,0.72,2.6989,0.0,,
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini31_pro_high,selected,0.854,0.887,0.033,0.021,0.046,0.0084,0.045,100,,2.6989,0.0,cross-fit,10% (mode; 100%)
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini31_pro_high,holdout,0.854,0.908,0.03,0.014,0.048,,,,,,,holdout,10% (chosen on the development half; reported on the held-out half)
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemma4_12b,0%,0.854,0.854,0.0,0.0,0.0,,,0,,0.0,0.0,,
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemma4_12b,10%,0.854,0.855,0.001,-0.011,0.013,,,100,0.4,0.0,70.7,,
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemma4_12b,20%,0.854,0.838,-0.016,-0.034,0.003,,,200,0.45,0.0,141.5,,
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemma4_12b,30%,0.854,0.798,-0.056,-0.078,-0.033,,,300,0.45,0.0,212.2,,
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemma4_12b,40%,0.854,0.762,-0.092,-0.118,-0.065,,,400,0.455,0.0,283.0,,
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemma4_12b,selected,0.854,0.8527,-0.0013,-0.0077,0.005,-0.0094,0.011,50,,0.0,35.4,cross-fit,0% (mode; 50%)
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemma4_12b,holdout,0.854,0.878,0.0,0.0,0.0,,,,,,,holdout,0% (chosen on the development half; reported on the held-out half)
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,qwen3vl_8b:classaware-siglip2_so400m16@384+anon,0%,0.854,0.854,0.0,0.0,0.0,,,0,,0.0,0.0,,
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,qwen3vl_8b:classaware-siglip2_so400m16@384+anon,10%,0.854,0.835,-0.019,-0.031,-0.007,,,100,0.2,0.0,50.2,,
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,qwen3vl_8b:classaware-siglip2_so400m16@384+anon,20%,0.854,0.798,-0.056,-0.074,-0.038,,,200,0.25,0.0,100.4,,
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,qwen3vl_8b:classaware-siglip2_so400m16@384+anon,30%,0.854,0.747,-0.107,-0.13,-0.085,,,300,0.28,0.0,150.5,,
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,qwen3vl_8b:classaware-siglip2_so400m16@384+anon,40%,0.854,0.696,-0.158,-0.183,-0.133,,,400,0.29,0.0,200.7,,
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,qwen3vl_8b:classaware-siglip2_so400m16@384+anon,selected,0.854,0.854,0.0,0.0,0.0,-0.0062,0.0,0,,0.0,0.0,cross-fit,0% (mode; 100%)
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,qwen3vl_8b:classaware-siglip2_so400m16@384+anon,holdout,0.854,0.878,0.0,0.0,0.0,,,,,,,holdout,0% (chosen on the development half; reported on the held-out half)
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,qwen3vl_8b:classaware-siglip2_so400m16@384+poc,0%,0.854,0.854,0.0,0.0,0.0,,,0,,0.0,0.0,,
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,qwen3vl_8b:classaware-siglip2_so400m16@384+poc,10%,0.854,0.853,-0.001,-0.01,0.008,,,100,0.38,0.0,92.4,,
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,qwen3vl_8b:classaware-siglip2_so400m16@384+poc,20%,0.854,0.849,-0.005,-0.018,0.008,,,200,0.505,0.0,184.8,,
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,qwen3vl_8b:classaware-siglip2_so400m16@384+poc,30%,0.854,0.839,-0.015,-0.03,-0.001,,,300,0.5867,0.0,277.2,,
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,qwen3vl_8b:classaware-siglip2_so400m16@384+poc,40%,0.854,0.83,-0.024,-0.041,-0.008,,,400,0.625,0.0,369.6,,
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,qwen3vl_8b:classaware-siglip2_so400m16@384+poc,selected,0.854,0.8518,-0.0022,-0.0055,0.0009,-0.0078,0.0076,37,,0.0,34.6,cross-fit,0% (mode; 68%)
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,qwen3vl_8b:classaware-siglip2_so400m16@384+poc,holdout,0.854,0.878,0.0,0.0,0.0,,,,,,,holdout,0% (chosen on the development half; reported on the held-out half)
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,qwen3vl_8b:classaware-siglip2_so400m16@384,0%,0.854,0.854,0.0,0.0,0.0,,,0,,0.0,0.0,,
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,qwen3vl_8b:classaware-siglip2_so400m16@384,10%,0.854,0.852,-0.002,-0.014,0.01,,,100,0.37,0.0,78.7,,
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,qwen3vl_8b:classaware-siglip2_so400m16@384,20%,0.854,0.843,-0.011,-0.028,0.006,,,200,0.475,0.0,157.5,,
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,qwen3vl_8b:classaware-siglip2_so400m16@384,30%,0.854,0.823,-0.031,-0.052,-0.01,,,300,0.5333,0.0,236.2,,
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,qwen3vl_8b:classaware-siglip2_so400m16@384,40%,0.854,0.8,-0.054,-0.078,-0.03,,,400,0.55,0.0,314.9,,
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,qwen3vl_8b:classaware-siglip2_so400m16@384,selected,0.854,0.8517,-0.0023,-0.0054,0.0008,-0.0112,0.0068,25,,0.0,19.7,cross-fit,0% (mode; 75%)
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,qwen3vl_8b:classaware-siglip2_so400m16@384,holdout,0.854,0.878,0.0,0.0,0.0,,,,,,,holdout,0% (chosen on the development half; reported on the held-out half)
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,qwen3vl_8b,0%,0.854,0.854,0.0,0.0,0.0,,,0,,0.0,0.0,,
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,qwen3vl_8b,10%,0.854,0.861,0.007,-0.006,0.021,,,100,0.46,0.0,42.9,,
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,qwen3vl_8b,20%,0.854,0.849,-0.005,-0.023,0.013,,,200,0.505,0.0,85.9,,
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,qwen3vl_8b,30%,0.854,0.824,-0.03,-0.052,-0.007,,,300,0.5367,0.0,128.8,,
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,qwen3vl_8b,40%,0.854,0.799,-0.055,-0.08,-0.029,,,400,0.5475,0.0,171.8,,
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,qwen3vl_8b,selected,0.854,0.854,0.0,0.0,0.0,,,0,,0.0,0.0,validation,0%
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,qwen3vl_8b,holdout,0.854,0.888,0.01,-0.006,0.028,,,,,,,holdout,10% (chosen on the development half; reported on the held-out half)
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,ensemble:dinov3_vitb16@512_siglip2_so400m16@384,0%,0.854,0.854,0.0,0.0,0.0,,,0,,0.0,0.0,,
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,ensemble:dinov3_vitb16@512_siglip2_so400m16@384,10%,0.854,0.866,0.012,0.001,0.023,,,100,0.51,0.0,0.0,,
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,ensemble:dinov3_vitb16@512_siglip2_so400m16@384,20%,0.854,0.868,0.014,-0.001,0.029,,,200,0.6,0.0,0.0,,
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,ensemble:dinov3_vitb16@512_siglip2_so400m16@384,30%,0.854,0.868,0.014,-0.001,0.029,,,300,0.6833,0.0,0.0,,
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,ensemble:dinov3_vitb16@512_siglip2_so400m16@384,40%,0.854,0.87,0.016,0.0,0.032,,,400,0.725,0.0,0.0,,
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,ensemble:dinov3_vitb16@512_siglip2_so400m16@384,selected,0.854,0.8649,0.0109,-0.0023,0.0246,-0.0034,0.0298,262,,0.0,0.0,cross-fit,40% (mode; 42%)
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,ensemble:dinov3_vitb16@512_siglip2_so400m16@384,holdout,0.854,0.886,0.008,-0.012,0.03,,,,,,,holdout,40% (chosen on the development half; reported on the held-out half)
+fgvc_aircraft,dinov2_vitb14@518-lp-s42,qwen3vl_8b:classaware-dinov2_vitb14@518,0%,0.763,0.763,0.0,0.0,0.0,,,0,,0.0,0.0,,
+fgvc_aircraft,dinov2_vitb14@518-lp-s42,qwen3vl_8b:classaware-dinov2_vitb14@518,10%,0.763,0.764,0.001,-0.009,0.011,,,100,0.4,0.0,75.7,,
+fgvc_aircraft,dinov2_vitb14@518-lp-s42,qwen3vl_8b:classaware-dinov2_vitb14@518,20%,0.763,0.77,0.007,-0.009,0.023,,,200,0.455,0.0,151.4,,
+fgvc_aircraft,dinov2_vitb14@518-lp-s42,qwen3vl_8b:classaware-dinov2_vitb14@518,30%,0.763,0.768,0.005,-0.015,0.025,,,300,0.47,0.0,227.1,,
+fgvc_aircraft,dinov2_vitb14@518-lp-s42,qwen3vl_8b:classaware-dinov2_vitb14@518,40%,0.763,0.753,-0.01,-0.034,0.014,,,400,0.49,0.0,302.8,,
+fgvc_aircraft,dinov2_vitb14@518-lp-s42,qwen3vl_8b:classaware-dinov2_vitb14@518,selected,0.763,0.764,0.001,-0.009,0.011,,,100,,0.0,75.7,validation,10%
+fgvc_aircraft,dinov2_vitb14@518-lp-s42,qwen3vl_8b:classaware-dinov2_vitb14@518,holdout,0.763,0.776,0.0,0.0,0.0,,,,,,,holdout,0% (chosen on the development half; reported on the held-out half)
+fgvc_aircraft,dinov2_vitb14@518-lp-s42,qwen3vl_8b,0%,0.763,0.763,0.0,0.0,0.0,,,0,,0.0,0.0,,
+fgvc_aircraft,dinov2_vitb14@518-lp-s42,qwen3vl_8b,10%,0.763,0.761,-0.002,-0.012,0.008,,,100,0.37,0.0,43.4,,
+fgvc_aircraft,dinov2_vitb14@518-lp-s42,qwen3vl_8b,20%,0.763,0.767,0.004,-0.012,0.02,,,200,0.44,0.0,86.7,,
+fgvc_aircraft,dinov2_vitb14@518-lp-s42,qwen3vl_8b,30%,0.763,0.771,0.008,-0.013,0.029,,,300,0.48,0.0,130.1,,
+fgvc_aircraft,dinov2_vitb14@518-lp-s42,qwen3vl_8b,40%,0.763,0.756,-0.007,-0.031,0.017,,,400,0.4975,0.0,173.4,,
+fgvc_aircraft,dinov2_vitb14@518-lp-s42,qwen3vl_8b,selected,0.763,0.761,-0.002,-0.012,0.008,,,100,,0.0,43.4,validation,10%
+fgvc_aircraft,dinov2_vitb14@518-lp-s42,qwen3vl_8b,holdout,0.763,0.776,0.0,0.0,0.0,,,,,,,holdout,0% (chosen on the development half; reported on the held-out half)
+stanford_cars,siglip2_so400m16@384-lp-s42,gemini25_flash_t0:classaware-siglip2_so400m16@384+anon,0%,0.966,0.966,0.0,0.0,0.0,,,0,,0.0,0.0,,
+stanford_cars,siglip2_so400m16@384-lp-s42,gemini25_flash_t0:classaware-siglip2_so400m16@384+anon,10%,0.966,0.948,-0.018,-0.03,-0.006,,,100,0.59,0.0332,0.0,,
+stanford_cars,siglip2_so400m16@384-lp-s42,gemini25_flash_t0:classaware-siglip2_so400m16@384+anon,20%,0.966,0.921,-0.045,-0.061,-0.029,,,200,0.635,0.0664,0.0,,
+stanford_cars,siglip2_so400m16@384-lp-s42,gemini25_flash_t0:classaware-siglip2_so400m16@384+anon,30%,0.966,0.901,-0.065,-0.083,-0.048,,,300,0.6767,0.0996,0.0,,
+stanford_cars,siglip2_so400m16@384-lp-s42,gemini25_flash_t0:classaware-siglip2_so400m16@384+anon,40%,0.966,0.897,-0.069,-0.087,-0.051,,,400,0.745,0.1328,0.0,,
+stanford_cars,siglip2_so400m16@384-lp-s42,gemini25_flash_t0:classaware-siglip2_so400m16@384+anon,selected,0.966,0.966,0.0,0.0,0.0,-0.0058,0.0,0,,0.0,0.0,cross-fit,0% (mode; 100%)
+stanford_cars,siglip2_so400m16@384-lp-s42,gemini25_flash_t0:classaware-siglip2_so400m16@384+anon,holdout,0.966,0.9684,0.0,0.0,0.0,,,,,,,holdout,0% (chosen on the development half; reported on the held-out half)
+stanford_cars,siglip2_so400m16@384-lp-s42,gemini25_flash_t0:classaware-siglip2_so400m16@384+poc,0%,0.966,0.966,0.0,0.0,0.0,,,0,,0.0,0.0,,
+stanford_cars,siglip2_so400m16@384-lp-s42,gemini25_flash_t0:classaware-siglip2_so400m16@384+poc,10%,0.966,0.963,-0.003,-0.009,0.004,,,100,0.74,0.0386,0.0,,
+stanford_cars,siglip2_so400m16@384-lp-s42,gemini25_flash_t0:classaware-siglip2_so400m16@384+poc,20%,0.966,0.959,-0.007,-0.015,0.001,,,200,0.825,0.0772,0.0,,
+stanford_cars,siglip2_so400m16@384-lp-s42,gemini25_flash_t0:classaware-siglip2_so400m16@384+poc,30%,0.966,0.951,-0.015,-0.024,-0.006,,,300,0.8433,0.1158,0.0,,
+stanford_cars,siglip2_so400m16@384-lp-s42,gemini25_flash_t0:classaware-siglip2_so400m16@384+poc,40%,0.966,0.946,-0.02,-0.03,-0.01,,,400,0.8675,0.1545,0.0,,
+stanford_cars,siglip2_so400m16@384-lp-s42,gemini25_flash_t0:classaware-siglip2_so400m16@384+poc,selected,0.966,0.9655,-0.0005,-0.001,-0.0001,-0.0042,0.0008,5,,0.0019,0.0,cross-fit,0% (mode; 95%)
+stanford_cars,siglip2_so400m16@384-lp-s42,gemini25_flash_t0:classaware-siglip2_so400m16@384+poc,holdout,0.966,0.9684,0.0,0.0,0.0,,,,,,,holdout,0% (chosen on the development half; reported on the held-out half)
+stanford_cars,siglip2_so400m16@384-lp-s42,gemini25_flash_t0:classaware-siglip2_so400m16@384,0%,0.966,0.966,0.0,0.0,0.0,,,0,,0.0,0.0,,
+stanford_cars,siglip2_so400m16@384-lp-s42,gemini25_flash_t0:classaware-siglip2_so400m16@384,10%,0.966,0.964,-0.002,-0.01,0.007,,,100,0.75,0.0373,0.0,,
+stanford_cars,siglip2_so400m16@384-lp-s42,gemini25_flash_t0:classaware-siglip2_so400m16@384,20%,0.966,0.961,-0.005,-0.015,0.005,,,200,0.835,0.0746,0.0,,
+stanford_cars,siglip2_so400m16@384-lp-s42,gemini25_flash_t0:classaware-siglip2_so400m16@384,30%,0.966,0.956,-0.01,-0.021,0.001,,,300,0.86,0.1119,0.0,,
+stanford_cars,siglip2_so400m16@384-lp-s42,gemini25_flash_t0:classaware-siglip2_so400m16@384,40%,0.966,0.954,-0.012,-0.023,-0.001,,,400,0.8875,0.1491,0.0,,
+stanford_cars,siglip2_so400m16@384-lp-s42,gemini25_flash_t0:classaware-siglip2_so400m16@384,selected,0.966,0.9641,-0.0018,-0.0039,0.0001,-0.0064,0.0026,22,,0.0084,0.0,cross-fit,0% (mode; 78%)
+stanford_cars,siglip2_so400m16@384-lp-s42,gemini25_flash_t0:classaware-siglip2_so400m16@384,holdout,0.966,0.9684,0.0,0.0,0.0,,,,,,,holdout,0% (chosen on the development half; reported on the held-out half)
+stanford_cars,siglip2_so400m16@384-lp-s42,gemini25_flash_t0,0%,0.966,0.966,0.0,0.0,0.0,,,0,,0.0,0.0,,
+stanford_cars,siglip2_so400m16@384-lp-s42,gemini25_flash_t0,10%,0.966,0.958,-0.008,-0.016,0.001,,,100,0.69,0.0436,0.0,,
+stanford_cars,siglip2_so400m16@384-lp-s42,gemini25_flash_t0,20%,0.966,0.953,-0.013,-0.023,-0.002,,,200,0.795,0.0871,0.0,,
+stanford_cars,siglip2_so400m16@384-lp-s42,gemini25_flash_t0,30%,0.966,0.947,-0.019,-0.031,-0.008,,,300,0.83,0.1307,0.0,,
+stanford_cars,siglip2_so400m16@384-lp-s42,gemini25_flash_t0,40%,0.966,0.943,-0.023,-0.035,-0.011,,,400,0.86,0.1743,0.0,,
+stanford_cars,siglip2_so400m16@384-lp-s42,gemini25_flash_t0,selected,0.966,0.966,0.0,0.0,0.0,-0.0064,0.0,0,,0.0,0.0,cross-fit,0% (mode; 100%)
+stanford_cars,siglip2_so400m16@384-lp-s42,gemini25_flash_t0,holdout,0.966,0.9684,0.0,0.0,0.0,,,,,,,holdout,0% (chosen on the development half; reported on the held-out half)
+stanford_cars,siglip2_so400m16@384-lp-s42,gemini25_flash_t16k,0%,0.966,0.966,0.0,0.0,0.0,,,0,,0.0,0.0,,
+stanford_cars,siglip2_so400m16@384-lp-s42,gemini25_flash_t16k,10%,0.966,0.96,-0.006,-0.015,0.003,,,100,0.71,0.2098,0.0,,
+stanford_cars,siglip2_so400m16@384-lp-s42,gemini25_flash_t16k,20%,0.966,0.952,-0.014,-0.025,-0.003,,,200,0.79,0.4196,0.0,,
+stanford_cars,siglip2_so400m16@384-lp-s42,gemini25_flash_t16k,30%,0.966,0.948,-0.018,-0.03,-0.006,,,300,0.8333,0.6294,0.0,,
+stanford_cars,siglip2_so400m16@384-lp-s42,gemini25_flash_t16k,40%,0.966,0.945,-0.021,-0.033,-0.009,,,400,0.865,0.8391,0.0,,
+stanford_cars,siglip2_so400m16@384-lp-s42,gemini25_flash_t16k,selected,0.966,0.9637,-0.0023,-0.0039,-0.0008,-0.0062,0.0,15,,0.0315,0.0,cross-fit,0% (mode; 85%)
+stanford_cars,siglip2_so400m16@384-lp-s42,gemini25_flash_t16k,holdout,0.966,0.9684,0.0,0.0,0.0,,,,,,,holdout,0% (chosen on the development half; reported on the held-out half)
+stanford_cars,siglip2_so400m16@384-lp-s42,gemini25_flash_t1k,0%,0.966,0.966,0.0,0.0,0.0,,,0,,0.0,0.0,,
+stanford_cars,siglip2_so400m16@384-lp-s42,gemini25_flash_t1k,10%,0.966,0.959,-0.007,-0.016,0.002,,,100,0.7,0.175,0.0,,
+stanford_cars,siglip2_so400m16@384-lp-s42,gemini25_flash_t1k,20%,0.966,0.951,-0.015,-0.026,-0.004,,,200,0.785,0.35,0.0,,
+stanford_cars,siglip2_so400m16@384-lp-s42,gemini25_flash_t1k,30%,0.966,0.944,-0.022,-0.034,-0.01,,,300,0.82,0.525,0.0,,
+stanford_cars,siglip2_so400m16@384-lp-s42,gemini25_flash_t1k,40%,0.966,0.942,-0.024,-0.037,-0.011,,,400,0.8575,0.7,0.0,,
+stanford_cars,siglip2_so400m16@384-lp-s42,gemini25_flash_t1k,selected,0.966,0.9651,-0.0009,-0.0015,-0.0003,-0.0064,0.0,5,,0.0087,0.0,cross-fit,0% (mode; 95%)
+stanford_cars,siglip2_so400m16@384-lp-s42,gemini25_flash_t1k,holdout,0.966,0.9684,0.0,0.0,0.0,,,,,,,holdout,0% (chosen on the development half; reported on the held-out half)
+stanford_cars,siglip2_so400m16@384-lp-s42,gemini25_flash_t4k,0%,0.966,0.966,0.0,0.0,0.0,,,0,,0.0,0.0,,
+stanford_cars,siglip2_so400m16@384-lp-s42,gemini25_flash_t4k,10%,0.966,0.959,-0.007,-0.016,0.002,,,100,0.7,0.2162,0.0,,
+stanford_cars,siglip2_so400m16@384-lp-s42,gemini25_flash_t4k,20%,0.966,0.956,-0.01,-0.02,0.0,,,200,0.81,0.4324,0.0,,
+stanford_cars,siglip2_so400m16@384-lp-s42,gemini25_flash_t4k,30%,0.966,0.949,-0.017,-0.028,-0.005,,,300,0.8367,0.6486,0.0,,
+stanford_cars,siglip2_so400m16@384-lp-s42,gemini25_flash_t4k,40%,0.966,0.947,-0.019,-0.031,-0.007,,,400,0.87,0.8648,0.0,,
+stanford_cars,siglip2_so400m16@384-lp-s42,gemini25_flash_t4k,selected,0.966,0.9651,-0.0009,-0.0015,-0.0003,-0.0068,0.0,5,,0.0108,0.0,cross-fit,0% (mode; 95%)
+stanford_cars,siglip2_so400m16@384-lp-s42,gemini25_flash_t4k,holdout,0.966,0.9684,0.0,0.0,0.0,,,,,,,holdout,0% (chosen on the development half; reported on the held-out half)
+stanford_cars,siglip2_so400m16@384-lp-s42,gemma4_12b,0%,0.966,0.966,0.0,0.0,0.0,,,0,,0.0,0.0,,
+stanford_cars,siglip2_so400m16@384-lp-s42,gemma4_12b,10%,0.966,0.947,-0.019,-0.03,-0.009,,,100,0.58,0.0,117.8,,
+stanford_cars,siglip2_so400m16@384-lp-s42,gemma4_12b,20%,0.966,0.92,-0.046,-0.061,-0.031,,,200,0.63,0.0,235.5,,
+stanford_cars,siglip2_so400m16@384-lp-s42,gemma4_12b,30%,0.966,0.895,-0.071,-0.089,-0.052,,,300,0.6567,0.0,353.3,,
+stanford_cars,siglip2_so400m16@384-lp-s42,gemma4_12b,40%,0.966,0.873,-0.093,-0.113,-0.073,,,400,0.685,0.0,471.0,,
+stanford_cars,siglip2_so400m16@384-lp-s42,gemma4_12b,selected,0.966,0.966,0.0,0.0,0.0,-0.0036,0.0,0,,0.0,0.0,cross-fit,0% (mode; 100%)
+stanford_cars,siglip2_so400m16@384-lp-s42,gemma4_12b,holdout,0.966,0.9684,0.0,0.0,0.0,,,,,,,holdout,0% (chosen on the development half; reported on the held-out half)
+stanford_cars,siglip2_so400m16@384-lp-s42,qwen3vl_8b:classaware-siglip2_so400m16@384+anon,0%,0.966,0.966,0.0,0.0,0.0,,,0,,0.0,0.0,,
+stanford_cars,siglip2_so400m16@384-lp-s42,qwen3vl_8b:classaware-siglip2_so400m16@384+anon,10%,0.966,0.923,-0.043,-0.057,-0.029,,,100,0.34,0.0,38.1,,
+stanford_cars,siglip2_so400m16@384-lp-s42,qwen3vl_8b:classaware-siglip2_so400m16@384+anon,20%,0.966,0.875,-0.091,-0.111,-0.071,,,200,0.405,0.0,76.2,,
+stanford_cars,siglip2_so400m16@384-lp-s42,qwen3vl_8b:classaware-siglip2_so400m16@384+anon,30%,0.966,0.837,-0.129,-0.151,-0.107,,,300,0.4633,0.0,114.2,,
+stanford_cars,siglip2_so400m16@384-lp-s42,qwen3vl_8b:classaware-siglip2_so400m16@384+anon,40%,0.966,0.798,-0.168,-0.193,-0.143,,,400,0.4975,0.0,152.3,,
+stanford_cars,siglip2_so400m16@384-lp-s42,qwen3vl_8b:classaware-siglip2_so400m16@384+anon,selected,0.966,0.966,0.0,0.0,0.0,0.0,0.0,0,,0.0,0.0,cross-fit,0% (mode; 100%)
+stanford_cars,siglip2_so400m16@384-lp-s42,qwen3vl_8b:classaware-siglip2_so400m16@384+anon,holdout,0.966,0.9684,0.0,0.0,0.0,,,,,,,holdout,0% (chosen on the development half; reported on the held-out half)
+stanford_cars,siglip2_so400m16@384-lp-s42,qwen3vl_8b:classaware-siglip2_so400m16@384+poc,0%,0.966,0.966,0.0,0.0,0.0,,,0,,0.0,0.0,,
+stanford_cars,siglip2_so400m16@384-lp-s42,qwen3vl_8b:classaware-siglip2_so400m16@384+poc,10%,0.966,0.96,-0.006,-0.014,0.002,,,100,0.71,0.0,96.4,,
+stanford_cars,siglip2_so400m16@384-lp-s42,qwen3vl_8b:classaware-siglip2_so400m16@384+poc,20%,0.966,0.96,-0.006,-0.014,0.002,,,200,0.83,0.0,192.8,,
+stanford_cars,siglip2_so400m16@384-lp-s42,qwen3vl_8b:classaware-siglip2_so400m16@384+poc,30%,0.966,0.958,-0.008,-0.016,0.0,,,300,0.8667,0.0,289.2,,
+stanford_cars,siglip2_so400m16@384-lp-s42,qwen3vl_8b:classaware-siglip2_so400m16@384+poc,40%,0.966,0.958,-0.008,-0.016,0.0,,,400,0.8975,0.0,385.6,,
+stanford_cars,siglip2_so400m16@384-lp-s42,qwen3vl_8b:classaware-siglip2_so400m16@384+poc,selected,0.966,0.966,0.0,0.0,0.0,-0.0052,0.0,0,,0.0,0.0,cross-fit,0% (mode; 100%)
+stanford_cars,siglip2_so400m16@384-lp-s42,qwen3vl_8b:classaware-siglip2_so400m16@384+poc,holdout,0.966,0.9684,0.0,0.0,0.0,,,,,,,holdout,0% (chosen on the development half; reported on the held-out half)
+stanford_cars,siglip2_so400m16@384-lp-s42,qwen3vl_8b:classaware-siglip2_so400m16@384,0%,0.966,0.966,0.0,0.0,0.0,,,0,,0.0,0.0,,
+stanford_cars,siglip2_so400m16@384-lp-s42,qwen3vl_8b:classaware-siglip2_so400m16@384,10%,0.966,0.946,-0.02,-0.032,-0.008,,,100,0.57,0.0,101.2,,
+stanford_cars,siglip2_so400m16@384-lp-s42,qwen3vl_8b:classaware-siglip2_so400m16@384,20%,0.966,0.926,-0.04,-0.057,-0.024,,,200,0.66,0.0,202.3,,
+stanford_cars,siglip2_so400m16@384-lp-s42,qwen3vl_8b:classaware-siglip2_so400m16@384,30%,0.966,0.911,-0.055,-0.073,-0.037,,,300,0.71,0.0,303.5,,
+stanford_cars,siglip2_so400m16@384-lp-s42,qwen3vl_8b:classaware-siglip2_so400m16@384,40%,0.966,0.898,-0.068,-0.087,-0.049,,,400,0.7475,0.0,404.7,,
+stanford_cars,siglip2_so400m16@384-lp-s42,qwen3vl_8b:classaware-siglip2_so400m16@384,selected,0.966,0.966,0.0,0.0,0.0,-0.006,0.0,0,,0.0,0.0,cross-fit,0% (mode; 100%)
+stanford_cars,siglip2_so400m16@384-lp-s42,qwen3vl_8b:classaware-siglip2_so400m16@384,holdout,0.966,0.9684,0.0,0.0,0.0,,,,,,,holdout,0% (chosen on the development half; reported on the held-out half)
+stanford_cars,siglip2_so400m16@384-lp-s42,qwen3vl_8b:cot,0%,0.966,0.966,0.0,0.0,0.0,,,0,,0.0,0.0,,
+stanford_cars,siglip2_so400m16@384-lp-s42,qwen3vl_8b:cot,10%,0.966,0.948,-0.018,-0.029,-0.007,,,100,0.59,0.0,1186.9,,
+stanford_cars,siglip2_so400m16@384-lp-s42,qwen3vl_8b:cot,20%,0.966,0.926,-0.04,-0.055,-0.025,,,200,0.66,0.0,2373.9,,
+stanford_cars,siglip2_so400m16@384-lp-s42,qwen3vl_8b:cot,30%,0.966,0.905,-0.061,-0.079,-0.044,,,300,0.69,0.0,3560.8,,
+stanford_cars,siglip2_so400m16@384-lp-s42,qwen3vl_8b:cot,40%,0.966,0.886,-0.08,-0.099,-0.061,,,400,0.7175,0.0,4747.7,,
+stanford_cars,siglip2_so400m16@384-lp-s42,qwen3vl_8b:cot,selected,0.966,0.966,0.0,0.0,0.0,-0.006,0.0,0,,0.0,0.0,cross-fit,0% (mode; 100%)
+stanford_cars,siglip2_so400m16@384-lp-s42,qwen3vl_8b:cot,holdout,0.966,0.9684,0.0,0.0,0.0,,,,,,,holdout,0% (chosen on the development half; reported on the held-out half)
+stanford_cars,siglip2_so400m16@384-lp-s42,qwen3vl_8b,0%,0.966,0.966,0.0,0.0,0.0,,,0,,0.0,0.0,,
+stanford_cars,siglip2_so400m16@384-lp-s42,qwen3vl_8b,10%,0.966,0.948,-0.018,-0.029,-0.008,,,100,0.59,0.0,78.6,,
+stanford_cars,siglip2_so400m16@384-lp-s42,qwen3vl_8b,20%,0.966,0.928,-0.038,-0.053,-0.024,,,200,0.67,0.0,157.2,,
+stanford_cars,siglip2_so400m16@384-lp-s42,qwen3vl_8b,30%,0.966,0.909,-0.057,-0.075,-0.041,,,300,0.7033,0.0,235.9,,
+stanford_cars,siglip2_so400m16@384-lp-s42,qwen3vl_8b,40%,0.966,0.892,-0.074,-0.093,-0.056,,,400,0.7325,0.0,314.5,,
+stanford_cars,siglip2_so400m16@384-lp-s42,qwen3vl_8b,selected,0.966,0.966,0.0,0.0,0.0,,,0,,0.0,0.0,validation,0%
+stanford_cars,siglip2_so400m16@384-lp-s42,qwen3vl_8b,holdout,0.966,0.9684,0.0,0.0,0.0,,,,,,,holdout,0% (chosen on the development half; reported on the held-out half)
+stanford_cars,siglip2_so400m16@384-lp-s42,ensemble:dinov3_vitb16@512_siglip2_so400m16@384,0%,0.966,0.966,0.0,0.0,0.0,,,0,,0.0,0.0,,
+stanford_cars,siglip2_so400m16@384-lp-s42,ensemble:dinov3_vitb16@512_siglip2_so400m16@384,10%,0.966,0.959,-0.007,-0.014,0.0,,,100,0.7,0.0,0.0,,
+stanford_cars,siglip2_so400m16@384-lp-s42,ensemble:dinov3_vitb16@512_siglip2_so400m16@384,20%,0.966,0.959,-0.007,-0.014,0.0,,,200,0.825,0.0,0.0,,
+stanford_cars,siglip2_so400m16@384-lp-s42,ensemble:dinov3_vitb16@512_siglip2_so400m16@384,30%,0.966,0.959,-0.007,-0.014,0.0,,,300,0.87,0.0,0.0,,
+stanford_cars,siglip2_so400m16@384-lp-s42,ensemble:dinov3_vitb16@512_siglip2_so400m16@384,40%,0.966,0.959,-0.007,-0.014,0.0,,,400,0.9,0.0,0.0,,
+stanford_cars,siglip2_so400m16@384-lp-s42,ensemble:dinov3_vitb16@512_siglip2_so400m16@384,selected,0.966,0.966,0.0,0.0,0.0,-0.004,0.0,0,,0.0,0.0,cross-fit,0% (mode; 100%)
+stanford_cars,siglip2_so400m16@384-lp-s42,ensemble:dinov3_vitb16@512_siglip2_so400m16@384,holdout,0.966,0.9684,0.0,0.0,0.0,,,,,,,holdout,0% (chosen on the development half; reported on the held-out half)
+stanford_cars,dinov2_vitb14@518-lp-s42,qwen3vl_8b:classaware-dinov2_vitb14@518,0%,0.883,0.883,0.0,0.0,0.0,,,0,,0.0,0.0,,
+stanford_cars,dinov2_vitb14@518-lp-s42,qwen3vl_8b:classaware-dinov2_vitb14@518,10%,0.883,0.907,0.024,0.013,0.036,,,100,0.69,0.0,88.3,,
+stanford_cars,dinov2_vitb14@518-lp-s42,qwen3vl_8b:classaware-dinov2_vitb14@518,20%,0.883,0.901,0.018,0.002,0.034,,,200,0.7,0.0,176.5,,
+stanford_cars,dinov2_vitb14@518-lp-s42,qwen3vl_8b:classaware-dinov2_vitb14@518,30%,0.883,0.892,0.009,-0.01,0.027,,,300,0.7233,0.0,264.8,,
+stanford_cars,dinov2_vitb14@518-lp-s42,qwen3vl_8b:classaware-dinov2_vitb14@518,40%,0.883,0.883,0.0,-0.021,0.021,,,400,0.7425,0.0,353.1,,
+stanford_cars,dinov2_vitb14@518-lp-s42,qwen3vl_8b:classaware-dinov2_vitb14@518,selected,0.883,0.901,0.018,0.002,0.034,,,200,,0.0,176.5,validation,20%
+stanford_cars,dinov2_vitb14@518-lp-s42,qwen3vl_8b:classaware-dinov2_vitb14@518,holdout,0.883,0.8982,0.0193,0.0053,0.0333,,,,,,,holdout,10% (chosen on the development half; reported on the held-out half)
+stanford_cars,dinov2_vitb14@518-lp-s42,qwen3vl_8b,0%,0.883,0.883,0.0,0.0,0.0,,,0,,0.0,0.0,,
+stanford_cars,dinov2_vitb14@518-lp-s42,qwen3vl_8b,10%,0.883,0.91,0.027,0.016,0.039,,,100,0.72,0.0,70.6,,
+stanford_cars,dinov2_vitb14@518-lp-s42,qwen3vl_8b,20%,0.883,0.905,0.022,0.006,0.039,,,200,0.72,0.0,141.1,,
+stanford_cars,dinov2_vitb14@518-lp-s42,qwen3vl_8b,30%,0.883,0.896,0.013,-0.006,0.032,,,300,0.7367,0.0,211.7,,
+stanford_cars,dinov2_vitb14@518-lp-s42,qwen3vl_8b,40%,0.883,0.891,0.008,-0.013,0.029,,,400,0.7625,0.0,282.2,,
+stanford_cars,dinov2_vitb14@518-lp-s42,qwen3vl_8b,selected,0.883,0.905,0.022,0.006,0.039,,,200,,0.0,141.1,validation,20%
+stanford_cars,dinov2_vitb14@518-lp-s42,qwen3vl_8b,holdout,0.883,0.9053,0.0263,0.014,0.0404,,,,,,,holdout,10% (chosen on the development half; reported on the held-out half)
+stanford_cars,dinov2_vitb14@518-lp-s42,ensemble:dinov2_vitb14@518_siglip2_so400m16@384,0%,0.883,0.883,0.0,0.0,0.0,,,0,,0.0,0.0,,
+stanford_cars,dinov2_vitb14@518-lp-s42,ensemble:dinov2_vitb14@518_siglip2_so400m16@384,10%,0.883,0.928,0.045,0.032,0.059,,,100,0.9,0.0,0.0,,
+stanford_cars,dinov2_vitb14@518-lp-s42,ensemble:dinov2_vitb14@518_siglip2_so400m16@384,20%,0.883,0.94,0.057,0.042,0.074,,,200,0.895,0.0,0.0,,
+stanford_cars,dinov2_vitb14@518-lp-s42,ensemble:dinov2_vitb14@518_siglip2_so400m16@384,30%,0.883,0.945,0.062,0.046,0.079,,,300,0.9,0.0,0.0,,
+stanford_cars,dinov2_vitb14@518-lp-s42,ensemble:dinov2_vitb14@518_siglip2_so400m16@384,40%,0.883,0.952,0.069,0.052,0.087,,,400,0.915,0.0,0.0,,
+stanford_cars,dinov2_vitb14@518-lp-s42,ensemble:dinov2_vitb14@518_siglip2_so400m16@384,selected,0.883,0.952,0.069,0.052,0.087,0.0494,0.086,400,,0.0,0.0,cross-fit,40% (mode; 100%)
+stanford_cars,dinov2_vitb14@518-lp-s42,ensemble:dinov2_vitb14@518_siglip2_so400m16@384,holdout,0.883,0.9579,0.0789,0.0544,0.1035,,,,,,,holdout,40% (chosen on the development half; reported on the held-out half)
+oxford_pets,siglip2_so400m16@384-lp-s42,gemma4_12b,0%,0.961,0.961,0.0,0.0,0.0,,,0,,0.0,0.0,,
+oxford_pets,siglip2_so400m16@384-lp-s42,gemma4_12b,10%,0.961,0.952,-0.009,-0.022,0.004,,,100,0.63,0.0,39.0,,
+oxford_pets,siglip2_so400m16@384-lp-s42,gemma4_12b,20%,0.961,0.934,-0.027,-0.044,-0.011,,,200,0.685,0.0,77.9,,
+oxford_pets,siglip2_so400m16@384-lp-s42,gemma4_12b,30%,0.961,0.913,-0.048,-0.067,-0.03,,,300,0.7167,0.0,116.9,,
+oxford_pets,siglip2_so400m16@384-lp-s42,gemma4_12b,40%,0.961,0.897,-0.064,-0.084,-0.044,,,400,0.745,0.0,155.8,,
+oxford_pets,siglip2_so400m16@384-lp-s42,gemma4_12b,selected,0.961,0.9604,-0.0006,-0.0011,-0.0001,-0.0078,0.0,2,,0.0,1.0,cross-fit,0% (mode; 98%)
+oxford_pets,siglip2_so400m16@384-lp-s42,gemma4_12b,holdout,0.961,0.9534,0.0,0.0,0.0,,,,,,,holdout,0% (chosen on the development half; reported on the held-out half)
+oxford_pets,siglip2_so400m16@384-lp-s42,qwen3vl_8b,0%,0.961,0.961,0.0,0.0,0.0,,,0,,0.0,0.0,,
+oxford_pets,siglip2_so400m16@384-lp-s42,qwen3vl_8b,10%,0.961,0.946,-0.015,-0.028,-0.002,,,100,0.57,0.0,25.3,,
+oxford_pets,siglip2_so400m16@384-lp-s42,qwen3vl_8b,20%,0.961,0.927,-0.034,-0.05,-0.017,,,200,0.65,0.0,50.5,,
+oxford_pets,siglip2_so400m16@384-lp-s42,qwen3vl_8b,30%,0.961,0.907,-0.054,-0.073,-0.036,,,300,0.6967,0.0,75.8,,
+oxford_pets,siglip2_so400m16@384-lp-s42,qwen3vl_8b,40%,0.961,0.898,-0.063,-0.083,-0.044,,,400,0.7475,0.0,101.1,,
+oxford_pets,siglip2_so400m16@384-lp-s42,qwen3vl_8b,selected,0.961,0.961,0.0,0.0,0.0,,,0,,0.0,0.0,validation,0%
+oxford_pets,siglip2_so400m16@384-lp-s42,qwen3vl_8b,holdout,0.961,0.9534,0.0,0.0,0.0,,,,,,,holdout,0% (chosen on the development half; reported on the held-out half)
+oxford_pets,siglip2_so400m16@384-lp-s42,ensemble:dinov3_vitb16@512_siglip2_so400m16@384,0%,0.961,0.961,0.0,0.0,0.0,,,0,,0.0,0.0,,
+oxford_pets,siglip2_so400m16@384-lp-s42,ensemble:dinov3_vitb16@512_siglip2_so400m16@384,10%,0.961,0.965,0.004,-0.003,0.011,,,100,0.76,0.0,0.0,,
+oxford_pets,siglip2_so400m16@384-lp-s42,ensemble:dinov3_vitb16@512_siglip2_so400m16@384,20%,0.961,0.965,0.004,-0.003,0.011,,,200,0.84,0.0,0.0,,
+oxford_pets,siglip2_so400m16@384-lp-s42,ensemble:dinov3_vitb16@512_siglip2_so400m16@384,30%,0.961,0.965,0.004,-0.003,0.011,,,300,0.89,0.0,0.0,,
+oxford_pets,siglip2_so400m16@384-lp-s42,ensemble:dinov3_vitb16@512_siglip2_so400m16@384,40%,0.961,0.965,0.004,-0.003,0.011,,,400,0.915,0.0,0.0,,
+oxford_pets,siglip2_so400m16@384-lp-s42,ensemble:dinov3_vitb16@512_siglip2_so400m16@384,selected,0.961,0.9627,0.0018,-0.0032,0.0067,-0.003,0.011,75,,0.0,0.0,cross-fit,10% (mode; 75%)
+oxford_pets,siglip2_so400m16@384-lp-s42,ensemble:dinov3_vitb16@512_siglip2_so400m16@384,holdout,0.961,0.9534,0.0,0.0,0.0,,,,,,,holdout,0% (chosen on the development half; reported on the held-out half)
+oxford_pets,dinov2_vitb14@518-lp-s42,qwen3vl_8b,0%,0.956,0.956,0.0,0.0,0.0,,,0,,0.0,0.0,,
+oxford_pets,dinov2_vitb14@518-lp-s42,qwen3vl_8b,10%,0.956,0.945,-0.011,-0.024,0.001,,,100,0.56,0.0,25.4,,
+oxford_pets,dinov2_vitb14@518-lp-s42,qwen3vl_8b,20%,0.956,0.922,-0.034,-0.051,-0.019,,,200,0.615,0.0,50.8,,
+oxford_pets,dinov2_vitb14@518-lp-s42,qwen3vl_8b,30%,0.956,0.905,-0.051,-0.069,-0.034,,,300,0.6833,0.0,76.2,,
+oxford_pets,dinov2_vitb14@518-lp-s42,qwen3vl_8b,40%,0.956,0.895,-0.061,-0.08,-0.043,,,400,0.7375,0.0,101.6,,
+oxford_pets,dinov2_vitb14@518-lp-s42,qwen3vl_8b,selected,0.956,0.956,0.0,0.0,0.0,,,0,,0.0,0.0,validation,0%
+oxford_pets,dinov2_vitb14@518-lp-s42,qwen3vl_8b,holdout,0.956,0.934,-0.0252,-0.0447,-0.0058,,,,,,,holdout,10% (chosen on the development half; reported on the held-out half)
+finegrainocr,siglip2_so400m16@384-lp-s42,gemini25_flash_t0:classaware-siglip2_so400m16@384+anon,0%,0.832,0.832,0.0,0.0,0.0,,,0,,0.0,0.0,,
+finegrainocr,siglip2_so400m16@384-lp-s42,gemini25_flash_t0:classaware-siglip2_so400m16@384+anon,10%,0.832,0.829,-0.003,-0.015,0.01,,,100,0.43,0.0332,0.0,,
+finegrainocr,siglip2_so400m16@384-lp-s42,gemini25_flash_t0:classaware-siglip2_so400m16@384+anon,20%,0.832,0.823,-0.009,-0.028,0.01,,,200,0.475,0.0664,0.0,,
+finegrainocr,siglip2_so400m16@384-lp-s42,gemini25_flash_t0:classaware-siglip2_so400m16@384+anon,30%,0.832,0.805,-0.027,-0.049,-0.005,,,300,0.4967,0.0996,0.0,,
+finegrainocr,siglip2_so400m16@384-lp-s42,gemini25_flash_t0:classaware-siglip2_so400m16@384+anon,40%,0.832,0.784,-0.048,-0.072,-0.024,,,400,0.5275,0.1328,0.0,,
+finegrainocr,siglip2_so400m16@384-lp-s42,gemini25_flash_t0:classaware-siglip2_so400m16@384+anon,selected,0.832,0.827,-0.005,-0.0095,-0.0005,-0.0132,0.0054,42,,0.0141,0.0,cross-fit,0% (mode; 68%)
+finegrainocr,siglip2_so400m16@384-lp-s42,gemini25_flash_t0:classaware-siglip2_so400m16@384+anon,holdout,0.832,0.8235,-0.0078,-0.0255,0.0098,,,,,,,holdout,10% (chosen on the development half; reported on the held-out half)
+finegrainocr,siglip2_so400m16@384-lp-s42,gemini25_flash_t4k:classaware-siglip2_so400m16@384+anon,0%,0.832,0.832,0.0,0.0,0.0,,,0,,0.0,0.0,,
+finegrainocr,siglip2_so400m16@384-lp-s42,gemini25_flash_t4k:classaware-siglip2_so400m16@384+anon,10%,0.832,0.825,-0.007,-0.018,0.004,,,100,0.39,0.5145,0.0,,
+finegrainocr,siglip2_so400m16@384-lp-s42,gemini25_flash_t4k:classaware-siglip2_so400m16@384+anon,20%,0.832,0.802,-0.03,-0.049,-0.012,,,200,0.37,1.029,0.0,,
+finegrainocr,siglip2_so400m16@384-lp-s42,gemini25_flash_t4k:classaware-siglip2_so400m16@384+anon,30%,0.832,0.778,-0.054,-0.077,-0.032,,,300,0.4067,1.5435,0.0,,
+finegrainocr,siglip2_so400m16@384-lp-s42,gemini25_flash_t4k:classaware-siglip2_so400m16@384+anon,40%,0.832,0.748,-0.084,-0.11,-0.06,,,400,0.4375,2.0581,0.0,,
+finegrainocr,siglip2_so400m16@384-lp-s42,gemini25_flash_t4k:classaware-siglip2_so400m16@384+anon,selected,0.832,0.8308,-0.0012,-0.0022,-0.0003,-0.0098,0.0,7,,0.0386,0.0,cross-fit,0% (mode; 92%)
+finegrainocr,siglip2_so400m16@384-lp-s42,gemini25_flash_t4k:classaware-siglip2_so400m16@384+anon,holdout,0.832,0.8314,0.0,0.0,0.0,,,,,,,holdout,0% (chosen on the development half; reported on the held-out half)
+finegrainocr,siglip2_so400m16@384-lp-s42,gemini31_pro_high:classaware-siglip2_so400m16@384+anon,0%,0.832,0.832,0.0,0.0,0.0,,,0,,0.0,0.0,,
+finegrainocr,siglip2_so400m16@384-lp-s42,gemini31_pro_high:classaware-siglip2_so400m16@384+anon,10%,0.832,0.86,0.028,0.015,0.041,,,100,0.74,7.937,0.0,,
+finegrainocr,siglip2_so400m16@384-lp-s42,gemini31_pro_high:classaware-siglip2_so400m16@384+anon,selected,0.832,0.86,0.028,0.015,0.041,0.0042,0.038,100,,7.937,0.0,cross-fit,10% (mode; 100%)
+finegrainocr,siglip2_so400m16@384-lp-s42,gemini31_pro_high:classaware-siglip2_so400m16@384+anon,holdout,0.832,0.8608,0.0294,0.0098,0.049,,,,,,,holdout,10% (chosen on the development half; reported on the held-out half)
+finegrainocr,siglip2_so400m16@384-lp-s42,ensemble:dinov3_vitb16@512_siglip2_so400m16@384,0%,0.832,0.832,0.0,0.0,0.0,,,0,,0.0,0.0,,
+finegrainocr,siglip2_so400m16@384-lp-s42,ensemble:dinov3_vitb16@512_siglip2_so400m16@384,10%,0.832,0.846,0.014,0.003,0.025,,,100,0.6,0.0,0.0,,
+finegrainocr,siglip2_so400m16@384-lp-s42,ensemble:dinov3_vitb16@512_siglip2_so400m16@384,20%,0.832,0.853,0.021,0.007,0.035,,,200,0.625,0.0,0.0,,
+finegrainocr,siglip2_so400m16@384-lp-s42,ensemble:dinov3_vitb16@512_siglip2_so400m16@384,30%,0.832,0.852,0.02,0.005,0.035,,,300,0.6533,0.0,0.0,,
+finegrainocr,siglip2_so400m16@384-lp-s42,ensemble:dinov3_vitb16@512_siglip2_so400m16@384,40%,0.832,0.853,0.021,0.006,0.036,,,400,0.7,0.0,0.0,,
+finegrainocr,siglip2_so400m16@384-lp-s42,ensemble:dinov3_vitb16@512_siglip2_so400m16@384,selected,0.832,0.851,0.019,0.0051,0.0334,0.001,0.0334,270,,0.0,0.0,cross-fit,20% (mode; 55%)
+finegrainocr,siglip2_so400m16@384-lp-s42,ensemble:dinov3_vitb16@512_siglip2_so400m16@384,holdout,0.832,0.8451,0.0137,-0.0039,0.0314,,,,,,,holdout,10% (chosen on the development half; reported on the held-out half)
+finegrainocr,siglip2_so400m16@384-lp-s42,ocr-average:ocr-tfidf,0%,0.832,0.832,0.0,0.0,0.0,,,0,,0.0,0.0,,
+finegrainocr,siglip2_so400m16@384-lp-s42,ocr-average:ocr-tfidf,10%,0.832,0.859,0.027,0.015,0.039,,,100,0.73,0.0,0.0,,
+finegrainocr,siglip2_so400m16@384-lp-s42,ocr-average:ocr-tfidf,20%,0.832,0.869,0.037,0.023,0.051,,,200,0.705,0.0,0.0,,
+finegrainocr,siglip2_so400m16@384-lp-s42,ocr-average:ocr-tfidf,30%,0.832,0.876,0.044,0.03,0.059,,,300,0.7333,0.0,0.0,,
+finegrainocr,siglip2_so400m16@384-lp-s42,ocr-average:ocr-tfidf,40%,0.832,0.876,0.044,0.03,0.059,,,400,0.7575,0.0,0.0,,
+finegrainocr,siglip2_so400m16@384-lp-s42,ocr-average:ocr-tfidf,selected,0.832,0.876,0.044,0.03,0.059,0.0266,0.058,300,,0.0,0.0,cross-fit,30% (mode; 100%)
+finegrainocr,siglip2_so400m16@384-lp-s42,ocr-average:ocr-tfidf,holdout,0.832,0.8784,0.0471,0.0255,0.0686,,,,,,,holdout,30% (chosen on the development half; reported on the held-out half)

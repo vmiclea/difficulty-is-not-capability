@@ -1,0 +1,73 @@
+dataset,pool,method,accuracy,ref,ref_accuracy,delta,ci_lo,ci_hi,vlm_share
+fgvc_aircraft,cheap probes,OLA,0.862,specialist,0.854,0.008,-0.007,0.023,0.0
+fgvc_aircraft,cheap probes,OLA,0.862,ensemble,0.871,-0.009,-0.026,0.009,0.0
+fgvc_aircraft,cheap probes,KNORA-E,0.846,specialist,0.854,-0.008,-0.029,0.012,0.0
+fgvc_aircraft,cheap probes,KNORA-E,0.846,ensemble,0.871,-0.025,-0.046,-0.004,0.0
+fgvc_aircraft,cheap probes,KNORA-U,0.863,specialist,0.854,0.009,-0.012,0.029,0.0
+fgvc_aircraft,cheap probes,KNORA-U,0.863,ensemble,0.871,-0.008,-0.026,0.01,0.0
+fgvc_aircraft,cheap probes + qwen3vl_8b,OLA,0.856,specialist,0.854,0.002,-0.014,0.018,0.023
+fgvc_aircraft,cheap probes + qwen3vl_8b,OLA,0.856,ensemble,0.871,-0.015,-0.033,0.003,0.023
+fgvc_aircraft,cheap probes + qwen3vl_8b,KNORA-E,0.834,specialist,0.854,-0.02,-0.043,0.003,0.255
+fgvc_aircraft,cheap probes + qwen3vl_8b,KNORA-E,0.834,ensemble,0.871,-0.037,-0.059,-0.015,0.255
+fgvc_aircraft,cheap probes + qwen3vl_8b,KNORA-U,0.875,specialist,0.854,0.021,0.001,0.041,0.975
+fgvc_aircraft,cheap probes + qwen3vl_8b,KNORA-U,0.875,ensemble,0.871,0.004,-0.014,0.022,0.975
+fgvc_aircraft,cheap probes + gemma4_12b,OLA,0.859,specialist,0.854,0.005,-0.01,0.021,0.012
+fgvc_aircraft,cheap probes + gemma4_12b,OLA,0.859,ensemble,0.871,-0.012,-0.03,0.006,0.012
+fgvc_aircraft,cheap probes + gemma4_12b,KNORA-E,0.839,specialist,0.854,-0.015,-0.037,0.007,0.146
+fgvc_aircraft,cheap probes + gemma4_12b,KNORA-E,0.839,ensemble,0.871,-0.032,-0.054,-0.01,0.146
+fgvc_aircraft,cheap probes + gemma4_12b,KNORA-U,0.866,specialist,0.854,0.012,-0.008,0.032,0.976
+fgvc_aircraft,cheap probes + gemma4_12b,KNORA-U,0.866,ensemble,0.871,-0.005,-0.023,0.013,0.976
+cub200,cheap probes,OLA,0.89,specialist,0.88,0.01,0.0,0.02,0.0
+cub200,cheap probes,OLA,0.89,ensemble,0.903,-0.013,-0.026,-0.001,0.0
+cub200,cheap probes,KNORA-E,0.895,specialist,0.88,0.015,0.002,0.029,0.0
+cub200,cheap probes,KNORA-E,0.895,ensemble,0.903,-0.008,-0.019,0.003,0.0
+cub200,cheap probes,KNORA-U,0.901,specialist,0.88,0.021,0.008,0.035,0.0
+cub200,cheap probes,KNORA-U,0.901,ensemble,0.903,-0.002,-0.013,0.009,0.0
+cub200,cheap probes + qwen3vl_8b,OLA,0.888,specialist,0.88,0.008,-0.002,0.019,0.004
+cub200,cheap probes + qwen3vl_8b,OLA,0.888,ensemble,0.903,-0.015,-0.028,-0.003,0.004
+cub200,cheap probes + qwen3vl_8b,KNORA-E,0.886,specialist,0.88,0.006,-0.007,0.02,0.218
+cub200,cheap probes + qwen3vl_8b,KNORA-E,0.886,ensemble,0.903,-0.017,-0.029,-0.005,0.218
+cub200,cheap probes + qwen3vl_8b,KNORA-U,0.899,specialist,0.88,0.019,0.006,0.032,0.986
+cub200,cheap probes + qwen3vl_8b,KNORA-U,0.899,ensemble,0.903,-0.004,-0.015,0.006,0.986
+cub200,cheap probes + gemma4_12b,OLA,0.887,specialist,0.88,0.007,-0.004,0.018,0.004
+cub200,cheap probes + gemma4_12b,OLA,0.887,ensemble,0.903,-0.016,-0.029,-0.003,0.004
+cub200,cheap probes + gemma4_12b,KNORA-E,0.886,specialist,0.88,0.006,-0.008,0.021,0.144
+cub200,cheap probes + gemma4_12b,KNORA-E,0.886,ensemble,0.903,-0.017,-0.03,-0.004,0.144
+cub200,cheap probes + gemma4_12b,KNORA-U,0.9,specialist,0.88,0.02,0.007,0.034,0.987
+cub200,cheap probes + gemma4_12b,KNORA-U,0.9,ensemble,0.903,-0.003,-0.014,0.008,0.987
+stanford_cars,cheap probes,OLA,0.963,specialist,0.966,-0.003,-0.007,0.0,0.0
+stanford_cars,cheap probes,OLA,0.963,ensemble,0.959,0.004,-0.002,0.011,0.0
+stanford_cars,cheap probes,KNORA-E,0.953,specialist,0.966,-0.013,-0.021,-0.005,0.0
+stanford_cars,cheap probes,KNORA-E,0.953,ensemble,0.959,-0.006,-0.014,0.002,0.0
+stanford_cars,cheap probes,KNORA-U,0.947,specialist,0.966,-0.019,-0.029,-0.009,0.0
+stanford_cars,cheap probes,KNORA-U,0.947,ensemble,0.959,-0.012,-0.022,-0.003,0.0
+stanford_cars,cheap probes + qwen3vl_8b,OLA,0.961,specialist,0.966,-0.005,-0.01,0.0,0.019
+stanford_cars,cheap probes + qwen3vl_8b,OLA,0.961,ensemble,0.959,0.002,-0.005,0.009,0.019
+stanford_cars,cheap probes + qwen3vl_8b,KNORA-E,0.946,specialist,0.966,-0.02,-0.029,-0.012,0.489
+stanford_cars,cheap probes + qwen3vl_8b,KNORA-E,0.946,ensemble,0.959,-0.013,-0.023,-0.004,0.489
+stanford_cars,cheap probes + qwen3vl_8b,KNORA-U,0.952,specialist,0.966,-0.014,-0.023,-0.006,1.0
+stanford_cars,cheap probes + qwen3vl_8b,KNORA-U,0.952,ensemble,0.959,-0.007,-0.016,0.002,1.0
+stanford_cars,cheap probes + gemma4_12b,OLA,0.96,specialist,0.966,-0.006,-0.011,-0.002,0.01
+stanford_cars,cheap probes + gemma4_12b,OLA,0.96,ensemble,0.959,0.001,-0.006,0.009,0.01
+stanford_cars,cheap probes + gemma4_12b,KNORA-E,0.951,specialist,0.966,-0.015,-0.025,-0.006,0.268
+stanford_cars,cheap probes + gemma4_12b,KNORA-E,0.951,ensemble,0.959,-0.008,-0.018,0.002,0.268
+stanford_cars,cheap probes + gemma4_12b,KNORA-U,0.949,specialist,0.966,-0.017,-0.027,-0.008,1.0
+stanford_cars,cheap probes + gemma4_12b,KNORA-U,0.949,ensemble,0.959,-0.01,-0.02,0.0,1.0
+oxford_pets,cheap probes,OLA,0.954,specialist,0.961,-0.007,-0.015,0.001,0.0
+oxford_pets,cheap probes,OLA,0.954,ensemble,0.965,-0.011,-0.02,-0.003,0.0
+oxford_pets,cheap probes,KNORA-E,0.961,specialist,0.961,0.0,-0.01,0.01,0.0
+oxford_pets,cheap probes,KNORA-E,0.961,ensemble,0.965,-0.004,-0.013,0.005,0.0
+oxford_pets,cheap probes,KNORA-U,0.967,specialist,0.961,0.006,-0.004,0.016,0.0
+oxford_pets,cheap probes,KNORA-U,0.967,ensemble,0.965,0.002,-0.005,0.009,0.0
+oxford_pets,cheap probes + qwen3vl_8b,OLA,0.953,specialist,0.961,-0.008,-0.016,0.0,0.003
+oxford_pets,cheap probes + qwen3vl_8b,OLA,0.953,ensemble,0.965,-0.012,-0.021,-0.003,0.003
+oxford_pets,cheap probes + qwen3vl_8b,KNORA-E,0.96,specialist,0.961,-0.001,-0.011,0.009,0.644
+oxford_pets,cheap probes + qwen3vl_8b,KNORA-E,0.96,ensemble,0.965,-0.005,-0.014,0.004,0.644
+oxford_pets,cheap probes + qwen3vl_8b,KNORA-U,0.968,specialist,0.961,0.007,-0.002,0.016,1.0
+oxford_pets,cheap probes + qwen3vl_8b,KNORA-U,0.968,ensemble,0.965,0.003,-0.004,0.01,1.0
+oxford_pets,cheap probes + gemma4_12b,OLA,0.952,specialist,0.961,-0.009,-0.018,-0.001,0.009
+oxford_pets,cheap probes + gemma4_12b,OLA,0.952,ensemble,0.965,-0.013,-0.023,-0.004,0.009
+oxford_pets,cheap probes + gemma4_12b,KNORA-E,0.96,specialist,0.961,-0.001,-0.012,0.01,0.536
+oxford_pets,cheap probes + gemma4_12b,KNORA-E,0.96,ensemble,0.965,-0.005,-0.015,0.005,0.536
+oxford_pets,cheap probes + gemma4_12b,KNORA-U,0.969,specialist,0.961,0.008,-0.001,0.017,0.994
+oxford_pets,cheap probes + gemma4_12b,KNORA-U,0.969,ensemble,0.965,0.004,-0.003,0.011,0.994

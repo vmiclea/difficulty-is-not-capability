@@ -1,0 +1,50 @@
+#   step 3 FGVC Aircraft and one more general dataset, Oxford-IIIT Pets ("High" priority in Section 6).
+# The other datasets are downloaded next to it on first use. On Colab, set it to a Drive folder
+# `task` names the kind of label in VLM prompts ("Which <task> is shown?").
+#
+# Adding a dataset needs only an entry here when it is an image folder (source: imagefolder, with
+# train/val/test sub-folders) or a Hugging Face dataset with a ClassLabel column (source: huggingface;
+# optional image_column / label_column, default "image" / "label"; data_files per source split to
+# avoid downloading unused splits; val_fraction carves validation out of train).
+
+seed: 42
+
+datasets:
+
+  stanford_cars:
+    source: huggingface
+    task: car model
+    hf_id: tanganke/stanford_cars             # official 8,144 train / 8,041 test split, 196 classes
+    data_files: {train: data/train-*, test: data/test-*}   # skip the 7 corrupted test copies (~6 GB)
+    cache_dir: ${VFMVLM_DATA_ROOT}/hf_datasets
+    # The official release has no validation split, so we carve a stratified one out of train.
+    val_fraction: 0.15
+
+  cub200:
+    source: caltech
+    task: bird species
+    root: ${VFMVLM_DATA_ROOT}/cub200          # CUB_200_2011.tgz (1.2 GB, CC-BY) is downloaded here on first use
+    # Official 5,994 train / 5,794 test split, 200 classes; validation carved out of train.
+    val_fraction: 0.15
+
+  fgvc_aircraft:
+    source: torchvision
+    task: aircraft variant
+    root: ${VFMVLM_DATA_ROOT}/fgvc_aircraft
+    annotation_level: variant                 # 100 classes; official train/val/test of 3,334 / 3,333 / 3,333
+    crop_banner: true                         # remove the 20 px copyright banner at the bottom of each image
+
+  oxford_pets:
+    source: torchvision
+    task: pet breed
+    root: ${VFMVLM_DATA_ROOT}/oxford_pets
+    # Official 3,680 trainval / 3,669 test split, 37 breeds; validation carved out of trainval.
+    val_fraction: 0.15
+
+  # Boundary experiment: classes defined mainly by printed text (scripts/fetch_finegrainocr.py; CC0).
+  # 256 grocery SKUs labelled by EAN barcode (no product names), 20/5/10 images per class.
+  finegrainocr:
+    source: imagefolder
+    task: grocery product
+    root: ${VFMVLM_DATA_ROOT}/finegrainocr
+    splits: {train: train, val: val, test: test}

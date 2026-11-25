@@ -1,0 +1,17 @@
+{
+  "vlm": "qwen3vl_8b",
+  "hf_id": "Qwen/Qwen3-VL-8B-Instruct",
+  "dataset": "fgvc_aircraft",
+  "split": "test",
+  "mode": "top3-siglip2_so400m16@384-lp-s42+classaware-siglip2_so400m16@384",
+  "selection": "stratified:n=1000,seed=42,route_budget=0.4",
+  "n_selected": 400,
+  "reasoning": "none",
+  "thinking": false,
+  "max_new_tokens": null,
+  "prompt_templates": [
+    "Which {task} is shown in {target}? Choose exactly one of the following options:\n{options}\nAnswer with the option name only.",
+    "The first {n} images are labelled reference examples:\n{lines}\nThe last image is the query.\n"
+  ],
+  "peak_vram_gb": 21.24
+}

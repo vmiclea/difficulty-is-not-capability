@@ -1,0 +1,18 @@
+[
+ {
+  "contrast": "framing at encoder order: Flash - Qwen",
+  "n_images": 800,
+  "delta": 0.04,
+  "ci_lo": 0.00625,
+  "ci_hi": 0.07625,
+  "p": 0.026
+ },
+ {
+  "contrast": "order without framing: Flash - Qwen",
+  "n_images": 800,
+  "delta": -0.03875,
+  "ci_lo": -0.08,
+  "ci_hi": 0.0012812499999998294,
+  "p": 0.065
+ }
+]

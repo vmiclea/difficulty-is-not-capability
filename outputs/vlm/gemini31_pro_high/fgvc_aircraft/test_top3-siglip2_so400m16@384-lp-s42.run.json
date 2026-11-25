@@ -1,0 +1,17 @@
+{
+  "vlm": "gemini31_pro_high",
+  "hf_id": "gemini-3.1-pro-preview",
+  "dataset": "fgvc_aircraft",
+  "split": "test",
+  "mode": "top3-siglip2_so400m16@384-lp-s42",
+  "selection": "stratified:n=1000,seed=42,route_budget=0.1",
+  "n_selected": 100,
+  "reasoning": "none",
+  "thinking": false,
+  "max_new_tokens": null,
+  "prompt_templates": [
+    "Which {task} is shown in {target}? Choose exactly one of the following options:\n{options}\nAnswer with the option name only.",
+    "The first {n} images are labelled reference examples:\n{lines}\nThe last image is the query.\n"
+  ],
+  "peak_vram_gb": 0.0
+}

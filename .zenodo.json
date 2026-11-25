@@ -1,0 +1,9 @@
+{
+  "title": "Difficulty Is Not Capability: A Systematic Study of Specialist-VLM Fusion under Accuracy-Cost Constraints (code and data)",
+  "upload_type": "software",
+  "description": "Code, cached per-item model outputs and frozen result tables for the article 'Difficulty Is Not Capability: A Systematic Study of Specialist-VLM Fusion under Accuracy-Cost Constraints' (submitted to Information Fusion). Benchmark images and annotations are not included.",
+  "creators": [{"name": "TODO, authors"}],
+  "license": "MIT",
+  "keywords": ["decision-level fusion", "vision-language models", "learning to defer", "model cascades", "accuracy-cost trade-off", "visual foundation models"],
+  "notes": "Derived data in outputs/ are released under CC BY 4.0 (see LICENSE-DATA.md)."
+}
