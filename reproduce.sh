@@ -12,6 +12,7 @@ run freeze_handoff.py
 run learned_deferral.py
 for s in 1 2 3 4; do run learned_deferral.py --seed "$s"; done
 run decomp_stats.py
+run seg_terms.py
 run score_fusion.py
 run make_supplement_tables.py
 if [[ "${1:-}" == "--with-datasets" ]]; then

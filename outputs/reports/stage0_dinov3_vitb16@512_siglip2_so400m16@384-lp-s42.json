@@ -1,0 +1,50 @@
+{
+ "stage0": "dinov3_vitb16@512_siglip2_so400m16@384-lp-s42",
+ "encoders": [
+  "dinov3_vitb16@512",
+  "siglip2_so400m16@384"
+ ],
+ "shots": 0,
+ "datasets": {
+  "finegrainocr": {
+   "C": 0.03,
+   "sweep": [
+    {
+     "C": 0.01,
+     "val_accuracy": 0.8637431480031323
+    },
+    {
+     "C": 0.03,
+     "val_accuracy": 0.8723570869224746
+    },
+    {
+     "C": 0.1,
+     "val_accuracy": 0.8715740015661707
+    },
+    {
+     "C": 0.3,
+     "val_accuracy": 0.8692247454972593
+    },
+    {
+     "C": 1.0,
+     "val_accuracy": 0.8684416601409554
+    },
+    {
+     "C": 3.0,
+     "val_accuracy": 0.8629600626468285
+    }
+   ],
+   "n_train": 5120,
+   "val": {
+    "n": 1277,
+    "accuracy": 0.8723570869224746,
+    "macro_f1": 0.8699439883033633,
+    "balanced_accuracy": 0.8726562500000001,
+    "invalid_rate": 0.0,
+    "top3_recall": 0.9827721221613156,
+    "top5_recall": 0.9960845732184808,
+    "ece": 0.10823422575846445
+   }
+  }
+ }
+}

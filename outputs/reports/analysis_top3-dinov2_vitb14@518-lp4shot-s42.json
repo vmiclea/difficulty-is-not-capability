@@ -1,0 +1,1021 @@
+{
+ "stage0": "dinov2_vitb14@518-lp4shot-s42",
+ "mode": "top3-dinov2_vitb14@518-lp4shot-s42",
+ "datasets": {
+  "stanford_cars": {
+   "qwen3vl_8b": {
+    "n_test": 1000,
+    "encoder_test_accuracy": 0.576,
+    "resolvers": {
+     "vlm_pred": {
+      "budget": 0.4,
+      "test": {
+       "routed_fraction": 0.413,
+       "accuracy": 0.651,
+       "macro_f1": 0.6479183514897802,
+       "corrected": 85,
+       "introduced": 10,
+       "encoder_errors": 424,
+       "error_correction_rate": 0.20047169811320756,
+       "error_introduction_rate": 0.017361111111111112,
+       "routed_vlm_accuracy": 0.48184019370460046,
+       "accepted_encoder_accuracy": 0.7700170357751278,
+       "tau": 0.4392414093017578,
+       "gain": {
+        "delta": 0.07500000000000007,
+        "ci_low": 0.05600000000000005,
+        "ci_high": 0.09399999999999997
+       }
+      },
+      "by_budget": {
+       "0.1": {
+        "routed_fraction": 0.111,
+        "accuracy": 0.593,
+        "macro_f1": 0.5903124536527898,
+        "corrected": 17,
+        "introduced": 0,
+        "encoder_errors": 424,
+        "error_correction_rate": 0.04009433962264151,
+        "error_introduction_rate": 0.0,
+        "routed_vlm_accuracy": 0.3153153153153153,
+        "accepted_encoder_accuracy": 0.6276715410573678,
+        "tau": 0.21136409044265747,
+        "gain": {
+         "delta": 0.017000000000000015,
+         "ci_low": 0.010000000000000005,
+         "ci_high": 0.025999999999999916
+        }
+       },
+       "0.2": {
+        "routed_fraction": 0.216,
+        "accuracy": 0.618,
+        "macro_f1": 0.6145785053948319,
+        "corrected": 43,
+        "introduced": 1,
+        "encoder_errors": 424,
+        "error_correction_rate": 0.10141509433962265,
+        "error_introduction_rate": 0.001736111111111111,
+        "routed_vlm_accuracy": 0.41203703703703703,
+        "accepted_encoder_accuracy": 0.6747448979591837,
+        "tau": 0.28691691160202026,
+        "gain": {
+         "delta": 0.04200000000000004,
+         "ci_low": 0.030000000000000027,
+         "ci_high": 0.05600000000000005
+        }
+       },
+       "0.3": {
+        "routed_fraction": 0.303,
+        "accuracy": 0.638,
+        "macro_f1": 0.6355256138419404,
+        "corrected": 66,
+        "introduced": 4,
+        "encoder_errors": 424,
+        "error_correction_rate": 0.15566037735849056,
+        "error_introduction_rate": 0.006944444444444444,
+        "routed_vlm_accuracy": 0.46864686468646866,
+        "accepted_encoder_accuracy": 0.7116212338593975,
+        "tau": 0.3544560670852661,
+        "gain": {
+         "delta": 0.062000000000000055,
+         "ci_low": 0.04600000000000004,
+         "ci_high": 0.07799999999999996
+        }
+       },
+       "0.4": {
+        "routed_fraction": 0.413,
+        "accuracy": 0.651,
+        "macro_f1": 0.6479183514897802,
+        "corrected": 85,
+        "introduced": 10,
+        "encoder_errors": 424,
+        "error_correction_rate": 0.20047169811320756,
+        "error_introduction_rate": 0.017361111111111112,
+        "routed_vlm_accuracy": 0.48184019370460046,
+        "accepted_encoder_accuracy": 0.7700170357751278,
+        "tau": 0.4392414093017578,
+        "gain": {
+         "delta": 0.07500000000000007,
+         "ci_low": 0.05600000000000005,
+         "ci_high": 0.09399999999999997
+        }
+       }
+      }
+     },
+     "nn_rerank": {
+      "budget": 0.4,
+      "test": {
+       "routed_fraction": 0.413,
+       "accuracy": 0.613,
+       "macro_f1": 0.6078491161699445,
+       "corrected": 62,
+       "introduced": 25,
+       "encoder_errors": 424,
+       "error_correction_rate": 0.14622641509433962,
+       "error_introduction_rate": 0.043402777777777776,
+       "routed_vlm_accuracy": 0.3898305084745763,
+       "accepted_encoder_accuracy": 0.7700170357751278,
+       "tau": 0.4392414093017578,
+       "gain": {
+        "delta": 0.03700000000000003,
+        "ci_low": 0.020000000000000018,
+        "ci_high": 0.05499999999999994
+       }
+      },
+      "by_budget": {
+       "0.1": {
+        "routed_fraction": 0.111,
+        "accuracy": 0.589,
+        "macro_f1": 0.5849228860708452,
+        "corrected": 15,
+        "introduced": 2,
+        "encoder_errors": 424,
+        "error_correction_rate": 0.03537735849056604,
+        "error_introduction_rate": 0.003472222222222222,
+        "routed_vlm_accuracy": 0.27927927927927926,
+        "accepted_encoder_accuracy": 0.6276715410573678,
+        "tau": 0.21136409044265747,
+        "gain": {
+         "delta": 0.013000000000000012,
+         "ci_low": 0.0050000000000000044,
+         "ci_high": 0.02102499999999999
+        }
+       },
+       "0.2": {
+        "routed_fraction": 0.216,
+        "accuracy": 0.6,
+        "macro_f1": 0.5955957449579898,
+        "corrected": 34,
+        "introduced": 10,
+        "encoder_errors": 424,
+        "error_correction_rate": 0.08018867924528301,
+        "error_introduction_rate": 0.017361111111111112,
+        "routed_vlm_accuracy": 0.3287037037037037,
+        "accepted_encoder_accuracy": 0.6747448979591837,
+        "tau": 0.28691691160202026,
+        "gain": {
+         "delta": 0.02400000000000002,
+         "ci_low": 0.01100000000000001,
+         "ci_high": 0.038999999999999924
+        }
+       },
+       "0.3": {
+        "routed_fraction": 0.303,
+        "accuracy": 0.606,
+        "macro_f1": 0.6001409304980734,
+        "corrected": 46,
+        "introduced": 16,
+        "encoder_errors": 424,
+        "error_correction_rate": 0.10849056603773585,
+        "error_introduction_rate": 0.027777777777777776,
+        "routed_vlm_accuracy": 0.36303630363036304,
+        "accepted_encoder_accuracy": 0.7116212338593975,
+        "tau": 0.3544560670852661,
+        "gain": {
+         "delta": 0.030000000000000027,
+         "ci_low": 0.015974999999999906,
+         "ci_high": 0.04600000000000004
+        }
+       },
+       "0.4": {
+        "routed_fraction": 0.413,
+        "accuracy": 0.613,
+        "macro_f1": 0.6078491161699445,
+        "corrected": 62,
+        "introduced": 25,
+        "encoder_errors": 424,
+        "error_correction_rate": 0.14622641509433962,
+        "error_introduction_rate": 0.043402777777777776,
+        "routed_vlm_accuracy": 0.3898305084745763,
+        "accepted_encoder_accuracy": 0.7700170357751278,
+        "tau": 0.4392414093017578,
+        "gain": {
+         "delta": 0.03700000000000003,
+         "ci_low": 0.020000000000000018,
+         "ci_high": 0.05499999999999994
+        }
+       }
+      }
+     },
+     "ensemble": {
+      "budget": 0.4,
+      "test": {
+       "routed_fraction": 0.413,
+       "accuracy": 0.816,
+       "macro_f1": 0.8137464576240087,
+       "corrected": 240,
+       "introduced": 0,
+       "encoder_errors": 424,
+       "error_correction_rate": 0.5660377358490566,
+       "error_introduction_rate": 0.0,
+       "routed_vlm_accuracy": 0.8813559322033898,
+       "accepted_encoder_accuracy": 0.7700170357751278,
+       "tau": 0.4392414093017578,
+       "gain": {
+        "delta": 0.24,
+        "ci_low": 0.21400000000000008,
+        "ci_high": 0.266
+       }
+      },
+      "by_budget": {
+       "0.1": {
+        "routed_fraction": 0.111,
+        "accuracy": 0.657,
+        "macro_f1": 0.6519464662321806,
+        "corrected": 81,
+        "introduced": 0,
+        "encoder_errors": 424,
+        "error_correction_rate": 0.19103773584905662,
+        "error_introduction_rate": 0.0,
+        "routed_vlm_accuracy": 0.8918918918918919,
+        "accepted_encoder_accuracy": 0.6276715410573678,
+        "tau": 0.21136409044265747,
+        "gain": {
+         "delta": 0.08100000000000007,
+         "ci_low": 0.06600000000000006,
+         "ci_high": 0.09899999999999998
+        }
+       },
+       "0.2": {
+        "routed_fraction": 0.216,
+        "accuracy": 0.723,
+        "macro_f1": 0.7168210191169374,
+        "corrected": 147,
+        "introduced": 0,
+        "encoder_errors": 424,
+        "error_correction_rate": 0.3466981132075472,
+        "error_introduction_rate": 0.0,
+        "routed_vlm_accuracy": 0.8981481481481481,
+        "accepted_encoder_accuracy": 0.6747448979591837,
+        "tau": 0.28691691160202026,
+        "gain": {
+         "delta": 0.14700000000000002,
+         "ci_low": 0.126,
+         "ci_high": 0.16899999999999993
+        }
+       },
+       "0.3": {
+        "routed_fraction": 0.303,
+        "accuracy": 0.768,
+        "macro_f1": 0.7624561662826967,
+        "corrected": 192,
+        "introduced": 0,
+        "encoder_errors": 424,
+        "error_correction_rate": 0.4528301886792453,
+        "error_introduction_rate": 0.0,
+        "routed_vlm_accuracy": 0.8976897689768977,
+        "accepted_encoder_accuracy": 0.7116212338593975,
+        "tau": 0.3544560670852661,
+        "gain": {
+         "delta": 0.19200000000000006,
+         "ci_low": 0.16800000000000004,
+         "ci_high": 0.21599999999999997
+        }
+       },
+       "0.4": {
+        "routed_fraction": 0.413,
+        "accuracy": 0.816,
+        "macro_f1": 0.8137464576240087,
+        "corrected": 240,
+        "introduced": 0,
+        "encoder_errors": 424,
+        "error_correction_rate": 0.5660377358490566,
+        "error_introduction_rate": 0.0,
+        "routed_vlm_accuracy": 0.8813559322033898,
+        "accepted_encoder_accuracy": 0.7700170357751278,
+        "tau": 0.4392414093017578,
+        "gain": {
+         "delta": 0.24,
+         "ci_low": 0.21400000000000008,
+         "ci_high": 0.266
+        }
+       }
+      }
+     }
+    },
+    "vlm_minus_cheap": {
+     "nn_rerank": {
+      "delta": 0.038000000000000034,
+      "ci_low": 0.02300000000000002,
+      "ci_high": 0.052000000000000046
+     },
+     "ensemble": {
+      "delta": -0.16499999999999992,
+      "ci_low": -0.19099999999999995,
+      "ci_high": -0.14200000000000002
+     }
+    },
+    "oracle_gain": 0.14800000000000002,
+    "signal_auroc": {
+     "max_prob": {
+      "encoder_wrong": 0.8090482507861635,
+      "vlm_fixes": 0.6379345895190965
+     },
+     "margin": {
+      "encoder_wrong": 0.8059445427148848,
+      "vlm_fixes": 0.6698705748001523
+     },
+     "neg_entropy": {
+      "encoder_wrong": 0.7892140002620545,
+      "vlm_fixes": 0.5920647760436493
+     },
+     "knn_agreement": {
+      "encoder_wrong": 0.5895243710691823,
+      "vlm_fixes": 0.4756693313031341
+     },
+     "knn_top_sim": {
+      "encoder_wrong": 0.5572957612683438,
+      "vlm_fixes": 0.5254171424946072
+     }
+    },
+    "go_no_go": {
+     "checks": {
+      "gain": true,
+      "call_rate": true,
+      "beats_cheap": false,
+      "fixes_vs_breaks": true
+     },
+     "pass": false,
+     "router_headroom": 1.9733333333333318
+    }
+   }
+  },
+  "cub200": {
+   "qwen3vl_8b": {
+    "n_test": 1000,
+    "encoder_test_accuracy": 0.823,
+    "resolvers": {
+     "vlm_pred": {
+      "budget": 0.0,
+      "test": {
+       "routed_fraction": 0.0,
+       "accuracy": 0.823,
+       "macro_f1": 0.8154387834387833,
+       "corrected": 0,
+       "introduced": 0,
+       "encoder_errors": 177,
+       "error_correction_rate": 0.0,
+       "error_introduction_rate": 0.0,
+       "routed_vlm_accuracy": null,
+       "accepted_encoder_accuracy": 0.823,
+       "tau": -Infinity,
+       "gain": {
+        "delta": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0
+       }
+      },
+      "by_budget": {
+       "0.1": {
+        "routed_fraction": 0.102,
+        "accuracy": 0.814,
+        "macro_f1": 0.8073518426018427,
+        "corrected": 13,
+        "introduced": 22,
+        "encoder_errors": 177,
+        "error_correction_rate": 0.07344632768361582,
+        "error_introduction_rate": 0.026731470230862697,
+        "routed_vlm_accuracy": 0.3627450980392157,
+        "accepted_encoder_accuracy": 0.8652561247216035,
+        "tau": 0.372437983751297,
+        "gain": {
+         "delta": -0.009000000000000008,
+         "ci_low": -0.020000000000000018,
+         "ci_high": 0.002024999999999979
+        }
+       },
+       "0.2": {
+        "routed_fraction": 0.209,
+        "accuracy": 0.81,
+        "macro_f1": 0.8028094707580001,
+        "corrected": 36,
+        "introduced": 49,
+        "encoder_errors": 177,
+        "error_correction_rate": 0.2033898305084746,
+        "error_introduction_rate": 0.05953827460510328,
+        "routed_vlm_accuracy": 0.44019138755980863,
+        "accepted_encoder_accuracy": 0.9077117572692794,
+        "tau": 0.48858964443206787,
+        "gain": {
+         "delta": -0.0129999999999999,
+         "ci_low": -0.029999999999999916,
+         "ci_high": 0.0050000000000000044
+        }
+       },
+       "0.3": {
+        "routed_fraction": 0.29,
+        "accuracy": 0.796,
+        "macro_f1": 0.7871485899721193,
+        "corrected": 47,
+        "introduced": 74,
+        "encoder_errors": 177,
+        "error_correction_rate": 0.2655367231638418,
+        "error_introduction_rate": 0.0899149453219927,
+        "routed_vlm_accuracy": 0.46551724137931033,
+        "accepted_encoder_accuracy": 0.9309859154929577,
+        "tau": 0.5844675302505493,
+        "gain": {
+         "delta": -0.026999999999999913,
+         "ci_low": -0.04899999999999993,
+         "ci_high": -0.006000000000000005
+        }
+       },
+       "0.4": {
+        "routed_fraction": 0.402,
+        "accuracy": 0.762,
+        "macro_f1": 0.7488343813049696,
+        "corrected": 53,
+        "introduced": 114,
+        "encoder_errors": 177,
+        "error_correction_rate": 0.2994350282485876,
+        "error_introduction_rate": 0.1385176184690158,
+        "routed_vlm_accuracy": 0.48009950248756217,
+        "accepted_encoder_accuracy": 0.9515050167224081,
+        "tau": 0.6938772797584534,
+        "gain": {
+         "delta": -0.06099999999999994,
+         "ci_low": -0.08602499999999996,
+         "ci_high": -0.03699999999999992
+        }
+       }
+      }
+     },
+     "nn_rerank": {
+      "budget": 0.3,
+      "test": {
+       "routed_fraction": 0.29,
+       "accuracy": 0.863,
+       "macro_f1": 0.8589899128649128,
+       "corrected": 62,
+       "introduced": 22,
+       "encoder_errors": 177,
+       "error_correction_rate": 0.3502824858757062,
+       "error_introduction_rate": 0.026731470230862697,
+       "routed_vlm_accuracy": 0.696551724137931,
+       "accepted_encoder_accuracy": 0.9309859154929577,
+       "tau": 0.5844675302505493,
+       "gain": {
+        "delta": 0.040000000000000036,
+        "ci_low": 0.022975000000000023,
+        "ci_high": 0.05800000000000005
+       }
+      },
+      "by_budget": {
+       "0.1": {
+        "routed_fraction": 0.102,
+        "accuracy": 0.837,
+        "macro_f1": 0.8300189393939393,
+        "corrected": 21,
+        "introduced": 7,
+        "encoder_errors": 177,
+        "error_correction_rate": 0.11864406779661017,
+        "error_introduction_rate": 0.00850546780072904,
+        "routed_vlm_accuracy": 0.5882352941176471,
+        "accepted_encoder_accuracy": 0.8652561247216035,
+        "tau": 0.372437983751297,
+        "gain": {
+         "delta": 0.014000000000000012,
+         "ci_low": 0.0050000000000000044,
+         "ci_high": 0.025000000000000022
+        }
+       },
+       "0.2": {
+        "routed_fraction": 0.209,
+        "accuracy": 0.858,
+        "macro_f1": 0.8535195915195913,
+        "corrected": 51,
+        "introduced": 16,
+        "encoder_errors": 177,
+        "error_correction_rate": 0.288135593220339,
+        "error_introduction_rate": 0.019441069258809233,
+        "routed_vlm_accuracy": 0.6698564593301436,
+        "accepted_encoder_accuracy": 0.9077117572692794,
+        "tau": 0.48858964443206787,
+        "gain": {
+         "delta": 0.03500000000000003,
+         "ci_low": 0.020000000000000018,
+         "ci_high": 0.05002500000000002
+        }
+       },
+       "0.3": {
+        "routed_fraction": 0.29,
+        "accuracy": 0.863,
+        "macro_f1": 0.8589899128649128,
+        "corrected": 62,
+        "introduced": 22,
+        "encoder_errors": 177,
+        "error_correction_rate": 0.3502824858757062,
+        "error_introduction_rate": 0.026731470230862697,
+        "routed_vlm_accuracy": 0.696551724137931,
+        "accepted_encoder_accuracy": 0.9309859154929577,
+        "tau": 0.5844675302505493,
+        "gain": {
+         "delta": 0.040000000000000036,
+         "ci_low": 0.022975000000000023,
+         "ci_high": 0.05800000000000005
+        }
+       },
+       "0.4": {
+        "routed_fraction": 0.402,
+        "accuracy": 0.865,
+        "macro_f1": 0.8616218764895236,
+        "corrected": 70,
+        "introduced": 28,
+        "encoder_errors": 177,
+        "error_correction_rate": 0.3954802259887006,
+        "error_introduction_rate": 0.03402187120291616,
+        "routed_vlm_accuracy": 0.736318407960199,
+        "accepted_encoder_accuracy": 0.9515050167224081,
+        "tau": 0.6938772797584534,
+        "gain": {
+         "delta": 0.04200000000000004,
+         "ci_low": 0.02300000000000002,
+         "ci_high": 0.06099999999999994
+        }
+       }
+      }
+     },
+     "ensemble": {
+      "budget": 0.2,
+      "test": {
+       "routed_fraction": 0.209,
+       "accuracy": 0.832,
+       "macro_f1": 0.8270069375069374,
+       "corrected": 26,
+       "introduced": 17,
+       "encoder_errors": 177,
+       "error_correction_rate": 0.14689265536723164,
+       "error_introduction_rate": 0.020656136087484813,
+       "routed_vlm_accuracy": 0.5454545454545454,
+       "accepted_encoder_accuracy": 0.9077117572692794,
+       "tau": 0.48858964443206787,
+       "gain": {
+        "delta": 0.009000000000000008,
+        "ci_low": -0.003025000000000001,
+        "ci_high": 0.02200000000000002
+       }
+      },
+      "by_budget": {
+       "0.1": {
+        "routed_fraction": 0.102,
+        "accuracy": 0.828,
+        "macro_f1": 0.8212112748362748,
+        "corrected": 15,
+        "introduced": 10,
+        "encoder_errors": 177,
+        "error_correction_rate": 0.0847457627118644,
+        "error_introduction_rate": 0.012150668286755772,
+        "routed_vlm_accuracy": 0.5,
+        "accepted_encoder_accuracy": 0.8652561247216035,
+        "tau": 0.372437983751297,
+        "gain": {
+         "delta": 0.0050000000000000044,
+         "ci_low": -0.0050000000000000044,
+         "ci_high": 0.015024999999999988
+        }
+       },
+       "0.2": {
+        "routed_fraction": 0.209,
+        "accuracy": 0.832,
+        "macro_f1": 0.8270069375069374,
+        "corrected": 26,
+        "introduced": 17,
+        "encoder_errors": 177,
+        "error_correction_rate": 0.14689265536723164,
+        "error_introduction_rate": 0.020656136087484813,
+        "routed_vlm_accuracy": 0.5454545454545454,
+        "accepted_encoder_accuracy": 0.9077117572692794,
+        "tau": 0.48858964443206787,
+        "gain": {
+         "delta": 0.009000000000000008,
+         "ci_low": -0.003025000000000001,
+         "ci_high": 0.02200000000000002
+        }
+       },
+       "0.3": {
+        "routed_fraction": 0.29,
+        "accuracy": 0.836,
+        "macro_f1": 0.8320776445776445,
+        "corrected": 31,
+        "introduced": 18,
+        "encoder_errors": 177,
+        "error_correction_rate": 0.1751412429378531,
+        "error_introduction_rate": 0.02187120291616039,
+        "routed_vlm_accuracy": 0.603448275862069,
+        "accepted_encoder_accuracy": 0.9309859154929577,
+        "tau": 0.5844675302505493,
+        "gain": {
+         "delta": 0.013000000000000012,
+         "ci_low": 0.0,
+         "ci_high": 0.026999999999999913
+        }
+       },
+       "0.4": {
+        "routed_fraction": 0.402,
+        "accuracy": 0.837,
+        "macro_f1": 0.8332746142746142,
+        "corrected": 32,
+        "introduced": 18,
+        "encoder_errors": 177,
+        "error_correction_rate": 0.1807909604519774,
+        "error_introduction_rate": 0.02187120291616039,
+        "routed_vlm_accuracy": 0.6666666666666666,
+        "accepted_encoder_accuracy": 0.9515050167224081,
+        "tau": 0.6938772797584534,
+        "gain": {
+         "delta": 0.014000000000000012,
+         "ci_low": 0.0,
+         "ci_high": 0.028000000000000025
+        }
+       }
+      }
+     }
+    },
+    "vlm_minus_cheap": {
+     "nn_rerank": {
+      "delta": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0
+     },
+     "ensemble": {
+      "delta": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0
+     }
+    },
+    "oracle_gain": 0.05900000000000005,
+    "signal_auroc": {
+     "max_prob": {
+      "encoder_wrong": 0.8457071071112301,
+      "vlm_fixes": 0.8134692627749058
+     },
+     "margin": {
+      "encoder_wrong": 0.8540272257347036,
+      "vlm_fixes": 0.8290315027287956
+     },
+     "neg_entropy": {
+      "encoder_wrong": 0.804339916661518,
+      "vlm_fixes": 0.7676651236513625
+     },
+     "knn_agreement": {
+      "encoder_wrong": 0.6759718818433319,
+      "vlm_fixes": 0.6312253462778508
+     },
+     "knn_top_sim": {
+      "encoder_wrong": 0.6041490756567882,
+      "vlm_fixes": 0.601757956735532
+     }
+    },
+    "go_no_go": {
+     "checks": {
+      "gain": false,
+      "call_rate": true,
+      "beats_cheap": false,
+      "fixes_vs_breaks": false
+     },
+     "pass": false,
+     "router_headroom": null
+    }
+   }
+  },
+  "fgvc_aircraft": {
+   "qwen3vl_8b": {
+    "n_test": 1000,
+    "encoder_test_accuracy": 0.401,
+    "resolvers": {
+     "vlm_pred": {
+      "budget": 0.4,
+      "test": {
+       "routed_fraction": 0.395,
+       "accuracy": 0.447,
+       "macro_f1": 0.45144591861630745,
+       "corrected": 69,
+       "introduced": 23,
+       "encoder_errors": 599,
+       "error_correction_rate": 0.11519198664440734,
+       "error_introduction_rate": 0.057356608478802994,
+       "routed_vlm_accuracy": 0.29873417721518986,
+       "accepted_encoder_accuracy": 0.543801652892562,
+       "tau": 0.5032742023468018,
+       "gain": {
+        "delta": 0.045999999999999985,
+        "ci_low": 0.027974999999999972,
+        "ci_high": 0.06402499999999998
+       }
+      },
+      "by_budget": {
+       "0.1": {
+        "routed_fraction": 0.104,
+        "accuracy": 0.415,
+        "macro_f1": 0.41691536648475497,
+        "corrected": 17,
+        "introduced": 3,
+        "encoder_errors": 599,
+        "error_correction_rate": 0.028380634390651086,
+        "error_introduction_rate": 0.007481296758104738,
+        "routed_vlm_accuracy": 0.22115384615384615,
+        "accepted_encoder_accuracy": 0.4375,
+        "tau": 0.2873718738555908,
+        "gain": {
+         "delta": 0.013999999999999957,
+         "ci_low": 0.005974999999999953,
+         "ci_high": 0.022999999999999965
+        }
+       },
+       "0.2": {
+        "routed_fraction": 0.19,
+        "accuracy": 0.425,
+        "macro_f1": 0.4275906608651864,
+        "corrected": 31,
+        "introduced": 7,
+        "encoder_errors": 599,
+        "error_correction_rate": 0.05175292153589316,
+        "error_introduction_rate": 0.017456359102244388,
+        "routed_vlm_accuracy": 0.23684210526315788,
+        "accepted_encoder_accuracy": 0.4691358024691358,
+        "tau": 0.3587207794189453,
+        "gain": {
+         "delta": 0.023999999999999966,
+         "ci_low": 0.01200000000000001,
+         "ci_high": 0.03602500000000001
+        }
+       },
+       "0.3": {
+        "routed_fraction": 0.289,
+        "accuracy": 0.434,
+        "macro_f1": 0.43940344581485746,
+        "corrected": 46,
+        "introduced": 13,
+        "encoder_errors": 599,
+        "error_correction_rate": 0.07679465776293823,
+        "error_introduction_rate": 0.032418952618453865,
+        "routed_vlm_accuracy": 0.24567474048442905,
+        "accepted_encoder_accuracy": 0.510548523206751,
+        "tau": 0.4331940710544586,
+        "gain": {
+         "delta": 0.032999999999999974,
+         "ci_low": 0.019000000000000017,
+         "ci_high": 0.04799999999999999
+        }
+       },
+       "0.4": {
+        "routed_fraction": 0.395,
+        "accuracy": 0.447,
+        "macro_f1": 0.45144591861630745,
+        "corrected": 69,
+        "introduced": 23,
+        "encoder_errors": 599,
+        "error_correction_rate": 0.11519198664440734,
+        "error_introduction_rate": 0.057356608478802994,
+        "routed_vlm_accuracy": 0.29873417721518986,
+        "accepted_encoder_accuracy": 0.543801652892562,
+        "tau": 0.5032742023468018,
+        "gain": {
+         "delta": 0.045999999999999985,
+         "ci_low": 0.027974999999999972,
+         "ci_high": 0.06402499999999998
+        }
+       }
+      }
+     },
+     "nn_rerank": {
+      "budget": 0.4,
+      "test": {
+       "routed_fraction": 0.395,
+       "accuracy": 0.423,
+       "macro_f1": 0.4252772582106273,
+       "corrected": 52,
+       "introduced": 30,
+       "encoder_errors": 599,
+       "error_correction_rate": 0.08681135225375626,
+       "error_introduction_rate": 0.07481296758104738,
+       "routed_vlm_accuracy": 0.2379746835443038,
+       "accepted_encoder_accuracy": 0.543801652892562,
+       "tau": 0.5032742023468018,
+       "gain": {
+        "delta": 0.021999999999999964,
+        "ci_low": 0.0040000000000000036,
+        "ci_high": 0.04099999999999998
+       }
+      },
+      "by_budget": {
+       "0.1": {
+        "routed_fraction": 0.104,
+        "accuracy": 0.404,
+        "macro_f1": 0.40658521165650724,
+        "corrected": 8,
+        "introduced": 5,
+        "encoder_errors": 599,
+        "error_correction_rate": 0.01335559265442404,
+        "error_introduction_rate": 0.012468827930174564,
+        "routed_vlm_accuracy": 0.11538461538461539,
+        "accepted_encoder_accuracy": 0.4375,
+        "tau": 0.2873718738555908,
+        "gain": {
+         "delta": 0.0030000000000000027,
+         "ci_low": -0.0040000000000000036,
+         "ci_high": 0.010024999999999985
+        }
+       },
+       "0.2": {
+        "routed_fraction": 0.19,
+        "accuracy": 0.41,
+        "macro_f1": 0.41233923770839453,
+        "corrected": 19,
+        "introduced": 10,
+        "encoder_errors": 599,
+        "error_correction_rate": 0.03171953255425709,
+        "error_introduction_rate": 0.02493765586034913,
+        "routed_vlm_accuracy": 0.15789473684210525,
+        "accepted_encoder_accuracy": 0.4691358024691358,
+        "tau": 0.3587207794189453,
+        "gain": {
+         "delta": 0.008999999999999952,
+         "ci_low": -0.0020000000000000018,
+         "ci_high": 0.019000000000000017
+        }
+       },
+       "0.3": {
+        "routed_fraction": 0.289,
+        "accuracy": 0.419,
+        "macro_f1": 0.4229284799975484,
+        "corrected": 33,
+        "introduced": 15,
+        "encoder_errors": 599,
+        "error_correction_rate": 0.05509181969949917,
+        "error_introduction_rate": 0.03740648379052369,
+        "routed_vlm_accuracy": 0.19377162629757785,
+        "accepted_encoder_accuracy": 0.510548523206751,
+        "tau": 0.4331940710544586,
+        "gain": {
+         "delta": 0.01799999999999996,
+         "ci_low": 0.0040000000000000036,
+         "ci_high": 0.030999999999999972
+        }
+       },
+       "0.4": {
+        "routed_fraction": 0.395,
+        "accuracy": 0.423,
+        "macro_f1": 0.4252772582106273,
+        "corrected": 52,
+        "introduced": 30,
+        "encoder_errors": 599,
+        "error_correction_rate": 0.08681135225375626,
+        "error_introduction_rate": 0.07481296758104738,
+        "routed_vlm_accuracy": 0.2379746835443038,
+        "accepted_encoder_accuracy": 0.543801652892562,
+        "tau": 0.5032742023468018,
+        "gain": {
+         "delta": 0.021999999999999964,
+         "ci_low": 0.0040000000000000036,
+         "ci_high": 0.04099999999999998
+        }
+       }
+      }
+     },
+     "ensemble": {
+      "budget": 0.4,
+      "test": {
+       "routed_fraction": 0.395,
+       "accuracy": 0.5,
+       "macro_f1": 0.4973233874637325,
+       "corrected": 104,
+       "introduced": 5,
+       "encoder_errors": 599,
+       "error_correction_rate": 0.17362270450751252,
+       "error_introduction_rate": 0.012468827930174564,
+       "routed_vlm_accuracy": 0.43291139240506327,
+       "accepted_encoder_accuracy": 0.543801652892562,
+       "tau": 0.5032742023468018,
+       "gain": {
+        "delta": 0.09899999999999998,
+        "ci_low": 0.07800000000000001,
+        "ci_high": 0.119
+       }
+      },
+      "by_budget": {
+       "0.1": {
+        "routed_fraction": 0.104,
+        "accuracy": 0.437,
+        "macro_f1": 0.4369982057599902,
+        "corrected": 38,
+        "introduced": 2,
+        "encoder_errors": 599,
+        "error_correction_rate": 0.06343906510851419,
+        "error_introduction_rate": 0.004987531172069825,
+        "routed_vlm_accuracy": 0.4326923076923077,
+        "accepted_encoder_accuracy": 0.4375,
+        "tau": 0.2873718738555908,
+        "gain": {
+         "delta": 0.035999999999999976,
+         "ci_low": 0.02400000000000002,
+         "ci_high": 0.049000000000000044
+        }
+       },
+       "0.2": {
+        "routed_fraction": 0.19,
+        "accuracy": 0.466,
+        "macro_f1": 0.46553078091420147,
+        "corrected": 69,
+        "introduced": 4,
+        "encoder_errors": 599,
+        "error_correction_rate": 0.11519198664440734,
+        "error_introduction_rate": 0.00997506234413965,
+        "routed_vlm_accuracy": 0.45263157894736844,
+        "accepted_encoder_accuracy": 0.4691358024691358,
+        "tau": 0.3587207794189453,
+        "gain": {
+         "delta": 0.065,
+         "ci_low": 0.04899999999999999,
+         "ci_high": 0.08100000000000002
+        }
+       },
+       "0.3": {
+        "routed_fraction": 0.289,
+        "accuracy": 0.485,
+        "macro_f1": 0.48378607984656413,
+        "corrected": 88,
+        "introduced": 4,
+        "encoder_errors": 599,
+        "error_correction_rate": 0.14691151919866444,
+        "error_introduction_rate": 0.00997506234413965,
+        "routed_vlm_accuracy": 0.42214532871972316,
+        "accepted_encoder_accuracy": 0.510548523206751,
+        "tau": 0.4331940710544586,
+        "gain": {
+         "delta": 0.08399999999999996,
+         "ci_low": 0.065975,
+         "ci_high": 0.10199999999999998
+        }
+       },
+       "0.4": {
+        "routed_fraction": 0.395,
+        "accuracy": 0.5,
+        "macro_f1": 0.4973233874637325,
+        "corrected": 104,
+        "introduced": 5,
+        "encoder_errors": 599,
+        "error_correction_rate": 0.17362270450751252,
+        "error_introduction_rate": 0.012468827930174564,
+        "routed_vlm_accuracy": 0.43291139240506327,
+        "accepted_encoder_accuracy": 0.543801652892562,
+        "tau": 0.5032742023468018,
+        "gain": {
+         "delta": 0.09899999999999998,
+         "ci_low": 0.07800000000000001,
+         "ci_high": 0.119
+        }
+       }
+      }
+     }
+    },
+    "vlm_minus_cheap": {
+     "nn_rerank": {
+      "delta": 0.02400000000000002,
+      "ci_low": 0.008000000000000007,
+      "ci_high": 0.040000000000000036
+     },
+     "ensemble": {
+      "delta": -0.05299999999999999,
+      "ci_low": -0.07400000000000001,
+      "ci_high": -0.030974999999999996
+     }
+    },
+    "oracle_gain": 0.14600000000000002,
+    "signal_auroc": {
+     "max_prob": {
+      "encoder_wrong": 0.7657775427874388,
+      "vlm_fixes": 0.5795851913637676
+     },
+     "margin": {
+      "encoder_wrong": 0.7429048414023373,
+      "vlm_fixes": 0.6055307818164319
+     },
+     "neg_entropy": {
+      "encoder_wrong": 0.777742621742805,
+      "vlm_fixes": 0.5520997080619807
+     },
+     "knn_agreement": {
+      "encoder_wrong": 0.626940578437046,
+      "vlm_fixes": 0.4707660966924386
+     },
+     "knn_top_sim": {
+      "encoder_wrong": 0.5647567225508848,
+      "vlm_fixes": 0.46005902922588293
+     }
+    },
+    "go_no_go": {
+     "checks": {
+      "gain": true,
+      "call_rate": true,
+      "beats_cheap": false,
+      "fixes_vs_breaks": true
+     },
+     "pass": false,
+     "router_headroom": 3.173913043478262
+    }
+   }
+  }
+ },
+ "go_no_go": {}
+}

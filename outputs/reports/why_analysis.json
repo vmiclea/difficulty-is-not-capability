@@ -1,0 +1,327 @@
+{
+ "fgvc_aircraft": {
+  "n": 1000,
+  "direct_vlm_accuracy": 0.365,
+  "overlap": {
+   "DINOv2": {
+    "encoder_accuracy": 0.763,
+    "p_vlm_right_given_enc_wrong": 0.2911392405063291,
+    "phi": 0.08550517068170321
+   },
+   "DINOv3": {
+    "encoder_accuracy": 0.841,
+    "p_vlm_right_given_enc_wrong": 0.29559748427672955,
+    "phi": 0.06268194767655863
+   },
+   "SigLIP2": {
+    "encoder_accuracy": 0.854,
+    "p_vlm_right_given_enc_wrong": 0.273972602739726,
+    "phi": 0.0781783180800421
+   }
+  },
+  "class_corr": {
+   "DINOv2": 0.13917103392339286,
+   "DINOv3": 0.1368606517721883,
+   "SigLIP2": 0.16297511334063053
+  },
+  "by_decile": {
+   "encoder": [
+    0.39,
+    0.67,
+    0.85,
+    0.83,
+    0.88,
+    0.97,
+    0.97,
+    0.99,
+    0.99,
+    1.0
+   ],
+   "qwen3vl_8b": [
+    0.46,
+    0.55,
+    0.6,
+    0.58,
+    0.53,
+    0.55,
+    0.57,
+    0.61,
+    0.69,
+    0.81
+   ],
+   "gemini25_flash_t0": [
+    0.54,
+    0.67,
+    0.79,
+    0.71,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "gemini25_flash_t16k": [
+    0.49,
+    0.59,
+    0.79,
+    0.69,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "thinking": {
+   "n": 400,
+   "wrong_to_right": 31,
+   "right_to_wrong": 46,
+   "think_tokens_when_right": 659.1953125,
+   "think_tokens_when_wrong": 1627.9444444444443
+  }
+ },
+ "cub200": {
+  "n": 1000,
+  "direct_vlm_accuracy": 0.447,
+  "overlap": {
+   "DINOv2": {
+    "encoder_accuracy": 0.892,
+    "p_vlm_right_given_enc_wrong": 0.21296296296296297,
+    "phi": 0.16379389652218587
+   },
+   "DINOv3": {
+    "encoder_accuracy": 0.897,
+    "p_vlm_right_given_enc_wrong": 0.21359223300970873,
+    "phi": 0.15908211904756586
+   },
+   "SigLIP2": {
+    "encoder_accuracy": 0.88,
+    "p_vlm_right_given_enc_wrong": 0.19166666666666668,
+    "phi": 0.18964459723419716
+   }
+  },
+  "class_corr": {
+   "DINOv2": 0.285027656242867,
+   "DINOv3": 0.2652990942633025,
+   "SigLIP2": 0.31490891121744236
+  },
+  "by_decile": {
+   "encoder": [
+    0.54,
+    0.66,
+    0.83,
+    0.93,
+    0.92,
+    0.95,
+    0.98,
+    1.0,
+    0.99,
+    1.0
+   ],
+   "qwen3vl_8b": [
+    0.31,
+    0.46,
+    0.5,
+    0.58,
+    0.56,
+    0.66,
+    0.63,
+    0.72,
+    0.85,
+    0.89
+   ],
+   "gemini25_flash_t0": [
+    0.48,
+    0.61,
+    0.74,
+    0.83,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "gemini25_flash_t16k": [
+    0.45,
+    0.62,
+    0.76,
+    0.87,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "thinking": {
+   "n": 400,
+   "wrong_to_right": 39,
+   "right_to_wrong": 35,
+   "think_tokens_when_right": 791.6259259259259,
+   "think_tokens_when_wrong": 1254.6846153846154
+  }
+ },
+ "stanford_cars": {
+  "n": 1000,
+  "direct_vlm_accuracy": 0.69,
+  "overlap": {
+   "DINOv2": {
+    "encoder_accuracy": 0.883,
+    "p_vlm_right_given_enc_wrong": 0.5213675213675214,
+    "phi": 0.1327236786353599
+   },
+   "DINOv3": {
+    "encoder_accuracy": 0.938,
+    "p_vlm_right_given_enc_wrong": 0.4032258064516129,
+    "phi": 0.15941496949986184
+   },
+   "SigLIP2": {
+    "encoder_accuracy": 0.966,
+    "p_vlm_right_given_enc_wrong": 0.29411764705882354,
+    "phi": 0.1605874662563205
+   }
+  },
+  "class_corr": {
+   "DINOv2": 0.1046017533362681,
+   "DINOv3": 0.23990298584640946,
+   "SigLIP2": 0.260455116979242
+  },
+  "by_decile": {
+   "encoder": [
+    0.77,
+    0.95,
+    0.96,
+    0.99,
+    0.99,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "qwen3vl_8b": [
+    0.59,
+    0.75,
+    0.77,
+    0.82,
+    0.84,
+    0.92,
+    0.91,
+    0.95,
+    0.95,
+    0.9
+   ],
+   "gemini25_flash_t0": [
+    0.69,
+    0.9,
+    0.9,
+    0.95,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "gemini25_flash_t16k": [
+    0.71,
+    0.87,
+    0.92,
+    0.96,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  "thinking": {
+   "n": 400,
+   "wrong_to_right": 16,
+   "right_to_wrong": 14,
+   "think_tokens_when_right": 556.8728323699422,
+   "think_tokens_when_wrong": 1210.2962962962963
+  }
+ },
+ "oxford_pets": {
+  "n": 1000,
+  "direct_vlm_accuracy": 0.872,
+  "overlap": {
+   "DINOv2": {
+    "encoder_accuracy": 0.956,
+    "p_vlm_right_given_enc_wrong": 0.38636363636363635,
+    "phi": 0.31184972351412255
+   },
+   "DINOv3": {
+    "encoder_accuracy": 0.965,
+    "p_vlm_right_given_enc_wrong": 0.37142857142857144,
+    "phi": 0.28534692427495467
+   },
+   "SigLIP2": {
+    "encoder_accuracy": 0.961,
+    "p_vlm_right_given_enc_wrong": 0.5641025641025641,
+    "phi": 0.18565790889708875
+   }
+  },
+  "class_corr": {
+   "DINOv2": 0.7628992561917911,
+   "DINOv3": 0.7226410174222608,
+   "SigLIP2": 0.5939167507168432
+  },
+  "by_decile": {
+   "encoder": [
+    0.72,
+    0.92,
+    0.99,
+    0.99,
+    0.99,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "qwen3vl_8b": [
+    0.57,
+    0.73,
+    0.79,
+    0.9,
+    0.95,
+    0.98,
+    0.96,
+    0.97,
+    0.95,
+    0.97
+   ],
+   "gemini25_flash_t0": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "gemini25_flash_t16k": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  }
+ }
+}

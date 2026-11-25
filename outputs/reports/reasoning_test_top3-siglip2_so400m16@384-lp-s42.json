@@ -1,0 +1,246 @@
+{
+ "stage0": "siglip2_so400m16@384-lp-s42",
+ "configs": [
+  "gemini25_flash_t0",
+  "gemini25_flash_t0:+classaware-siglip2_so400m16@384",
+  "gemini25_flash_t0:+classaware-siglip2_so400m16@384+anon",
+  "gemini25_flash_t0:+classaware-siglip2_so400m16@384+poc"
+ ],
+ "split": "test",
+ "datasets": {
+  "stanford_cars": {
+   "n": 400,
+   "encoder_accuracy": 0.9175,
+   "configs": {
+    "gemini25_flash_t0": {
+     "accuracy": 0.86,
+     "fixes": 8,
+     "breaks": 31,
+     "vs_base": {
+      "delta": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0
+     },
+     "invalid_rate": 0.0025,
+     "mean_output_tokens": 10.265,
+     "mean_latency_s": 1.1543112500000001,
+     "accuracy_by_confidence_tercile": [
+      0.7368421052631579,
+      0.8947368421052632,
+      0.9477611940298507
+     ]
+    },
+    "gemini25_flash_t0:+classaware-siglip2_so400m16@384": {
+     "accuracy": 0.8875,
+     "fixes": 11,
+     "breaks": 23,
+     "vs_base": {
+      "delta": 0.02749999999999997,
+      "ci_low": 0.0,
+      "ci_high": 0.057499999999999996
+     },
+     "invalid_rate": 0.005,
+     "mean_output_tokens": 10.2425,
+     "mean_latency_s": 0.8891737500000001,
+     "accuracy_by_confidence_tercile": [
+      0.8045112781954887,
+      0.8872180451127819,
+      0.9701492537313433
+     ]
+    },
+    "gemini25_flash_t0:+classaware-siglip2_so400m16@384+anon": {
+     "accuracy": 0.745,
+     "fixes": 12,
+     "breaks": 81,
+     "vs_base": {
+      "delta": -0.11499999999999999,
+      "ci_low": -0.16256250000000008,
+      "ci_high": -0.0675
+     },
+     "invalid_rate": 0.04,
+     "mean_output_tokens": 1.0,
+     "mean_latency_s": 0.9717065000000001,
+     "accuracy_by_confidence_tercile": [
+      0.6165413533834586,
+      0.6992481203007519,
+      0.917910447761194
+     ]
+    },
+    "gemini25_flash_t0:+classaware-siglip2_so400m16@384+poc": {
+     "accuracy": 0.8675,
+     "fixes": 4,
+     "breaks": 24,
+     "vs_base": {
+      "delta": 0.007500000000000062,
+      "ci_low": -0.029999999999999916,
+      "ci_high": 0.04499999999999993
+     },
+     "invalid_rate": 0.05,
+     "mean_output_tokens": 9.795,
+     "mean_latency_s": 0.9607107500000001,
+     "accuracy_by_confidence_tercile": [
+      0.7819548872180451,
+      0.8947368421052632,
+      0.9253731343283582
+     ]
+    }
+   }
+  },
+  "cub200": {
+   "n": 400,
+   "encoder_accuracy": 0.74,
+   "configs": {
+    "gemini25_flash_t0": {
+     "accuracy": 0.665,
+     "fixes": 36,
+     "breaks": 66,
+     "vs_base": {
+      "delta": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0
+     },
+     "invalid_rate": 0.005,
+     "mean_output_tokens": 3.3575,
+     "mean_latency_s": 1.0317355000000001,
+     "accuracy_by_confidence_tercile": [
+      0.5112781954887218,
+      0.6917293233082706,
+      0.7910447761194029
+     ]
+    },
+    "gemini25_flash_t0:+classaware-siglip2_so400m16@384": {
+     "accuracy": 0.6725,
+     "fixes": 32,
+     "breaks": 59,
+     "vs_base": {
+      "delta": 0.007499999999999951,
+      "ci_low": -0.03500000000000003,
+      "ci_high": 0.05499999999999994
+     },
+     "invalid_rate": 0.0025,
+     "mean_output_tokens": 3.395,
+     "mean_latency_s": 0.8180689999999999,
+     "accuracy_by_confidence_tercile": [
+      0.5112781954887218,
+      0.6917293233082706,
+      0.8134328358208955
+     ]
+    },
+    "gemini25_flash_t0:+classaware-siglip2_so400m16@384+anon": {
+     "accuracy": 0.5775,
+     "fixes": 30,
+     "breaks": 95,
+     "vs_base": {
+      "delta": -0.08750000000000002,
+      "ci_low": -0.14,
+      "ci_high": -0.02749999999999997
+     },
+     "invalid_rate": 0.0425,
+     "mean_output_tokens": 2.275,
+     "mean_latency_s": 0.88511925,
+     "accuracy_by_confidence_tercile": [
+      0.42857142857142855,
+      0.6090225563909775,
+      0.6940298507462687
+     ]
+    },
+    "gemini25_flash_t0:+classaware-siglip2_so400m16@384+poc": {
+     "accuracy": 0.7475,
+     "fixes": 15,
+     "breaks": 12,
+     "vs_base": {
+      "delta": 0.08250000000000002,
+      "ci_low": 0.04249999999999998,
+      "ci_high": 0.12750000000000006
+     },
+     "invalid_rate": 0.0,
+     "mean_output_tokens": 3.975,
+     "mean_latency_s": 0.897985,
+     "accuracy_by_confidence_tercile": [
+      0.5939849624060151,
+      0.7293233082706767,
+      0.917910447761194
+     ]
+    }
+   }
+  },
+  "fgvc_aircraft": {
+   "n": 400,
+   "encoder_accuracy": 0.685,
+   "configs": {
+    "gemini25_flash_t0": {
+     "accuracy": 0.6775,
+     "fixes": 61,
+     "breaks": 64,
+     "vs_base": {
+      "delta": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0
+     },
+     "invalid_rate": 0.0,
+     "mean_output_tokens": 6.175,
+     "mean_latency_s": 1.2143865,
+     "accuracy_by_confidence_tercile": [
+      0.5639097744360902,
+      0.7518796992481203,
+      0.7164179104477612
+     ]
+    },
+    "gemini25_flash_t0:+classaware-siglip2_so400m16@384": {
+     "accuracy": 0.645,
+     "fixes": 61,
+     "breaks": 77,
+     "vs_base": {
+      "delta": -0.03249999999999997,
+      "ci_low": -0.07999999999999996,
+      "ci_high": 0.012499999999999956
+     },
+     "invalid_rate": 0.0,
+     "mean_output_tokens": 6.16,
+     "mean_latency_s": 0.930835,
+     "accuracy_by_confidence_tercile": [
+      0.5488721804511278,
+      0.6541353383458647,
+      0.7313432835820896
+     ]
+    },
+    "gemini25_flash_t0:+classaware-siglip2_so400m16@384+anon": {
+     "accuracy": 0.445,
+     "fixes": 41,
+     "breaks": 137,
+     "vs_base": {
+      "delta": -0.23249999999999998,
+      "ci_low": -0.295,
+      "ci_high": -0.17493750000000005
+     },
+     "invalid_rate": 0.0975,
+     "mean_output_tokens": 6.3575,
+     "mean_latency_s": 0.9833145000000001,
+     "accuracy_by_confidence_tercile": [
+      0.3157894736842105,
+      0.48120300751879697,
+      0.5373134328358209
+     ]
+    },
+    "gemini25_flash_t0:+classaware-siglip2_so400m16@384+poc": {
+     "accuracy": 0.73,
+     "fixes": 28,
+     "breaks": 10,
+     "vs_base": {
+      "delta": 0.05249999999999999,
+      "ci_low": 0.0,
+      "ci_high": 0.09506250000000002
+     },
+     "invalid_rate": 0.0025,
+     "mean_output_tokens": 6.115,
+     "mean_latency_s": 0.9756589999999999,
+     "accuracy_by_confidence_tercile": [
+      0.5112781954887218,
+      0.8421052631578947,
+      0.835820895522388
+     ]
+    }
+   }
+  }
+ }
+}
