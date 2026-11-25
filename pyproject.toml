@@ -20,9 +20,13 @@ dependencies = [
     "numpy>=1.26",
     "scikit-learn>=1.4",
     "tqdm>=4.66",
+    "matplotlib>=3.8",
+    "scipy>=1.11",
 ]
 
 [project.optional-dependencies]
+# Downloading FineGrainOCR (scripts/fetch_finegrainocr.py).
+data = ["remotezip>=0.12", "stream-unzip>=0.0.90", "requests>=2.31"]
 dev = ["pytest>=8.0", "ruff>=0.6"]
 # Optional: 4-bit loading of the supplementary VLMs.
 repro = ["bitsandbytes>=0.43"]

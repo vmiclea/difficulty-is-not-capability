@@ -61,6 +61,21 @@ official D³ release into `$VFMVLM_D3_ROOT` (default `./dataset/d3`); the recogn
 (`GOOGLE_CLOUD_PROJECT`). Closed-model versions change over time, so re-running them will not reproduce the cached
 answers exactly; the model identifiers and query dates are given in the article.
 
+### What has been verified
+
+In a fresh virtual environment installed only from this repository (`pip install -e .`):
+
+- **Level 1**, offline: all 16 result tables in `outputs/results/` are regenerated identically.
+- **Level 2**, with the public benchmarks downloaded into an empty cache (plus the D³ annotations and the
+  recognition datasets supplied through the environment variables above): the results of all other tasks
+  (`cells.csv`, 780 rows), the planner baselines and the price-sensitivity analysis are regenerated identically, and
+  `make_figures.py` reproduces the article's accuracy–cost frontier and correction/breakage figures pixel for pixel.
+
+Some article figures are designed versions of script output (the four-axes overview, the results map, the deferral
+curves and the confidence/headroom figure): `make_figures.py` regenerates their data versions from the same results.
+The case-gallery figures (`make_casebook.py`) additionally need the benchmark images and recompute a few
+segmentation masks with Grounding DINO and SAM 2.1.
+
 ## Statistical protocol (summary)
 
 Paired comparisons on identical items; 95% paired bootstrap intervals (5,000 resamples) clustered by image where an
