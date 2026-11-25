@@ -28,6 +28,14 @@ Benchmark images and annotations are **not** included (see `LICENSE-DATA.md`).
 
 ## Reproducing the results
 
+Two kinds of reproducibility are distinguished:
+
+- **Result reproducibility** — regenerating every published number from the released cached outputs. This is
+  fully supported and tested: a clean environment installed from this repository regenerates the result tables
+  identically (Level 1 below; Level 2 additionally needs the public benchmarks).
+- **Experimental reproducibility** — re-running inference with the original models. Possible for the open models
+  (Level 3), but not guaranteed for the commercial ones (Gemini), whose endpoints and versions change over time.
+
 ```bash
 python -m venv .venv && source .venv/bin/activate
 pip install -e ".[dev]"

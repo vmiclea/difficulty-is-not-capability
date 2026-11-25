@@ -8,8 +8,9 @@ tables produced in this study — are released under the
 
 **Not included, and not covered by these licences:** the benchmark images and annotations. They remain under the
 terms set by their providers (CUB-200-2011, Stanford Cars, FGVC Aircraft, Oxford-IIIT Pets, FineGrainOCR, CV-Bench,
-NYU Depth v2, ReasonSeg, D³, GroundingME, POPE). The released files refer to their items by identifier only; a
-handful of short text fields (benchmark queries, model answers that quote them) are kept where needed to interpret
-the outputs. Obtain the benchmarks from their official sources before re-running any model.
+NYU Depth v2, ReasonSeg, D³, GroundingME, POPE). The released files refer to benchmark items by identifier and
+class label only; they contain no benchmark images, queries or annotations. Text fields are model outputs (answers,
+rewritten noun phrases) and the study's own prompts, including the fresh geometry questions written for NYU Depth v2
+images. Obtain the benchmarks from their official sources before re-running any model.
 
 Outputs of closed models (Gemini) were produced through Vertex AI and are shared for research reproducibility.
