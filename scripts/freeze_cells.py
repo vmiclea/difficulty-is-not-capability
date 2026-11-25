@@ -145,6 +145,35 @@ def _group_folds(keys, rng) -> np.ndarray:
     return (rng.random(len(uniq)) < 0.5)[inv]
 
 
+def _learned(family, bench, feats, base, alt, alt_name, ref_name, groups, weights=None, seed=0) -> list[dict]:
+    """Learned deferral as for recognition (learned_deferral.py): a gradient-boosted regressor predicts the per-item
+    benefit of the VLM over the specialist (weighted by the metric weights) from the specialist's outputs and the
+    cheap second opinion; 5-fold cross-fitting with folds drawn by image; items with a positive predicted benefit
+    are routed (abstaining router, data-driven call rate). Compared with the specialist and with confidence deferral
+    at the same call rate (`feats[:, 0]` is the confidence: lower = less confident)."""
+    from sklearn.ensemble import HistGradientBoostingRegressor
+    w = np.ones(len(base)) if weights is None else weights
+    benefit = (alt - base) * w
+    uniq, inv = np.unique(np.asarray(groups), return_inverse=True)
+    fold = np.random.default_rng(seed).permutation(len(uniq))[inv] % 5
+    pred = np.zeros(len(base))
+    for f in range(5):
+        tr, te = fold != f, fold == f
+        model = HistGradientBoostingRegressor(max_iter=200, learning_rate=0.05, max_leaf_nodes=15, random_state=0)
+        model.fit(feats[tr], benefit[tr])
+        pred[te] = model.predict(feats[te])
+    routed = pred > 0
+    learned = np.where(routed, alt, base)
+    conf_routed = np.zeros(len(base), bool)
+    conf_routed[np.argsort(feats[:, 0], kind="stable")[: routed.sum()]] = True
+    conf_ok = np.where(conf_routed, alt, base)
+    note = f"learned router (abstaining), VLM calls {100 * routed.mean():.1f}%"
+    return [_row(family, bench, "eval", f"learned[{alt_name}]", "metric", learned, ref_name, base, groups,
+                 weights=weights, note=note),
+            _row(family, bench, "eval", f"learned[{alt_name}] vs confidence@same-rate", "metric", learned,
+                 f"route[{alt_name}]@same-rate", conf_ok, groups, weights=weights, note=note)]
+
+
 def _crossfit(conf, base, alt, w, budgets, groups=None, repeats=20, seed=0):
     """Out-of-fold gain per item: the budget is chosen on one half and applied to the other, swapped, averaged over
     `repeats` random splits. Halves are drawn by group (image) when groups are given, so that no image contributes to
@@ -340,6 +369,8 @@ def _pope(models) -> list[dict]:
         grid = np.unique(np.concatenate([thresholds, np.quantile(cal, np.linspace(0, 1, 101))]))
         thr = max(grid, key=lambda t: ((cal >= t) == yc).mean())
         cheap[kind] = np.array([float((spec[i][kind] >= thr) == label[i]) for i in ev])
+        if kind == "gdino":
+            thr_g = thr
     y = np.array([label[i] for i in ev])
     img = np.array([image_of[i] for i in ev])
     ref = max(cheap, key=lambda k: cheap[k].mean())
@@ -377,6 +408,9 @@ def _pope(models) -> list[dict]:
                         cheap[ref][m], groups=img[m], usd=_usd(models, k, list(rows.values())), note=note))
         if m.all() and ref == "siglip":
             out += _routing("pope", "POPE-adv", "eval", conf_pope, cheap[ref], ok, k, ref, img)
+            g_ev = np.array([spec[i]["gdino"] for i in ev])
+            feats = np.column_stack([conf_pope, np.log(s_ev), g_ev, ze, (s_ev >= thr_s) == (g_ev >= thr_g)])
+            out += [dict(r, metric="accuracy") for r in _learned("pope", "POPE-adv", feats, cheap[ref], ok, k, ref, img)]
     # thinking contrasts on common items
     for a, b in (("gemini25_flash_t4k", "gemini25_flash_t0"), ("qwen3vl_8b_thinking", "qwen3vl_8b")):
         common = [i for i in ev if i in vlm.get(a, {}) and i in vlm.get(b, {})]
@@ -411,6 +445,15 @@ def _d3(models, family: str = "d3", bench: str = "D3", q: dict | None = None, ce
     ref = max(cheap, key=lambda k: balanced(cheap[k], present))
     weights_all = np.where(present, 0.5 / present.sum(), 0.5 / (~present).sum()) * len(present)
     out = []
+
+    def _top(x, field, key):
+        return max([r[key] for r in det[x["qid"]][field]], default=1e-30)
+
+    # learned-router features: confidence first (filled below), then both cheap models' scores and their agreement
+    d3_raw = np.array([[np.log(max(_top(x, "raw", "sg"), 1e-30)), _top(x, "raw", "gd"),
+                        sum(r["gd"] >= tuned["gdino"] for r in det[x["qid"]]["raw"]),
+                        sum(r["sg"] >= tuned["siglip"] for r in det[x["qid"]]["raw"])] for x in ev])
+    agree = ((d3_raw[:, 2] > 0) == (d3_raw[:, 3] > 0)).astype(float)   # the two specialists' presence decisions
     for k, s in cheap.items():
         out.append(_row(family, bench, "eval", k, "balanced", s, None if k == ref else ref,
                         None if k == ref else cheap[ref], image, weights=weights_all, note=f"threshold {tuned[k]}"))
@@ -437,9 +480,12 @@ def _d3(models, family: str = "d3", bench: str = "D3", q: dict | None = None, ce
             field = "textnp" if ref == "textnp" else "raw"
             top = np.array([max([r[key] for r in det[x["qid"]][field]], default=1e-30) for x in ev])
             conf = np.abs(np.log(np.maximum(top, 1e-30)) - np.log(max(tuned[ref], 1e-30)))
+            d3_feats = np.column_stack([conf, d3_raw, agree])
             out += _routing(family, bench, "eval", conf, cheap[ref], s, k, ref, image, weights_all)
             out += _routing(family, bench, "eval", conf, cheap[ref], s, k, ref, image, weights_all,
                             budgets=FULL, tag="route-full")
+            out += [dict(r, metric="balanced") for r in _learned(family, bench, d3_feats, cheap[ref], s, k, ref, image,
+                                                                 weights_all)]
         if m.all() and all(x["qid"] in rows for x in calib):
             # role split: the cheap specialist decides presence (gate threshold tuned on calibration), the VLM
             # localises — as in d3_gate.py

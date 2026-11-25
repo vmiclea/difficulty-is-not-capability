@@ -88,7 +88,9 @@ def main() -> None:
             print(f"{head:<8} {name:<14} done", flush=True)
     _write(rows)
     _pooled()
-    _pooled(heads=("ce", "arcface"), tag="_shared")   # heads every VLM was run on: like-for-like across VLMs
+    _pooled(heads=("ce", "arcface"), tag="_shared")
+    for name in DATASETS:   # per dataset (Figure 2): the same pooled contrasts, one dataset at a time
+        _pooled(heads=("ce", "arcface"), tag=f"_shared_{name}", datasets=(name,))   # heads every VLM was run on: like-for-like across VLMs
     _framing_did()
     _kappa_beta()
 
@@ -180,7 +182,7 @@ FRAMING = (("plain_rank", "plain_rand"), ("expert_rank", "expert_rand"), ("exper
            ("expert_rank", "plain_rank"), ("expert_rank", "plain_rand"))
 
 
-def _pooled(heads=HEADS, tag="") -> None:
+def _pooled(heads=HEADS, tag="", datasets=DATASETS) -> None:
     """Pooled contrasts of VLM accuracy on the deferred images over heads × datasets, bootstrap clustered by image
     (the same images recur across heads, so item-level CIs would be optimistic)."""
     out = []
@@ -188,7 +190,7 @@ def _pooled(heads=HEADS, tag="") -> None:
         correct = {}   # (head, dataset, variant) -> {image id: correct}
         for head in heads:
             stage0 = f"siglip2_so400m16@384-{head}-s42"
-            for name in DATASETS:
+            for name in datasets:
                 s0 = load_arrays(stage0_path(stage0, name, "test"))
                 idx = stratified_subset(s0["labels"].tolist(), 1000, 42)
                 probs = s0["probs"][idx]

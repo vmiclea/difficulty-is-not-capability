@@ -500,6 +500,8 @@ pope,POPE-adv,eval,route[qwen3vl_8b]@30%,routed,1000,0.837,siglip,0.069,0.0499,0
 pope,POPE-adv,eval,route[qwen3vl_8b]@40%,routed,1000,0.854,siglip,0.086,0.0651,0.1071,,,,
 pope,POPE-adv,eval,route[qwen3vl_8b]@holdout,routed,511,0.8669,siglip,0.0861,0.0584,0.1153,,,,budget 40% chosen on the development half; reported on the held-out half
 pope,POPE-adv,eval,route[qwen3vl_8b]@cross-fit,routed,1000,0.854,siglip,0.086,0.0651,0.1071,0.0645,0.1059,,budget mode 40% (100% of folds)
+pope,POPE-adv,eval,learned[qwen3vl_8b],accuracy,1000,0.853,siglip,0.085,0.0607,0.1097,,,,"learned router (abstaining), VLM calls 56.1%"
+pope,POPE-adv,eval,learned[qwen3vl_8b] vs confidence@same-rate,accuracy,1000,0.853,route[qwen3vl_8b]@same-rate,-0.009,-0.0256,0.0076,,,,"learned router (abstaining), VLM calls 56.1%"
 pope,POPE-adv,eval,gemini25_flash_t0,accuracy,1000,0.877,siglip,0.109,0.0806,0.1373,,,0.4639,"yes-recall 83.9, no-recall 91.8"
 pope,POPE-adv,eval,route[gemini25_flash_t0]@10%,routed,1000,0.804,siglip,0.036,0.023,0.0497,,,,
 pope,POPE-adv,eval,route[gemini25_flash_t0]@20%,routed,1000,0.82,siglip,0.052,0.0354,0.069,,,,
@@ -507,6 +509,8 @@ pope,POPE-adv,eval,route[gemini25_flash_t0]@30%,routed,1000,0.831,siglip,0.063,0
 pope,POPE-adv,eval,route[gemini25_flash_t0]@40%,routed,1000,0.851,siglip,0.083,0.063,0.1031,,,,
 pope,POPE-adv,eval,route[gemini25_flash_t0]@holdout,routed,511,0.8532,siglip,0.0724,0.046,0.1012,,,,budget 40% chosen on the development half; reported on the held-out half
 pope,POPE-adv,eval,route[gemini25_flash_t0]@cross-fit,routed,1000,0.851,siglip,0.083,0.063,0.1031,0.0604,0.101,,budget mode 40% (100% of folds)
+pope,POPE-adv,eval,learned[gemini25_flash_t0],accuracy,1000,0.853,siglip,0.085,0.0584,0.1109,,,,"learned router (abstaining), VLM calls 63.2%"
+pope,POPE-adv,eval,learned[gemini25_flash_t0] vs confidence@same-rate,accuracy,1000,0.853,route[gemini25_flash_t0]@same-rate,-0.008,-0.0253,0.0091,,,,"learned router (abstaining), VLM calls 63.2%"
 pope,POPE-adv,first 100,qwen3vl_8b_thinking,accuracy,100,0.86,siglip,0.11,0.0196,0.2019,,,,"yes-recall 79.6, no-recall 93.5"
 pope,POPE-adv,eval,gemini25_flash_t4k,accuracy,1000,0.866,siglip,0.098,0.069,0.1281,,,1.3692,"yes-recall 82.1, no-recall 91.3"
 pope,POPE-adv,eval,route[gemini25_flash_t4k]@10%,routed,1000,0.803,siglip,0.035,0.0222,0.0486,,,,
@@ -515,6 +519,8 @@ pope,POPE-adv,eval,route[gemini25_flash_t4k]@30%,routed,1000,0.827,siglip,0.059,
 pope,POPE-adv,eval,route[gemini25_flash_t4k]@40%,routed,1000,0.844,siglip,0.076,0.0558,0.0968,,,,
 pope,POPE-adv,eval,route[gemini25_flash_t4k]@holdout,routed,511,0.8532,siglip,0.0724,0.0452,0.1012,,,,budget 40% chosen on the development half; reported on the held-out half
 pope,POPE-adv,eval,route[gemini25_flash_t4k]@cross-fit,routed,1000,0.844,siglip,0.076,0.0558,0.0968,0.0501,0.0948,,budget mode 40% (100% of folds)
+pope,POPE-adv,eval,learned[gemini25_flash_t4k],accuracy,1000,0.844,siglip,0.076,0.0519,0.1009,,,,"learned router (abstaining), VLM calls 58.9%"
+pope,POPE-adv,eval,learned[gemini25_flash_t4k] vs confidence@same-rate,accuracy,1000,0.844,route[gemini25_flash_t4k]@same-rate,-0.014,-0.0316,0.0041,,,,"learned router (abstaining), VLM calls 58.9%"
 pope,POPE-adv,common 1000,gemini25_flash_t4k (thinking),accuracy,1000,0.866,gemini25_flash_t0,-0.011,-0.0252,0.003,,,,thinking contrast
 pope,POPE-adv,common 100,qwen3vl_8b_thinking (thinking),accuracy,100,0.86,qwen3vl_8b,0.01,-0.0306,0.0566,,,,thinking contrast
 d3,D3,eval,gdino,balanced,955,0.4888,siglip,-0.0636,-0.1022,-0.0271,,,,threshold 0.65
@@ -552,6 +558,8 @@ d3,D3,eval,route-full[gemini25_flash_t16k]@100%,routed,955,0.7383,siglip,0.186,0
 d3,D3,eval,random[gemini25_flash_t16k]@100%,routed,955,0.7383,siglip,0.186,0.1378,0.2332,,,,
 d3,D3,eval,route-full[gemini25_flash_t16k]@holdout,routed,477,0.7485,siglip,0.2078,0.1459,0.2718,,,,budget 70% chosen on the development half; reported on the held-out half
 d3,D3,eval,route-full[gemini25_flash_t16k]@cross-fit,routed,955,0.744,siglip,0.1916,0.1483,0.235,0.1441,0.2359,,budget mode 70% (65% of folds)
+d3,D3,eval,learned[gemini25_flash_t16k],balanced,955,0.7163,siglip,0.1639,0.1239,0.204,,,,"learned router (abstaining), VLM calls 63.9%"
+d3,D3,eval,learned[gemini25_flash_t16k] vs confidence@same-rate,balanced,955,0.7163,route[gemini25_flash_t16k]@same-rate,-0.034,-0.0534,-0.0155,,,,"learned router (abstaining), VLM calls 63.9%"
 d3,D3,eval,split[siglip presence + gemini25_flash_t16k boxes],balanced,955,0.7094,gemini25_flash_t16k,-0.0289,-0.0594,0.0004,,,,role decomposition vs the same VLM; gate 0.1
 d3,D3,eval,split[siglip presence + gemini25_flash_t16k boxes] vs specialist,balanced,955,0.7094,siglip,0.157,0.1234,0.1911,,,,role decomposition vs the best cheap specialist; gate 0.1
 d3,D3,eval,route[gemini25_flash_t16k]@40% vs split,balanced,955,0.7217,split[gemini25_flash_t16k],0.0123,-0.0018,0.0271,,,,"VLM calls: deferral 40%, split 39% (VLM boxes used where the gate says present)"
@@ -584,6 +592,8 @@ d3,D3,eval,route-full[gemini25_flash_t0]@100%,routed,955,0.5911,siglip,0.0388,-0
 d3,D3,eval,random[gemini25_flash_t0]@100%,routed,955,0.5911,siglip,0.0388,-0.0121,0.0921,,,,
 d3,D3,eval,route-full[gemini25_flash_t0]@holdout,routed,477,0.6702,siglip,0.1295,0.0795,0.1836,,,,budget 40% chosen on the development half; reported on the held-out half
 d3,D3,eval,route-full[gemini25_flash_t0]@cross-fit,routed,955,0.6848,siglip,0.1324,0.0979,0.1683,0.09,0.1629,,budget mode 40% (90% of folds)
+d3,D3,eval,learned[gemini25_flash_t0],balanced,955,0.6554,siglip,0.103,0.0662,0.1425,,,,"learned router (abstaining), VLM calls 45.3%"
+d3,D3,eval,learned[gemini25_flash_t0] vs confidence@same-rate,balanced,955,0.6554,route[gemini25_flash_t0]@same-rate,-0.0314,-0.0555,-0.0072,,,,"learned router (abstaining), VLM calls 45.3%"
 d3,D3,eval,split[siglip presence + gemini25_flash_t0 boxes],balanced,955,0.6463,gemini25_flash_t0,0.0552,0.0105,0.0971,,,,role decomposition vs the same VLM; gate 0.25
 d3,D3,eval,split[siglip presence + gemini25_flash_t0 boxes] vs specialist,balanced,955,0.6463,siglip,0.0939,0.0711,0.1181,,,,role decomposition vs the best cheap specialist; gate 0.25
 d3,D3,eval,route[gemini25_flash_t0]@40% vs split,balanced,955,0.6879,split[gemini25_flash_t0],0.0416,0.0171,0.0675,,,,"VLM calls: deferral 40%, split 29% (VLM boxes used where the gate says present)"
@@ -618,6 +628,8 @@ d3,D3,eval,route-full[gemini25_flash_t4k]@100%,routed,955,0.7256,siglip,0.1732,0
 d3,D3,eval,random[gemini25_flash_t4k]@100%,routed,955,0.7256,siglip,0.1732,0.1295,0.22,,,,
 d3,D3,eval,route-full[gemini25_flash_t4k]@holdout,routed,477,0.7305,siglip,0.1898,0.1318,0.2489,,,,budget 70% chosen on the development half; reported on the held-out half
 d3,D3,eval,route-full[gemini25_flash_t4k]@cross-fit,routed,955,0.7267,siglip,0.1744,0.1356,0.2149,0.1344,0.2185,,budget mode 70% (38% of folds)
+d3,D3,eval,learned[gemini25_flash_t4k],balanced,955,0.7061,siglip,0.1537,0.1178,0.1918,,,,"learned router (abstaining), VLM calls 62.5%"
+d3,D3,eval,learned[gemini25_flash_t4k] vs confidence@same-rate,balanced,955,0.7061,route[gemini25_flash_t4k]@same-rate,-0.0294,-0.0471,-0.0121,,,,"learned router (abstaining), VLM calls 62.5%"
 d3,D3,eval,split[siglip presence + gemini25_flash_t4k boxes],balanced,955,0.7006,gemini25_flash_t4k,-0.025,-0.0559,0.0041,,,,role decomposition vs the same VLM; gate 0.1
 d3,D3,eval,split[siglip presence + gemini25_flash_t4k boxes] vs specialist,balanced,955,0.7006,siglip,0.1482,0.1179,0.1802,,,,role decomposition vs the best cheap specialist; gate 0.1
 d3,D3,eval,route[gemini25_flash_t4k]@40% vs split,balanced,955,0.71,split[gemini25_flash_t4k],0.0094,-0.0046,0.024,,,,"VLM calls: deferral 40%, split 39% (VLM boxes used where the gate says present)"
@@ -651,6 +663,8 @@ d3,D3,eval,route-full[gemini25_flash_t1k]@100%,routed,955,0.7528,siglip,0.2004,0
 d3,D3,eval,random[gemini25_flash_t1k]@100%,routed,955,0.7528,siglip,0.2004,0.1533,0.2481,,,,
 d3,D3,eval,route-full[gemini25_flash_t1k]@holdout,routed,477,0.761,siglip,0.2202,0.1617,0.2787,,,,budget 70% chosen on the development half; reported on the held-out half
 d3,D3,eval,route-full[gemini25_flash_t1k]@cross-fit,routed,955,0.7581,siglip,0.2058,0.1627,0.2489,0.1579,0.2478,,budget mode 80% (48% of folds)
+d3,D3,eval,learned[gemini25_flash_t1k],balanced,955,0.7334,siglip,0.181,0.1431,0.2196,,,,"learned router (abstaining), VLM calls 68.2%"
+d3,D3,eval,learned[gemini25_flash_t1k] vs confidence@same-rate,balanced,955,0.7334,route[gemini25_flash_t1k]@same-rate,-0.0285,-0.0457,-0.0118,,,,"learned router (abstaining), VLM calls 68.2%"
 d3,D3,eval,split[siglip presence + gemini25_flash_t1k boxes],balanced,955,0.7135,gemini25_flash_t1k,-0.0394,-0.0715,-0.0069,,,,role decomposition vs the same VLM; gate 0.1
 d3,D3,eval,split[siglip presence + gemini25_flash_t1k boxes] vs specialist,balanced,955,0.7135,siglip,0.1611,0.1314,0.1914,,,,role decomposition vs the best cheap specialist; gate 0.1
 d3,D3,eval,route[gemini25_flash_t1k]@40% vs split,balanced,955,0.7281,split[gemini25_flash_t1k],0.0147,-0.001,0.0309,,,,"VLM calls: deferral 40%, split 39% (VLM boxes used where the gate says present)"
@@ -683,6 +697,8 @@ d3,D3,eval,route-full[qwen3vl_8b]@100%,routed,955,0.6158,siglip,0.0634,0.0088,0.
 d3,D3,eval,random[qwen3vl_8b]@100%,routed,955,0.6158,siglip,0.0634,0.0088,0.1181,,,,
 d3,D3,eval,route-full[qwen3vl_8b]@holdout,routed,477,0.6888,siglip,0.1481,0.098,0.2029,,,,budget 40% chosen on the development half; reported on the held-out half
 d3,D3,eval,route-full[qwen3vl_8b]@cross-fit,routed,955,0.6973,siglip,0.1449,0.1085,0.1835,0.1011,0.1815,,budget mode 40% (50% of folds)
+d3,D3,eval,learned[qwen3vl_8b],balanced,955,0.6757,siglip,0.1233,0.0832,0.1641,,,,"learned router (abstaining), VLM calls 48.4%"
+d3,D3,eval,learned[qwen3vl_8b] vs confidence@same-rate,balanced,955,0.6757,route[qwen3vl_8b]@same-rate,-0.0244,-0.0486,0.0003,,,,"learned router (abstaining), VLM calls 48.4%"
 d3,D3,eval,split[siglip presence + qwen3vl_8b boxes],balanced,955,0.6887,qwen3vl_8b,0.0729,0.0344,0.1107,,,,role decomposition vs the same VLM; gate 0.1
 d3,D3,eval,split[siglip presence + qwen3vl_8b boxes] vs specialist,balanced,955,0.6887,siglip,0.1364,0.1031,0.1712,,,,role decomposition vs the best cheap specialist; gate 0.1
 d3,D3,eval,route[qwen3vl_8b]@40% vs split,balanced,955,0.7009,split[qwen3vl_8b],0.0121,-0.0036,0.0286,,,,"VLM calls: deferral 40%, split 39% (VLM boxes used where the gate says present)"
@@ -730,6 +746,8 @@ gme,GroundingME,eval,route-full[gemini25_flash_t0]@100%,routed,805,0.1376,gdino,
 gme,GroundingME,eval,random[gemini25_flash_t0]@100%,routed,805,0.1376,gdino,-0.3419,-0.4139,-0.2714,,,,
 gme,GroundingME,eval,route-full[gemini25_flash_t0]@holdout,routed,403,0.4906,gdino,0.0,0.0,0.0,,,,budget 0% chosen on the development half; reported on the held-out half
 gme,GroundingME,eval,route-full[gemini25_flash_t0]@cross-fit,routed,805,0.4795,gdino,0.0,0.0,0.0,-0.0096,0.0,,budget mode 0% (100% of folds)
+gme,GroundingME,eval,learned[gemini25_flash_t0],balanced,805,0.4452,gdino,-0.0343,-0.0652,-0.006,,,,"learned router (abstaining), VLM calls 29.1%"
+gme,GroundingME,eval,learned[gemini25_flash_t0] vs confidence@same-rate,balanced,805,0.4452,route[gemini25_flash_t0]@same-rate,0.1006,0.0526,0.1488,,,,"learned router (abstaining), VLM calls 29.1%"
 gme,GroundingME,eval,split[siglip presence + gemini25_flash_t0 boxes],balanced,805,0.2675,gemini25_flash_t0,0.1299,0.0806,0.179,,,,role decomposition vs the same VLM; gate 0.95
 gme,GroundingME,eval,split[siglip presence + gemini25_flash_t0 boxes] vs specialist,balanced,805,0.2675,gdino,-0.212,-0.2696,-0.1562,,,,role decomposition vs the best cheap specialist; gate 0.95
 gme,GroundingME,eval,route[gemini25_flash_t0]@40% vs split,balanced,805,0.2867,split[gemini25_flash_t0],0.0192,-0.0334,0.073,,,,"VLM calls: deferral 40%, split 45% (VLM boxes used where the gate says present)"
@@ -763,6 +781,8 @@ gme,GroundingME,eval,route-full[gemini25_flash_t1k]@100%,routed,805,0.2392,gdino
 gme,GroundingME,eval,random[gemini25_flash_t1k]@100%,routed,805,0.2392,gdino,-0.2404,-0.3059,-0.1769,,,,
 gme,GroundingME,eval,route-full[gemini25_flash_t1k]@holdout,routed,403,0.4906,gdino,0.0,0.0,0.0,,,,budget 0% chosen on the development half; reported on the held-out half
 gme,GroundingME,eval,route-full[gemini25_flash_t1k]@cross-fit,routed,805,0.4795,gdino,0.0,0.0,0.0,-0.0168,0.0,,budget mode 0% (100% of folds)
+gme,GroundingME,eval,learned[gemini25_flash_t1k],balanced,805,0.4391,gdino,-0.0404,-0.073,-0.0114,,,,"learned router (abstaining), VLM calls 33.9%"
+gme,GroundingME,eval,learned[gemini25_flash_t1k] vs confidence@same-rate,balanced,805,0.4391,route[gemini25_flash_t1k]@same-rate,0.0715,0.0233,0.1201,,,,"learned router (abstaining), VLM calls 33.9%"
 gme,GroundingME,eval,split[siglip presence + gemini25_flash_t1k boxes],balanced,805,0.3418,gemini25_flash_t1k,0.1026,0.0583,0.1475,,,,role decomposition vs the same VLM; gate 0.95
 gme,GroundingME,eval,split[siglip presence + gemini25_flash_t1k boxes] vs specialist,balanced,805,0.3418,gdino,-0.1377,-0.187,-0.0892,,,,role decomposition vs the best cheap specialist; gate 0.95
 gme,GroundingME,eval,route[gemini25_flash_t1k]@40% vs split,balanced,805,0.3402,split[gemini25_flash_t1k],-0.0017,-0.0485,0.0444,,,,"VLM calls: deferral 40%, split 45% (VLM boxes used where the gate says present)"
@@ -795,6 +815,8 @@ gme,GroundingME,eval,route-full[qwen3vl_8b]@100%,routed,805,0.1632,gdino,-0.3163
 gme,GroundingME,eval,random[qwen3vl_8b]@100%,routed,805,0.1632,gdino,-0.3163,-0.3906,-0.2447,,,,
 gme,GroundingME,eval,route-full[qwen3vl_8b]@holdout,routed,403,0.4906,gdino,0.0,0.0,0.0,,,,budget 0% chosen on the development half; reported on the held-out half
 gme,GroundingME,eval,route-full[qwen3vl_8b]@cross-fit,routed,805,0.4795,gdino,0.0,0.0,0.0,-0.0113,0.0,,budget mode 0% (100% of folds)
+gme,GroundingME,eval,learned[qwen3vl_8b],balanced,805,0.4431,gdino,-0.0365,-0.0718,-0.0038,,,,"learned router (abstaining), VLM calls 31.7%"
+gme,GroundingME,eval,learned[qwen3vl_8b] vs confidence@same-rate,balanced,805,0.4431,route[qwen3vl_8b]@same-rate,0.1114,0.0599,0.1645,,,,"learned router (abstaining), VLM calls 31.7%"
 gme,GroundingME,eval,split[siglip presence + qwen3vl_8b boxes],balanced,805,0.2873,qwen3vl_8b,0.124,0.0758,0.1742,,,,role decomposition vs the same VLM; gate 0.95
 gme,GroundingME,eval,split[siglip presence + qwen3vl_8b boxes] vs specialist,balanced,805,0.2873,gdino,-0.1923,-0.251,-0.1344,,,,role decomposition vs the best cheap specialist; gate 0.95
 gme,GroundingME,eval,route[qwen3vl_8b]@40% vs split,balanced,805,0.2934,split[qwen3vl_8b],0.0062,-0.0484,0.0605,,,,"VLM calls: deferral 40%, split 45% (VLM boxes used where the gate says present)"
