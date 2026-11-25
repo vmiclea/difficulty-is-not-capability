@@ -458,6 +458,7 @@ depth,CV-Bench-3D,Depth,route[gemini25_flash_t0]@30%,routed,100,0.91,depthpro,-0
 depth,CV-Bench-3D,Depth,route[gemini25_flash_t0]@40%,routed,100,0.88,depthpro,-0.11,-0.17,-0.05,,,,
 depth,CV-Bench-3D,Depth,route[gemini25_flash_t0]@holdout,routed,50,1.0,depthpro,0.0,0.0,0.0,,,,budget 0% chosen on the development half; reported on the held-out half
 depth,CV-Bench-3D,Depth,route[gemini25_flash_t0]@cross-fit,routed,100,0.99,depthpro,0.0,0.0,0.0,0.0,0.0,,budget mode 0% (100% of folds)
+depth,CV-Bench-3D,Depth,cheap fusion[depthpro + dav2],accuracy,100,0.99,depthpro,0.0,0.0,0.0,,,,mean signed margin of the two depth models
 depth,CV-Bench-3D,Distance,gemini25_flash_t4k,accuracy,100,0.79,depthpro,-0.12,-0.2,-0.04,,,2.4454,
 depth,CV-Bench-3D,Distance,gemini25_flash_t0,accuracy,100,0.54,depthpro,-0.37,-0.48,-0.26,,,0.6704,
 depth,CV-Bench-3D,Distance,qwen3vl_8b,accuracy,100,0.92,depthpro,0.01,-0.04,0.06,,,,
@@ -489,12 +490,31 @@ depth,fresh-NYUv2,objects,depthpro,accuracy,200,0.98,,,,,,,,
 depth,fresh-NYUv2,objects,gemini25_flash_t0,accuracy,200,0.85,depthpro,-0.13,-0.18,-0.08,,,0.111,
 pope,POPE-adv,eval,siglip,accuracy,1000,0.768,,,,,,,,458 images
 pope,POPE-adv,eval,gdino,accuracy,1000,0.741,siglip,-0.027,-0.0585,0.0041,,,,458 images
+pope,POPE-adv,eval,cheap fusion[siglip + gdino],accuracy,1000,0.813,siglip,0.045,0.0229,0.0673,,,,z-scored scores averaged; threshold on calibration
 pope,POPE-adv,eval,trivial: always yes,accuracy,1000,0.515,siglip,-0.253,-0.2908,-0.2148,,,,trivial baseline
 pope,POPE-adv,eval,trivial: always no,accuracy,1000,0.485,siglip,-0.283,-0.3168,-0.2477,,,,trivial baseline
 pope,POPE-adv,eval,qwen3vl_8b,accuracy,1000,0.869,siglip,0.101,0.073,0.1294,,,,"yes-recall 84.3, no-recall 89.7"
+pope,POPE-adv,eval,route[qwen3vl_8b]@10%,routed,1000,0.804,siglip,0.036,0.0237,0.049,,,,
+pope,POPE-adv,eval,route[qwen3vl_8b]@20%,routed,1000,0.823,siglip,0.055,0.0385,0.0719,,,,
+pope,POPE-adv,eval,route[qwen3vl_8b]@30%,routed,1000,0.837,siglip,0.069,0.0499,0.0883,,,,
+pope,POPE-adv,eval,route[qwen3vl_8b]@40%,routed,1000,0.854,siglip,0.086,0.0651,0.1071,,,,
+pope,POPE-adv,eval,route[qwen3vl_8b]@holdout,routed,511,0.8669,siglip,0.0861,0.0584,0.1153,,,,budget 40% chosen on the development half; reported on the held-out half
+pope,POPE-adv,eval,route[qwen3vl_8b]@cross-fit,routed,1000,0.854,siglip,0.086,0.0651,0.1071,0.0645,0.1059,,budget mode 40% (100% of folds)
 pope,POPE-adv,eval,gemini25_flash_t0,accuracy,1000,0.877,siglip,0.109,0.0806,0.1373,,,0.4639,"yes-recall 83.9, no-recall 91.8"
+pope,POPE-adv,eval,route[gemini25_flash_t0]@10%,routed,1000,0.804,siglip,0.036,0.023,0.0497,,,,
+pope,POPE-adv,eval,route[gemini25_flash_t0]@20%,routed,1000,0.82,siglip,0.052,0.0354,0.069,,,,
+pope,POPE-adv,eval,route[gemini25_flash_t0]@30%,routed,1000,0.831,siglip,0.063,0.0446,0.0819,,,,
+pope,POPE-adv,eval,route[gemini25_flash_t0]@40%,routed,1000,0.851,siglip,0.083,0.063,0.1031,,,,
+pope,POPE-adv,eval,route[gemini25_flash_t0]@holdout,routed,511,0.8532,siglip,0.0724,0.046,0.1012,,,,budget 40% chosen on the development half; reported on the held-out half
+pope,POPE-adv,eval,route[gemini25_flash_t0]@cross-fit,routed,1000,0.851,siglip,0.083,0.063,0.1031,0.0604,0.101,,budget mode 40% (100% of folds)
 pope,POPE-adv,first 100,qwen3vl_8b_thinking,accuracy,100,0.86,siglip,0.11,0.0196,0.2019,,,,"yes-recall 79.6, no-recall 93.5"
 pope,POPE-adv,eval,gemini25_flash_t4k,accuracy,1000,0.866,siglip,0.098,0.069,0.1281,,,1.3692,"yes-recall 82.1, no-recall 91.3"
+pope,POPE-adv,eval,route[gemini25_flash_t4k]@10%,routed,1000,0.803,siglip,0.035,0.0222,0.0486,,,,
+pope,POPE-adv,eval,route[gemini25_flash_t4k]@20%,routed,1000,0.817,siglip,0.049,0.0324,0.0662,,,,
+pope,POPE-adv,eval,route[gemini25_flash_t4k]@30%,routed,1000,0.827,siglip,0.059,0.0408,0.0785,,,,
+pope,POPE-adv,eval,route[gemini25_flash_t4k]@40%,routed,1000,0.844,siglip,0.076,0.0558,0.0968,,,,
+pope,POPE-adv,eval,route[gemini25_flash_t4k]@holdout,routed,511,0.8532,siglip,0.0724,0.0452,0.1012,,,,budget 40% chosen on the development half; reported on the held-out half
+pope,POPE-adv,eval,route[gemini25_flash_t4k]@cross-fit,routed,1000,0.844,siglip,0.076,0.0558,0.0968,0.0501,0.0948,,budget mode 40% (100% of folds)
 pope,POPE-adv,common 1000,gemini25_flash_t4k (thinking),accuracy,1000,0.866,gemini25_flash_t0,-0.011,-0.0252,0.003,,,,thinking contrast
 pope,POPE-adv,common 100,qwen3vl_8b_thinking (thinking),accuracy,100,0.86,qwen3vl_8b,0.01,-0.0306,0.0566,,,,thinking contrast
 d3,D3,eval,gdino,balanced,955,0.4888,siglip,-0.0636,-0.1022,-0.0271,,,,threshold 0.65
@@ -779,3 +799,19 @@ gme,GroundingME,eval,split[siglip presence + qwen3vl_8b boxes],balanced,805,0.28
 gme,GroundingME,eval,split[siglip presence + qwen3vl_8b boxes] vs specialist,balanced,805,0.2873,gdino,-0.1923,-0.251,-0.1344,,,,role decomposition vs the best cheap specialist; gate 0.95
 gme,GroundingME,eval,route[qwen3vl_8b]@40% vs split,balanced,805,0.2934,split[qwen3vl_8b],0.0062,-0.0484,0.0605,,,,"VLM calls: deferral 40%, split 45% (VLM boxes used where the gate says present)"
 gme,GroundingME,eval,thinking[gemini25_flash_t0 -> gemini25_flash_t1k],balanced,805,0.2392,gemini25_flash_t0,0.1016,0.0623,0.1416,,,,thinking contrast
+recognition,fgvc_aircraft,deferred 400,thinking[gemini25_flash_t0 -> gemini25_flash_t4k],accuracy,400,0.6475,gemini25_flash_t0,-0.03,-0.075,0.015,,,2.9547,VLM accuracy on the 40% least-confident images
+recognition,cub200,deferred 400,thinking[gemini25_flash_t0 -> gemini25_flash_t4k],accuracy,400,0.615,gemini25_flash_t0,-0.05,-0.095,-0.005,,,2.8308,VLM accuracy on the 40% least-confident images
+recognition,stanford_cars,deferred 400,thinking[gemini25_flash_t0 -> gemini25_flash_t4k],accuracy,400,0.87,gemini25_flash_t0,0.01,-0.015,0.0375,,,2.162,VLM accuracy on the 40% least-confident images
+recognition,finegrainocr,deferred 400,thinking[gemini25_flash_t0 -> gemini25_flash_t4k],accuracy,400,0.4375,gemini25_flash_t0,-0.09,-0.14,-0.04,,,5.1451,"VLM accuracy on the 40% least-confident images, anonymised prompt"
+recognition,cub200,test 1000 (siglip2_so400m16@384),every[gemma4_12b],accuracy,1000,0.557,specialist[siglip2_so400m16@384],-0.323,-0.357,-0.289,,,,VLM answers every image (top-3 candidates)
+recognition,fgvc_aircraft,test 1000 (siglip2_so400m16@384),every[gemma4_12b],accuracy,1000,0.515,specialist[siglip2_so400m16@384],-0.339,-0.374,-0.303,,,,VLM answers every image (top-3 candidates)
+recognition,oxford_pets,test 1000 (siglip2_so400m16@384),every[gemma4_12b],accuracy,1000,0.841,specialist[siglip2_so400m16@384],-0.12,-0.144,-0.096,,,,VLM answers every image (top-3 candidates)
+recognition,stanford_cars,test 1000 (siglip2_so400m16@384),every[gemma4_12b],accuracy,1000,0.782,specialist[siglip2_so400m16@384],-0.184,-0.209,-0.159,,,,VLM answers every image (top-3 candidates)
+recognition,cub200,test 1000 (dinov2_vitb14@518),every[qwen3vl_8b],accuracy,1000,0.617,specialist[dinov2_vitb14@518],-0.275,-0.307,-0.245,,,,VLM answers every image (top-3 candidates)
+recognition,cub200,test 1000 (siglip2_so400m16@384),every[qwen3vl_8b],accuracy,1000,0.616,specialist[siglip2_so400m16@384],-0.264,-0.295,-0.233,,,,VLM answers every image (top-3 candidates)
+recognition,fgvc_aircraft,test 1000 (dinov2_vitb14@518),every[qwen3vl_8b],accuracy,1000,0.603,specialist[dinov2_vitb14@518],-0.16,-0.194,-0.126,,,,VLM answers every image (top-3 candidates)
+recognition,fgvc_aircraft,test 1000 (siglip2_so400m16@384),every[qwen3vl_8b],accuracy,1000,0.595,specialist[siglip2_so400m16@384],-0.259,-0.294,-0.223,,,,VLM answers every image (top-3 candidates)
+recognition,oxford_pets,test 1000 (dinov2_vitb14@518),every[qwen3vl_8b],accuracy,1000,0.875,specialist[dinov2_vitb14@518],-0.081,-0.102,-0.061,,,,VLM answers every image (top-3 candidates)
+recognition,oxford_pets,test 1000 (siglip2_so400m16@384),every[qwen3vl_8b],accuracy,1000,0.877,specialist[siglip2_so400m16@384],-0.084,-0.105,-0.063,,,,VLM answers every image (top-3 candidates)
+recognition,stanford_cars,test 1000 (dinov2_vitb14@518),every[qwen3vl_8b],accuracy,1000,0.857,specialist[dinov2_vitb14@518],-0.026,-0.051,-0.002,,,,VLM answers every image (top-3 candidates)
+recognition,stanford_cars,test 1000 (siglip2_so400m16@384),every[qwen3vl_8b],accuracy,1000,0.84,specialist[siglip2_so400m16@384],-0.126,-0.148,-0.104,,,,VLM answers every image (top-3 candidates)
