@@ -26,6 +26,7 @@ from tqdm.auto import tqdm
 from vfmvlm.config import OUTPUT_DIR
 from vfmvlm.metrics import accuracy, paired_bootstrap
 from vfmvlm.models import load_vlm
+from vfmvlm.vlm import thinking_unfinished
 
 CELL = OUTPUT_DIR / "cells" / "pope"
 OBJ = re.compile(r"Is there an? (.+?) in the im\w*ge\?", re.IGNORECASE)   # 57 questions say "imange"
@@ -77,6 +78,8 @@ def vlm_answers(key: str, rows, workers: int, limit: int | None = None) -> None:
         out = vlm.generate([r["image"].convert("RGB")], r["question"] + " Answer yes or no.", max_tokens)
         answer = out.text.rsplit("</think>", 1)[-1].strip().lower()
         yes = 1 if re.search(r"\byes\b", answer) else 0 if re.search(r"\bno\b", answer) else -1
+        if thinking_unfinished(out.text, vlm.spec):   # trace cut before "</think>": no answer (scored wrong)
+            yes = -1
         return {"id": str(r["question_id"]), "pred": yes, "raw": answer[:80], "input_tokens": out.input_tokens,
                 "output_tokens": out.output_tokens, "reasoning_tokens": out.reasoning_tokens}
 

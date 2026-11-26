@@ -366,7 +366,7 @@
 {"id": "0918727.jpg", "label": 36, "pred": 36, "raw": "An-12", "candidates": [35, 36, 42], "gt_in_candidates": true, "references": [], "input_tokens": 726, "output_tokens": 5, "latency_s": 0.3165}
 {"id": "0987259.jpg", "label": 36, "pred": 36, "raw": "An-12", "candidates": [36, 42, 63], "gt_in_candidates": true, "references": [], "input_tokens": 728, "output_tokens": 5, "latency_s": 0.3175}
 {"id": "1639639.jpg", "label": 36, "pred": 36, "raw": "An-12", "candidates": [36, 11, 10], "gt_in_candidates": true, "references": [], "input_tokens": 1010, "output_tokens": 5, "latency_s": 0.3625}
-{"id": "0645934.jpg", "label": 36, "pred": 34, "raw": "None of the above. The aircraft shown is an Antonov An-12, not an ATR-42, DHC-8-10", "candidates": [34, 63, 60], "gt_in_candidates": false, "references": [], "input_tokens": 732, "output_tokens": 32, "latency_s": 1.6459}
+{"id": "0645934.jpg", "label": 36, "pred": -1, "raw": "None of the above. The aircraft shown is an Antonov An-12, not an ATR-42, DHC-8-10", "candidates": [34, 63, 60], "gt_in_candidates": false, "references": [], "input_tokens": 732, "output_tokens": 32, "latency_s": 1.6459}
 {"id": "0814904.jpg", "label": 36, "pred": 42, "raw": "C-130", "candidates": [60, 42, 48], "gt_in_candidates": false, "references": [], "input_tokens": 732, "output_tokens": 6, "latency_s": 0.3672}
 {"id": "0959053.jpg", "label": 37, "pred": 37, "raw": "BAE 146-200", "candidates": [38, 37, 83], "gt_in_candidates": true, "references": [], "input_tokens": 736, "output_tokens": 11, "latency_s": 0.6123}
 {"id": "2004307.jpg", "label": 37, "pred": 37, "raw": "BAE 146-200", "candidates": [38, 37, 83], "gt_in_candidates": true, "references": [], "input_tokens": 736, "output_tokens": 11, "latency_s": 0.6132}

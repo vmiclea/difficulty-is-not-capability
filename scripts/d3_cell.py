@@ -31,6 +31,7 @@ from tqdm.auto import tqdm
 from vfmvlm.config import OUTPUT_DIR
 from vfmvlm.metrics import paired_bootstrap
 from vfmvlm.models import load_vlm
+from vfmvlm.vlm import thinking_unfinished
 
 CELL = OUTPUT_DIR / "cells" / "d3"
 BOX_PROMPT = ("Find every object in the image that matches this description: \"{d}\". "
@@ -92,7 +93,10 @@ def iou(a, b) -> float:
     return inter / union if union > 0 else 0.0
 
 
-def score(pred: list, gt: list) -> float:
+def score(pred: list | None, gt: list) -> float:
+    """pred None = invalid answer (a thinking trace cut before its answer): wrong whether or not gt is empty."""
+    if pred is None:
+        return 0.0
     if not gt:
         return float(len(pred) == 0)
     if not pred:
@@ -205,7 +209,10 @@ def _vlm_answers(args, queries) -> None:
             answer = out.text.rsplit("</think>", 1)[-1]   # a thinking model's trace may contain numbers too
             row = {"id": q["qid"], "raw": answer[:2000], "input_tokens": out.input_tokens,
                    "output_tokens": out.output_tokens, "reasoning_tokens": out.reasoning_tokens}
-            if with_image:
+            if with_image and thinking_unfinished(out.text, vlm.spec):
+                # trace cut at the token cap before "</think>": no answer; boxes None scores 0 (see score)
+                row.update(boxes=None, invalid="thinking trace cut before </think>")
+            elif with_image:
                 row["boxes"] = parse_boxes(answer, image.width, image.height, order)
             else:
                 row["phrase"] = answer.strip().strip("\"'.")

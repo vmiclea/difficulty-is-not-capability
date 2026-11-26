@@ -75,6 +75,8 @@ def _points() -> dict:
     for k in ("gemini25_flash_t4k", "gemini25_flash_t16k"):
         pts.append((f"VLM alone, {k.split('_t')[1]} thinking", usd[k], 0.0, 100 * float(d(k)["value"])))
     out["D3"] = pts
+    for panel, extra in mf._handoff_points(cells, sp).items():
+        out[panel] += extra
     return out
 
 

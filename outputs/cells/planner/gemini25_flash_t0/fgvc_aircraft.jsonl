@@ -10,7 +10,6 @@
 {"id": "2127935.jpg", "raw": "A", "choice": "specialist", "input_tokens": 2018, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "1169900.jpg", "raw": "C", "choice": "vlm", "input_tokens": 2021, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "0923507.jpg", "raw": "A", "choice": "specialist", "input_tokens": 2018, "output_tokens": 1, "reasoning_tokens": 0}
-{"id": "1337431.jpg", "raw": "The user wants to identify the aircraft variant. The specialist classifier's top guess is 727-200 with a high probability of 0.60.\n\nLet's analyze the image for clues:\n1.  **Tail Section:** The aircraf", "choice": "specialist", "input_tokens": 2017, "output_tokens": 256, "reasoning_tokens": 0}
 {"id": "1338360.jpg", "raw": "A", "choice": "specialist", "input_tokens": 2018, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "0218041.jpg", "raw": "C", "choice": "vlm", "input_tokens": 2016, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "0699286.jpg", "raw": "C", "choice": "vlm", "input_tokens": 2023, "output_tokens": 1, "reasoning_tokens": 0}
@@ -53,7 +52,6 @@
 {"id": "0876440.jpg", "raw": "C", "choice": "vlm", "input_tokens": 2020, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "0522417.jpg", "raw": "C", "choice": "vlm", "input_tokens": 2023, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "0894188.jpg", "raw": "C", "choice": "vlm", "input_tokens": 2023, "output_tokens": 1, "reasoning_tokens": 0}
-{"id": "0974734.jpg", "raw": "The image clearly shows \"BOEING 737-500\" written on the engine nacelle. This information directly answers the question.\n\n*   **Pipeline A** relies solely on the specialist classifier, which has \"737-2", "choice": "specialist", "input_tokens": 2023, "output_tokens": 216, "reasoning_tokens": 0}
 {"id": "1358066.jpg", "raw": "C", "choice": "vlm", "input_tokens": 2023, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "1842045.jpg", "raw": "C", "choice": "vlm", "input_tokens": 2023, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "1376842.jpg", "raw": "C", "choice": "vlm", "input_tokens": 2023, "output_tokens": 1, "reasoning_tokens": 0}
@@ -64,7 +62,6 @@
 {"id": "1244625.jpg", "raw": "C", "choice": "vlm", "input_tokens": 2023, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "2031421.jpg", "raw": "C", "choice": "vlm", "input_tokens": 2019, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "0097578.jpg", "raw": "C", "choice": "vlm", "input_tokens": 2023, "output_tokens": 1, "reasoning_tokens": 0}
-{"id": "1237650.jpg", "raw": "The image clearly shows \"BOEING 737-600\" written on the side of the aircraft. The specialist classifier's top guess is \"737-600\" with a high probability of 0.82. This directly matches the text visible", "choice": "specialist", "input_tokens": 2023, "output_tokens": 111, "reasoning_tokens": 0}
 {"id": "1361693.jpg", "raw": "C", "choice": "vlm", "input_tokens": 2023, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "1212753.jpg", "raw": "C", "choice": "vlm", "input_tokens": 2023, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "1758619.jpg", "raw": "C", "choice": "vlm", "input_tokens": 2023, "output_tokens": 1, "reasoning_tokens": 0}
@@ -90,11 +87,9 @@
 {"id": "0857549.jpg", "raw": "C", "choice": "vlm", "input_tokens": 2023, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "0987802.jpg", "raw": "C", "choice": "vlm", "input_tokens": 2023, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "0305545.jpg", "raw": "C", "choice": "vlm", "input_tokens": 2023, "output_tokens": 1, "reasoning_tokens": 0}
-{"id": "1879110.jpg", "raw": "The image clearly shows \"BOEING 737-900ER\" written on the fuselage. The specialist classifier's top guess is \"737-900\" with a high probability, which is consistent with the visible text. There's no am", "choice": "specialist", "input_tokens": 2023, "output_tokens": 84, "reasoning_tokens": 0}
 {"id": "0218852.jpg", "raw": "C", "choice": "vlm", "input_tokens": 2023, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "0701628.jpg", "raw": "C", "choice": "vlm", "input_tokens": 2023, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "2191957.jpg", "raw": "C", "choice": "vlm", "input_tokens": 2023, "output_tokens": 1, "reasoning_tokens": 0}
-{"id": "1577934.jpg", "raw": "The specialist classifier has a high probability for 737-900 (0.73), and the OCR clearly reads \"BOEING 737 900ER\" on the side of the aircraft. This directly confirms the specialist's top guess. Theref", "choice": "vlm", "input_tokens": 2023, "output_tokens": 70, "reasoning_tokens": 0}
 {"id": "1419049.jpg", "raw": "C", "choice": "vlm", "input_tokens": 2023, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "1529574.jpg", "raw": "C", "choice": "vlm", "input_tokens": 2023, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "1662032.jpg", "raw": "C", "choice": "vlm", "input_tokens": 2023, "output_tokens": 1, "reasoning_tokens": 0}
@@ -131,7 +126,6 @@
 {"id": "1375148.jpg", "raw": "C", "choice": "vlm", "input_tokens": 2023, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "0946093.jpg", "raw": "C", "choice": "vlm", "input_tokens": 2023, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "1527503.jpg", "raw": "C", "choice": "vlm", "input_tokens": 2023, "output_tokens": 1, "reasoning_tokens": 0}
-{"id": "0929568.jpg", "raw": "The image clearly shows \"BOEING 747-400\" written on the side of the aircraft, near the cockpit. The specialist classifier's top guess is 747-300, which is incorrect, and its probability for 747-400 is", "choice": "specialist", "input_tokens": 2023, "output_tokens": 135, "reasoning_tokens": 0}
 {"id": "0688083.jpg", "raw": "C", "choice": "vlm", "input_tokens": 2023, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "0989281.jpg", "raw": "C", "choice": "vlm", "input_tokens": 2023, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "1450008.jpg", "raw": "C", "choice": "vlm", "input_tokens": 2023, "output_tokens": 1, "reasoning_tokens": 0}
@@ -224,7 +218,6 @@
 {"id": "1223291.jpg", "raw": "C", "choice": "vlm", "input_tokens": 2017, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "0123340.jpg", "raw": "C", "choice": "vlm", "input_tokens": 2017, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "0525862.jpg", "raw": "C", "choice": "vlm", "input_tokens": 2017, "output_tokens": 1, "reasoning_tokens": 0}
-{"id": "0201677.jpg", "raw": "The image shows a Lufthansa Express aircraft. The text on the fuselage clearly states \"Airbus A310-200\" and the registration \"D-AICR\".\n\nThe specialist classifier's top guess is A300B4 (0.47), followed", "choice": "specialist", "input_tokens": 2017, "output_tokens": 189, "reasoning_tokens": 0}
 {"id": "1200647.jpg", "raw": "C", "choice": "vlm", "input_tokens": 2017, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "1195650.jpg", "raw": "A", "choice": "specialist", "input_tokens": 2013, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "0903308.jpg", "raw": "A", "choice": "specialist", "input_tokens": 2017, "output_tokens": 1, "reasoning_tokens": 0}
@@ -234,7 +227,6 @@
 {"id": "1927186.jpg", "raw": "C", "choice": "vlm", "input_tokens": 2011, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "0864663.jpg", "raw": "C", "choice": "vlm", "input_tokens": 2011, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "2164953.jpg", "raw": "A", "choice": "specialist", "input_tokens": 2015, "output_tokens": 1, "reasoning_tokens": 0}
-{"id": "1335573.jpg", "raw": "The specialist classifier has a very high probability (0.92) for A318, and the text \"AIRBUS A318\" is clearly visible on the aircraft's fuselage in the image. This strongly confirms the specialist's to", "choice": "vlm", "input_tokens": 2015, "output_tokens": 66, "reasoning_tokens": 0}
 {"id": "1093247.jpg", "raw": "C", "choice": "vlm", "input_tokens": 2015, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "1252026.jpg", "raw": "C", "choice": "vlm", "input_tokens": 2011, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "1055149.jpg", "raw": "C", "choice": "vlm", "input_tokens": 2015, "output_tokens": 1, "reasoning_tokens": 0}
@@ -301,7 +293,6 @@
 {"id": "0558237.jpg", "raw": "C", "choice": "vlm", "input_tokens": 2023, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "1718898.jpg", "raw": "C", "choice": "vlm", "input_tokens": 2023, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "0906211.jpg", "raw": "A", "choice": "specialist", "input_tokens": 2023, "output_tokens": 1, "reasoning_tokens": 0}
-{"id": "0447935.jpg", "raw": "The request asks for the aircraft variant. The specialist classifier's top guess is A340-300 with a probability of 0.57.\n\nLooking at the image, specifically the tail section, there is text clearly vis", "choice": "specialist", "input_tokens": 2023, "output_tokens": 127, "reasoning_tokens": 0}
 {"id": "1094693.jpg", "raw": "A", "choice": "specialist", "input_tokens": 2023, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "1250249.jpg", "raw": "C", "choice": "vlm", "input_tokens": 2023, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "0949944.jpg", "raw": "C", "choice": "vlm", "input_tokens": 2023, "output_tokens": 1, "reasoning_tokens": 0}
@@ -330,7 +321,6 @@
 {"id": "1573406.jpg", "raw": "A", "choice": "specialist", "input_tokens": 2023, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "1617066.jpg", "raw": "A", "choice": "specialist", "input_tokens": 2015, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "1788036.jpg", "raw": "A", "choice": "specialist", "input_tokens": 2019, "output_tokens": 1, "reasoning_tokens": 0}
-{"id": "1647304.jpg", "raw": "The image clearly shows an Airbus A380, identifiable by its distinctive full-length double-deck and four engines. The text \"A380\" is also visible on the fuselage.\n\nThe specialist classifier's top gues", "choice": "specialist", "input_tokens": 2019, "output_tokens": 99, "reasoning_tokens": 0}
 {"id": "1195232.jpg", "raw": "A", "choice": "specialist", "input_tokens": 2015, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "2257341.jpg", "raw": "A", "choice": "specialist", "input_tokens": 2019, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "1921950.jpg", "raw": "A", "choice": "specialist", "input_tokens": 2019, "output_tokens": 1, "reasoning_tokens": 0}
@@ -354,8 +344,6 @@
 {"id": "1471166.jpg", "raw": "A", "choice": "specialist", "input_tokens": 2012, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "1901216.jpg", "raw": "C", "choice": "vlm", "input_tokens": 2015, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "1381988.jpg", "raw": "A", "choice": "specialist", "input_tokens": 2015, "output_tokens": 1, "reasoning_tokens": 0}
-{"id": "2196365.jpg", "raw": "The best pipeline to choose is **A**. Here's why:\n\nThe specialist classifier has a very high confidence (0.78) for ATR-72, which is further supported by the text \"ATR 72-500\" clearly visible on the ai", "choice": "ensemble", "input_tokens": 2015, "output_tokens": 179, "reasoning_tokens": 0}
-{"id": "0931109.jpg", "raw": "The best pipeline to choose is **A**. Here's why:\n\nThe image clearly shows \"ATR72\" written on the fuselage of the aircraft, near the tail. The specialist classifier's top guess is \"ATR-72\" with a high", "choice": "ensemble", "input_tokens": 2013, "output_tokens": 225, "reasoning_tokens": 0}
 {"id": "1323666.jpg", "raw": "A", "choice": "specialist", "input_tokens": 2012, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "1222169.jpg", "raw": "A", "choice": "specialist", "input_tokens": 2013, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "0737315.jpg", "raw": "A", "choice": "specialist", "input_tokens": 2012, "output_tokens": 1, "reasoning_tokens": 0}
@@ -977,12 +965,10 @@
 {"id": "0836257.jpg", "raw": "C", "choice": "vlm", "input_tokens": 2016, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "0894205.jpg", "raw": "A", "choice": "specialist", "input_tokens": 2013, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "0738982.jpg", "raw": "A", "choice": "specialist", "input_tokens": 2013, "output_tokens": 1, "reasoning_tokens": 0}
-{"id": "0693457.jpg", "raw": "The specialist classifier has a high confidence score (0.73) for \"Tu-134\", and the text \"TU-134\" is clearly visible on the aircraft's fuselage in the image. This strong visual evidence directly suppor", "choice": "vlm", "input_tokens": 2012, "output_tokens": 75, "reasoning_tokens": 0}
 {"id": "0582362.jpg", "raw": "C", "choice": "vlm", "input_tokens": 2013, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "0064200.jpg", "raw": "C", "choice": "vlm", "input_tokens": 2013, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "0879893.jpg", "raw": "C", "choice": "vlm", "input_tokens": 2014, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "1204567.jpg", "raw": "C", "choice": "vlm", "input_tokens": 2013, "output_tokens": 1, "reasoning_tokens": 0}
-{"id": "0337964.jpg", "raw": "The image clearly shows \"TU-154M\" written on the aircraft's engine. The specialist classifier's top guess is \"Tu-154\" with a very high probability (0.93), which is consistent with the visible text. Th", "choice": "specialist", "input_tokens": 2013, "output_tokens": 84, "reasoning_tokens": 0}
 {"id": "0523189.jpg", "raw": "C", "choice": "vlm", "input_tokens": 2013, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "1415738.jpg", "raw": "C", "choice": "vlm", "input_tokens": 2013, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "0984879.jpg", "raw": "C", "choice": "vlm", "input_tokens": 2017, "output_tokens": 1, "reasoning_tokens": 0}
@@ -998,3 +984,17 @@
 {"id": "0784479.jpg", "raw": "C", "choice": "vlm", "input_tokens": 2013, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "0995387.jpg", "raw": "A", "choice": "specialist", "input_tokens": 2012, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "0383400.jpg", "raw": "C", "choice": "vlm", "input_tokens": 2013, "output_tokens": 1, "reasoning_tokens": 0}
+{"id": "1337431.jpg", "raw": "C", "choice": "vlm", "input_tokens": 2017, "output_tokens": 1, "reasoning_tokens": 0}
+{"id": "0974734.jpg", "raw": "C", "choice": "vlm", "input_tokens": 2023, "output_tokens": 1, "reasoning_tokens": 0}
+{"id": "1237650.jpg", "raw": "A", "choice": "specialist", "input_tokens": 2023, "output_tokens": 1, "reasoning_tokens": 0}
+{"id": "1879110.jpg", "raw": "C", "choice": "vlm", "input_tokens": 2023, "output_tokens": 1, "reasoning_tokens": 0}
+{"id": "1577934.jpg", "raw": "C", "choice": "vlm", "input_tokens": 2023, "output_tokens": 1, "reasoning_tokens": 0}
+{"id": "0929568.jpg", "raw": "The image clearly shows \"BOEING 747-400\" written on the side of the aircraft, near the cockpit. The specialist classifier's top guess is 747-300, which is incorrect, and its probability for 747-400 is only 0.09. A vision-language model (Qwen3-VL-8B) would be able to read the text on the aircraft and correctly identify it as a 747-400.\n\nTherefore, pipeline C is the most likely to give a correct answer.\n\nThe final answer is $\\boxed{C}$", "choice": "vlm", "input_tokens": 2023, "output_tokens": 135, "reasoning_tokens": 0}
+{"id": "0201677.jpg", "raw": "The user is asking to identify the aircraft variant.\nThe specialist classifier's top guess is A300B4 (0.47), followed by A310 (0.41), and A340-200 (0.05). The probabilities for the top two are very close, indicating some uncertainty.\n\nLet's analyze the image for clues:\nThe aircraft has \"Lufthansa Express\" written on its side.\nThe registration number is D-AICR.\nOn the fuselage, above the windows, it clearly states \"Airbus A310-200\".\n\nGiven this explicit text on the aircraft itself, a Vision-Language Model (VLM) like Qwen3-VL-8B would be able to read this text and correctly identify the aircraft as an A310-200. The specialist classifier's top guess is A300B4, which is incorrect, and its second guess is A310, which is correct but not as specific as A310-200.\n\nTherefore, pipeline C, which uses a VLM to choose among the specialist's top 3, is most likely to give the correct", "choice": "vlm", "input_tokens": 2017, "output_tokens": 256, "reasoning_tokens": 0}
+{"id": "1335573.jpg", "raw": "A", "choice": "specialist", "input_tokens": 2015, "output_tokens": 1, "reasoning_tokens": 0}
+{"id": "0447935.jpg", "raw": "C", "choice": "vlm", "input_tokens": 2023, "output_tokens": 1, "reasoning_tokens": 0}
+{"id": "1647304.jpg", "raw": "A", "choice": "specialist", "input_tokens": 2019, "output_tokens": 1, "reasoning_tokens": 0}
+{"id": "2196365.jpg", "raw": "C", "choice": "vlm", "input_tokens": 2015, "output_tokens": 1, "reasoning_tokens": 0}
+{"id": "0931109.jpg", "raw": "C", "choice": "vlm", "input_tokens": 2013, "output_tokens": 1, "reasoning_tokens": 0}
+{"id": "0693457.jpg", "raw": "The specialist classifier has a high confidence score (0.73) for \"Tu-134\", and the text \"TU-134\" is clearly visible on the aircraft's fuselage in the image. This strong visual evidence directly supports the specialist's top guess. Therefore, pipeline A is sufficient and most likely to give a correct answer.\n\nA", "choice": "specialist", "input_tokens": 2012, "output_tokens": 75, "reasoning_tokens": 0}
+{"id": "0337964.jpg", "raw": "The image clearly shows \"TU-154M\" written on the aircraft's engine. The specialist classifier's top guess is \"Tu-154\" with a very high probability (0.93), which is consistent with the visible text. There is no ambiguity that would require a more complex model.\n\nPipeline A is sufficient and free.\n\nThe final answer is $\\boxed{A}$", "choice": "specialist", "input_tokens": 2013, "output_tokens": 84, "reasoning_tokens": 0}

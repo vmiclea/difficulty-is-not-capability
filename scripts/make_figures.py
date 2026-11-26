@@ -305,6 +305,23 @@ def _spec_usd() -> dict:
             "sam": rows["stage: SAM 2.1 mask from one box"]}   # the VLM-box path: the VLM's box goes to SAM only
 
 
+def _handoff_points(cells: dict, sp: dict) -> dict:
+    """Information-transfer policies on the frontier (docs/handoff_extension_protocol.md): Flash told the specialist's
+    answer (B) or answer + confidence (C), as (name, api_usd, gpu_usd, score) per 1k inputs. API: the logged tokens
+    of the hand-off calls (the longer prompt included). GPU: the specialist that produces the hand-off, plus SAM on the
+    VLM's box for ReasonSeg (the same stages as the re-ranked specialist pipeline). ReasonSeg scores come from the
+    hand-off run, in which the specialist and every mask were recomputed (its no-hand-off VLM box: 59.9 there, 60.1 in
+    the cached run)."""
+    out = {}
+    for panel, bench, subset, gpu in (("ReasonSeg", "ReasonSeg-val", "handoff run", sp["gd_sig_sam"]),
+                                      ("D3", "D3", "eval", sp["gd_sig"])):
+        out[panel] = []
+        for cfg, nm in (("pred", "hand-off: answer"), ("conf", "hand-off: answer + confidence")):
+            r = cells[(bench, subset, f"handoff[gemini25_flash_t0 {cfg}]")]
+            out[panel].append((nm, float(r["usd_per_1k"]), gpu, 100 * float(r["value"])))
+    return out
+
+
 def _pareto(ax) -> None:
     """Grey step line through the points of a panel that no other point beats on both cost and score."""
     pts = [tuple(p) for c in ax.collections for p in c.get_offsets()]
@@ -412,6 +429,9 @@ def fig4_frontier():
     for p, k, m in (("gemini25_flash_t0-textnp", "textnp", "D"), ("gemini25_flash_t0-np", "np", "D")):
         ax.scatter([c0[k] + sp["gd_sam"]], [v(p)], marker=m, color=BLUE, **pt)
     ax.scatter([c4["box"] + sp["sam"]], [v("gemini25_flash_t4k-box")], marker="o", color="#9cc3ef", **pt)
+    hand = _handoff_points(cells, sp)
+    for (_nm, api, gpu, val), face in zip(hand["ReasonSeg"], ("white", BLUE), strict=True):
+        ax.scatter([api + gpu], [val], marker="^", s=34, facecolor=face, edgecolor=BLUE, linewidth=0.9, zorder=5)
     planner_point(ax, "reasonseg", "reasonseg", {"gdino": sp["gd_sam"], "siglip": sp["gd_sig_sam"],
                                                  "rewrite": c0["np"] + sp["gd_sam"], "box": c0["box"] + sp["sam"]})
     ax.set_ylabel("gIoU")
@@ -436,6 +456,8 @@ def fig4_frontier():
     ax.scatter([usd["gemini25_flash_t4k"], usd["gemini25_flash_t16k"]],
                [100 * float(d(k)["value"]) for k in ("gemini25_flash_t4k", "gemini25_flash_t16k")],
                marker="o", color="#9cc3ef", **pt)
+    for (_nm, api, gpu, val), face in zip(hand["D3"], ("white", BLUE), strict=True):
+        ax.scatter([api + gpu], [val], marker="^", s=34, facecolor=face, edgecolor=BLUE, linewidth=0.9, zorder=5)
     planner_point(ax, "d3", "d3", {"specialist": sp["gd_sig"], "vlm": usd["gemini25_flash_t0"],
                                    "vlm_think": usd["gemini25_flash_t1k"],
                                    "split": sp["gd_sig"] + usd["gemini25_flash_t0"]})
@@ -461,11 +483,13 @@ def fig4_frontier():
                Line2D([], [], color=AQUA, marker="o", ms=3, label="deferral, Qwen3-VL-8B"),
                Line2D([], [], color=ORANGE, marker="o", ms=3, label="deferral, Gemini 3.1 Pro"),
                Line2D([], [], marker="D", ls="", color=BLUE, label="decomposition"),
+               Line2D([], [], marker="^", ls="", color=BLUE, label="hand-off: answer + confidence"),
+               Line2D([], [], marker="^", ls="", color=BLUE, markerfacecolor="white", label="hand-off: answer only"),
                Line2D([], [], marker="*", ls="", color=INK, ms=8, label="LLM planner"),
                Line2D([], [], marker="*", ls="", color="white", markeredgecolor=INK, ms=8,
                       label="planner + accuracy priors")]
     handles.append(Line2D([], [], color="#b8b8b8", lw=3, alpha=0.6, label="Pareto front (cost, score)"))
-    fig.legend(handles=handles, loc="lower center", ncol=4, frameon=False, fontsize=6.5, bbox_to_anchor=(0.5, -0.07))
+    fig.legend(handles=handles, loc="lower center", ncol=5, frameon=False, fontsize=6.5, bbox_to_anchor=(0.5, -0.07))
     fig.tight_layout()
     return fig
 

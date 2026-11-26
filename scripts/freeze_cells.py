@@ -176,12 +176,13 @@ def _learned(family, bench, feats, base, alt, alt_name, ref_name, groups, weight
 
 
 def _handoff(family, bench, subset, metric, ref_name, spec, plain, hands, groups=None, weights=None,
-             agree=None, usd=None) -> list[dict]:
+             agree=None, usd=None, presence=None) -> list[dict]:
     """Information transfer (docs/handoff_extension_protocol.md): the VLM with the specialist's answer ("pred", B) or
     answer + confidence ("conf", C) against the specialist (`spec`, per-item scores) and against the same VLM without
     the hand-off (`plain`, A). Correction and breakage: the fixed and broken masses E_w[(V - S)+] and E_w[(S - V)+]
     (for 0/1 scores these are P(S wrong) * kappa and P(S right) * beta; kappa and beta are reported too).
-    `agree`: per configuration, 1 where the VLM's answer matches the specialist's."""
+    `agree`: per configuration, 1 where the VLM's answer matches the specialist's; `presence` (box tasks): 1 where
+    only the presence decision (any box or none) matches."""
     w = np.ones(len(spec)) if weights is None else weights
     binary = set(np.unique(spec)) <= {0.0, 1.0}
 
@@ -200,11 +201,16 @@ def _handoff(family, bench, subset, metric, ref_name, spec, plain, hands, groups
         note = "; ".join(f"{k} {base[k]:.3f} -> {t[k]:.3f}" for k in t)
         if agree is not None:
             note += f"; agreement with specialist {agree['A'].mean():.2f} -> {agree[cfg].mean():.2f}"
+        if presence is not None:
+            note += f"; presence agreement {presence['A'].mean():.2f} -> {presence[cfg].mean():.2f}"
         key = f"handoff[gemini25_flash_t0 {cfg}]"
         out.append(_row(family, bench, subset, key, metric, v, ref_name, spec, groups, weights=weights,
                         usd=(usd or {}).get(cfg), note=note))
         out.append(_row(family, bench, subset, f"{key} vs no hand-off", metric, v, "gemini25_flash_t0", plain, groups,
                         weights=weights, note=note))
+    if {"pred", "conf"} <= set(hands):   # C - B: what the confidence adds once the answer is known
+        out.append(_row(family, bench, subset, "handoff[gemini25_flash_t0 conf] vs pred", metric, hands["conf"],
+                        "handoff[gemini25_flash_t0 pred]", hands["pred"], groups, weights=weights))
     return out
 
 
@@ -648,9 +654,11 @@ def _d3(models, family: str = "d3", bench: str = "D3", q: dict | None = None, ce
         agree = {name: np.array([agrees(src[x["qid"]].get("boxes", []), sb) for x, sb in zip(ev, spec_boxes,
                                                                                            strict=True)])
                  for name, src in (("A", plain), *hand.items())}
+        presence = {name: np.array([bool(src[x["qid"]].get("boxes", [])) == bool(len(sb)) for x, sb in
+                                    zip(ev, spec_boxes, strict=True)]) for name, src in (("A", plain), *hand.items())}
         usd = {c: _usd(models, "gemini25_flash_t0", list(hand[c].values())) for c in hand}
         out += _handoff(family, bench, "eval", "balanced", ref, cheap[ref], a_scores, v, image, weights_all,
-                        agree=agree, usd=usd)
+                        agree=agree, usd=usd, presence=presence)
     # decoupled verification (d3_decouple.py): a separate yes/no presence answer gates the no-thinking boxes
     for fast, presence_models in (("gemini25_flash_t0", ("gemini25_flash_t0", "gemini25_flash_t1k")),
                                   ("gemini25_pro_t128", ("gemini25_pro_t128", "gemini25_pro_t4k"))):

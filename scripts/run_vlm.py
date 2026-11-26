@@ -58,7 +58,7 @@ from vfmvlm.prompts import (
 )
 from vfmvlm.retrieval import RETRIEVAL_POLICIES, class_aware_neighbors, nearest_neighbors
 from vfmvlm.utils import peak_memory_gb, reset_peak_memory
-from vfmvlm.vlm import VisionLanguageModel, VLMOutput, final_answer, match_label
+from vfmvlm.vlm import VisionLanguageModel, VLMOutput, parse_choice
 
 PROMPT_STYLES = ("minimal", "poc", "anon")
 
@@ -154,7 +154,8 @@ def main() -> None:
                 probs = None if probs_by_id is None else probs_by_id[item["id"]]
                 output, options = _ask(vlm, args.prompt_style, tasks[name]["task"], item["image"],
                                        candidates, dataset.classes, refs, args.reasoning, max_new_tokens, probs)
-                answer = match_label(final_answer(output.text) if reasons else output.text, list(options))
+                # Every answer is parsed from its final statement (vfmvlm.vlm.parse_choice); POC lists ranks.
+                answer = parse_choice(output.text, list(options), ranked=args.prompt_style == "poc", spec=vlm.spec)
                 return {
                     "id": item["id"],
                     "label": item["label"],

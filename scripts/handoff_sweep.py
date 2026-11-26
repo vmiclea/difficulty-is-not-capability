@@ -42,7 +42,7 @@ from vfmvlm.data import load_dataset, stratified_subset
 from vfmvlm.metrics import accuracy, paired_bootstrap
 from vfmvlm.models import load_vlm
 from vfmvlm.retrieval import class_aware_neighbors
-from vfmvlm.vlm import match_label
+from vfmvlm.vlm import parse_choice
 
 CELL = OUTPUT_DIR / "cells" / "handoff"
 EVIDENCE = OUTPUT_DIR / "cells" / "evidence"
@@ -151,7 +151,7 @@ def _ask_evidence(ctx, variant, image, p, evidence) -> int:
                    + evidence["attrs"] + "\n")
     prompt += f"Which {task} is shown in {'the first image' if variant == 'conf_crop' else 'this image'}? "
     prompt += "Choose exactly one. Answer with the option name only."
-    answer = match_label(ctx["vlm"].generate(images, prompt).text, names)
+    answer = parse_choice(ctx["vlm"].generate(images, prompt).text, names, spec=ctx["vlm"].spec)
     return classes.index(answer) if answer else -1
 
 
@@ -182,7 +182,7 @@ def _ask(vlm, variant, image, p, classes, task, hints, refs_for) -> int:
         opts = "\n".join(f"- {n}" for n in names)
         prompt = (FRAMING[variant] + opts + f"\nWhich {task} is shown in this image? Choose exactly one. "
                   "Answer with the option name only.")
-        answer = match_label(vlm.generate([image], prompt).text, names)
+        answer = parse_choice(vlm.generate([image], prompt).text, names, spec=vlm.spec)
         return classes.index(answer) if answer else -1
     if variant in ("conf", "conf_hint", "rank"):
         names = [classes[c] for c in cands]
@@ -210,7 +210,7 @@ def _ask(vlm, variant, image, p, classes, task, hints, refs_for) -> int:
         prompt = prefix + ASK.format(task=task, target=target, opts=opts)
         if variant == "hint":
             prompt += "\nHelpful distinguishing features:\n" + hints.get(tuple(sorted(cands)), "")
-    answer = match_label(vlm.generate(images, prompt).text, names)
+    answer = parse_choice(vlm.generate(images, prompt).text, names, ranked=variant == "rank", spec=vlm.spec)
     return classes.index(answer) if answer else -1
 
 

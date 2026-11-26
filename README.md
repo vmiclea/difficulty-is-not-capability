@@ -22,8 +22,8 @@ tables can be regenerated without calling a model.
 | `scripts/` | Scripts that query the models, freeze the results and draw the figures |
 | `src/vfmvlm/` | Shared package (data loading, models, prompts, cached artefacts) |
 | `configs/` | Dataset and model configuration (Hugging Face ids, Vertex AI model names) |
-| `tests/` | Regression test for the group-aware cross-fitting folds |
-| `docs/` | The protocol of the information-transfer extension, fixed before its runs |
+| `tests/` | Regression tests for the group-aware cross-fitting folds and for every answer parser |
+| `docs/` | The protocol of the information-transfer extension, fixed before its runs, and the answer-parsing rules of every task (`answer_parsing.md`) |
 
 Benchmark images and annotations are **not** included (see `LICENSE-DATA.md`).
 
@@ -69,7 +69,7 @@ In a fresh virtual environment installed only from this repository (`pip install
 - **Level 1**, offline: all 16 result tables in `outputs/results/` are regenerated identically.
 - **Level 2**, with the public benchmarks downloaded into an empty cache (plus the D³ annotations and the
   recognition datasets supplied through the environment variables above): the results of all other tasks
-  (`cells.csv`, 869 rows), the planner baselines and the price-sensitivity analysis are regenerated identically, and
+  (`cells.csv`, 875 rows), the planner baselines and the price-sensitivity analysis are regenerated identically, and
   `make_figures.py` reproduces the article's accuracy–cost frontier and correction/breakage figures pixel for pixel.
 
 Some article figures are designed versions of script output (the four-axes overview, the results map, the deferral

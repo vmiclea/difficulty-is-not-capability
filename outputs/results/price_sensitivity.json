@@ -129,14 +129,16 @@
   "actual": [
    "Grounding DINO + SAM",
    "text-only rewrite",
-   "VLM box + SAM"
+   "VLM box + SAM",
+   "hand-off: answer + confidence"
   ],
   "settings": {
    "API x0.5, GPU x1": {
     "front": [
      "Grounding DINO + SAM",
      "text-only rewrite",
-     "VLM box + SAM"
+     "VLM box + SAM",
+     "hand-off: answer + confidence"
     ],
     "joins": [],
     "leaves": []
@@ -145,7 +147,8 @@
     "front": [
      "Grounding DINO + SAM",
      "text-only rewrite",
-     "VLM box + SAM"
+     "VLM box + SAM",
+     "hand-off: answer + confidence"
     ],
     "joins": [],
     "leaves": []
@@ -154,7 +157,8 @@
     "front": [
      "Grounding DINO + SAM",
      "text-only rewrite",
-     "VLM box + SAM"
+     "VLM box + SAM",
+     "hand-off: answer + confidence"
     ],
     "joins": [],
     "leaves": []
@@ -164,22 +168,23 @@
      "Grounding DINO + SAM",
      "re-ranked specialist",
      "text-only rewrite",
-     "deferral to VLM box 80%",
-     "image-grounded rewrite",
-     "VLM box + SAM"
+     "hand-off: answer",
+     "hand-off: answer + confidence"
     ],
     "joins": [
-     "deferral to VLM box 80%",
-     "image-grounded rewrite",
+     "hand-off: answer",
      "re-ranked specialist"
     ],
-    "leaves": []
+    "leaves": [
+     "VLM box + SAM"
+    ]
    },
    "API x1, GPU x0.5": {
     "front": [
      "Grounding DINO + SAM",
      "text-only rewrite",
-     "VLM box + SAM"
+     "VLM box + SAM",
+     "hand-off: answer + confidence"
     ],
     "joins": [],
     "leaves": []
@@ -188,7 +193,8 @@
     "front": [
      "Grounding DINO + SAM",
      "text-only rewrite",
-     "VLM box + SAM"
+     "VLM box + SAM",
+     "hand-off: answer + confidence"
     ],
     "joins": [],
     "leaves": []

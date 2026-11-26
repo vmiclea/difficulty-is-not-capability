@@ -8,9 +8,7 @@
 {"id": "3191_350", "raw": "D", "choice": "split", "input_tokens": 2025, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "4468_139", "raw": "A", "choice": "specialist", "input_tokens": 2029, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "4468_140", "raw": "A", "choice": "specialist", "input_tokens": 2034, "output_tokens": 1, "reasoning_tokens": 0}
-{"id": "4468_141", "raw": "The best pipeline for this request is **A**. Here's why:\n\nThe request asks for \"a person with tennis rackets and feet off the ground.\" The image clearly shows a person holding a tennis racket, but the", "choice": "vlm", "input_tokens": 2029, "output_tokens": 256, "reasoning_tokens": 0}
 {"id": "4468_363", "raw": "D", "choice": "split", "input_tokens": 2031, "output_tokens": 1, "reasoning_tokens": 0}
-{"id": "6859_208", "raw": "The user is looking for a \"mailbox marked with numbers\". The image contains a mailbox, but the text on it says \"NOT FOR DEPOSIT OF MAIL\", not numbers.\n\nLet's analyze the pipelines:\n\n*   **A. Open-voca", "choice": "specialist", "input_tokens": 1507, "output_tokens": 256, "reasoning_tokens": 0}
 {"id": "6859_209", "raw": "A", "choice": "specialist", "input_tokens": 1505, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "6859_210", "raw": "A", "choice": "specialist", "input_tokens": 1505, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "6859_386", "raw": "A", "choice": "specialist", "input_tokens": 1508, "output_tokens": 1, "reasoning_tokens": 0}
@@ -96,12 +94,10 @@
 {"id": "2821_89", "raw": "A", "choice": "specialist", "input_tokens": 1505, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "2821_90", "raw": "A", "choice": "specialist", "input_tokens": 1509, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "2821_346", "raw": "A", "choice": "specialist", "input_tokens": 1510, "output_tokens": 1, "reasoning_tokens": 0}
-{"id": "7637_232", "raw": "The user is asking for a very specific pose of a \"black swan\".\n\n*   **Pipeline A (Grounding DINO + SigLIP 2):** Grounding DINO is good at detecting objects based on text descriptions, but \"head facing", "choice": "specialist", "input_tokens": 2025, "output_tokens": 256, "reasoning_tokens": 0}
 {"id": "7637_233", "raw": "D", "choice": "split", "input_tokens": 2024, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "7637_234", "raw": "A", "choice": "specialist", "input_tokens": 2021, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "7637_394", "raw": "D", "choice": "split", "input_tokens": 2024, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "4657_145", "raw": "A", "choice": "specialist", "input_tokens": 2025, "output_tokens": 1, "reasoning_tokens": 0}
-{"id": "4657_146", "raw": "The user is asking to identify a \"player who is ready to bat with both feet leaving the ground in the room\". This description contains several elements that are highly unlikely to be present in the gi", "choice": "specialist", "input_tokens": 2035, "output_tokens": 256, "reasoning_tokens": 0}
 {"id": "4657_147", "raw": "D", "choice": "split", "input_tokens": 2025, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "4657_365", "raw": "D", "choice": "split", "input_tokens": 2025, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "8178_247", "raw": "D", "choice": "split", "input_tokens": 1513, "output_tokens": 1, "reasoning_tokens": 0}
@@ -182,7 +178,6 @@
 {"id": "9965_417", "raw": "A", "choice": "specialist", "input_tokens": 2027, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "3757_115", "raw": "A", "choice": "specialist", "input_tokens": 2024, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "3757_116", "raw": "A", "choice": "specialist", "input_tokens": 2021, "output_tokens": 1, "reasoning_tokens": 0}
-{"id": "3757_117", "raw": "The user is asking to find \"a person sitting with a pen in his hand\".\n\nLet's analyze the image:\n- There is a person sitting.\n- The person is holding a piece of paper, not a pen.\n\nNow let's evaluate th", "choice": "specialist", "input_tokens": 2028, "output_tokens": 256, "reasoning_tokens": 0}
 {"id": "3757_355", "raw": "D", "choice": "split", "input_tokens": 2033, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "6306_193", "raw": "A", "choice": "specialist", "input_tokens": 1510, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "6306_194", "raw": "A", "choice": "specialist", "input_tokens": 1515, "output_tokens": 1, "reasoning_tokens": 0}
@@ -208,10 +203,7 @@
 {"id": "3959_122", "raw": "A", "choice": "specialist", "input_tokens": 1508, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "3959_123", "raw": "A", "choice": "specialist", "input_tokens": 1508, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "3959_357", "raw": "A", "choice": "specialist", "input_tokens": 1506, "output_tokens": 1, "reasoning_tokens": 0}
-{"id": "1727_52", "raw": "The user is asking to identify a specific interaction: \"a customer whose hair is being cut by barber\". This requires understanding the context of the scene and the actions of the people within it.\n\n* ", "choice": "specialist", "input_tokens": 2028, "output_tokens": 256, "reasoning_tokens": 0}
 {"id": "1727_53", "raw": "A", "choice": "specialist", "input_tokens": 2023, "output_tokens": 1, "reasoning_tokens": 0}
-{"id": "1727_54", "raw": "The user is asking to find \"cloth covering the barber\".\nLooking at the image, there is no barber visible, nor any cloth covering a barber. The image shows a wall with several signs, and a reflection o", "choice": "specialist", "input_tokens": 2023, "output_tokens": 256, "reasoning_tokens": 0}
-{"id": "1727_334", "raw": "The user is asking to find a specific object (\"a chair where no one is sitting in the barber shop\").\n\nLet's analyze the image and the request:\n- The image shows a wall with several signs and a reflect", "choice": "specialist", "input_tokens": 2030, "output_tokens": 256, "reasoning_tokens": 0}
 {"id": "4636_142", "raw": "A", "choice": "specialist", "input_tokens": 2027, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "4636_143", "raw": "A", "choice": "specialist", "input_tokens": 2024, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "4636_144", "raw": "A", "choice": "specialist", "input_tokens": 2028, "output_tokens": 1, "reasoning_tokens": 0}
@@ -235,7 +227,6 @@
 {"id": "9753_290", "raw": "A", "choice": "specialist", "input_tokens": 2027, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "9753_291", "raw": "D", "choice": "split", "input_tokens": 2028, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "9753_292", "raw": "A", "choice": "specialist", "input_tokens": 2028, "output_tokens": 1, "reasoning_tokens": 0}
-{"id": "9753_414", "raw": "The user is asking for a specific state of a person's interaction with an object (not touching the rope with both feet). This requires understanding the relationship between the person's feet and the ", "choice": "specialist", "input_tokens": 2031, "output_tokens": 256, "reasoning_tokens": 0}
 {"id": "5210_160", "raw": "A", "choice": "specialist", "input_tokens": 2025, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "5210_161", "raw": "A", "choice": "specialist", "input_tokens": 2025, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "5210_162", "raw": "A", "choice": "specialist", "input_tokens": 2029, "output_tokens": 1, "reasoning_tokens": 0}
@@ -288,10 +279,8 @@
 {"id": "1738_53", "raw": "A", "choice": "specialist", "input_tokens": 2023, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "1738_54", "raw": "D", "choice": "split", "input_tokens": 2023, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "1738_334", "raw": "A", "choice": "specialist", "input_tokens": 2030, "output_tokens": 1, "reasoning_tokens": 0}
-{"id": "3344_103", "raw": "The user is asking to identify \"an animal under the command of human\". Looking at the image, there are no animals present. The performers are humans.\n\nLet's evaluate the pipelines:\n\n*   **A. Grounding", "choice": "specialist", "input_tokens": 1510, "output_tokens": 256, "reasoning_tokens": 0}
 {"id": "3344_104", "raw": "A", "choice": "specialist", "input_tokens": 1507, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "3344_105", "raw": "A", "choice": "specialist", "input_tokens": 1512, "output_tokens": 1, "reasoning_tokens": 0}
-{"id": "3344_351", "raw": "The user is asking for a very specific type of person: one who is not touching the stage. This implies they are elevated or suspended.\n\n*   **Pipeline A (Grounding DINO + SigLIP 2):** Grounding DINO i", "choice": "specialist", "input_tokens": 1516, "output_tokens": 256, "reasoning_tokens": 0}
 {"id": "8476_255", "raw": "C", "choice": "vlm_think", "input_tokens": 2027, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "8476_256", "raw": "A", "choice": "specialist", "input_tokens": 2025, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "8476_257", "raw": "A", "choice": "specialist", "input_tokens": 2026, "output_tokens": 1, "reasoning_tokens": 0}
@@ -320,7 +309,6 @@
 {"id": "8167_248", "raw": "A", "choice": "specialist", "input_tokens": 1509, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "8167_249", "raw": "D", "choice": "split", "input_tokens": 1515, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "8167_399", "raw": "A", "choice": "specialist", "input_tokens": 1515, "output_tokens": 1, "reasoning_tokens": 0}
-{"id": "5262_163", "raw": "The user is asking for a \"wild lioness\". The image clearly shows a lion, but it appears to be a male lion due to its prominent mane. A lioness does not have a mane.\n\n*   **Pipeline A (Grounding DINO +", "choice": "specialist", "input_tokens": 2022, "output_tokens": 256, "reasoning_tokens": 0}
 {"id": "5262_164", "raw": "A", "choice": "specialist", "input_tokens": 2025, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "5262_165", "raw": "A", "choice": "specialist", "input_tokens": 2025, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "5262_371", "raw": "D", "choice": "split", "input_tokens": 2026, "output_tokens": 1, "reasoning_tokens": 0}
@@ -347,7 +335,6 @@
 {"id": "9567_287", "raw": "A", "choice": "specialist", "input_tokens": 2028, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "9567_288", "raw": "A", "choice": "specialist", "input_tokens": 2021, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "9567_289", "raw": "A", "choice": "specialist", "input_tokens": 2031, "output_tokens": 1, "reasoning_tokens": 0}
-{"id": "9567_413", "raw": "The user is asking for \"a person on the yoga mat who is not meditating\".\n\nPipeline A (Grounding DINO + SigLIP 2):\n- Grounding DINO is good at detecting \"person\" and \"yoga mat\". However, it's unlikely ", "choice": "specialist", "input_tokens": 2029, "output_tokens": 256, "reasoning_tokens": 0}
 {"id": "2933_91", "raw": "A", "choice": "specialist", "input_tokens": 2025, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "2933_92", "raw": "A", "choice": "specialist", "input_tokens": 2025, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "2933_93", "raw": "A", "choice": "specialist", "input_tokens": 2025, "output_tokens": 1, "reasoning_tokens": 0}
@@ -370,7 +357,6 @@
 {"id": "2440_342", "raw": "A", "choice": "specialist", "input_tokens": 1519, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "361_10", "raw": "A", "choice": "specialist", "input_tokens": 2023, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "361_11", "raw": "A", "choice": "specialist", "input_tokens": 2023, "output_tokens": 1, "reasoning_tokens": 0}
-{"id": "361_12", "raw": "The user is asking for \"the nearest dessert to the coffee cup\".\n\n1.  **Analyze the image:** The image shows an outdoor cafe setting with many tables and chairs. There are no coffee cups visible, and c", "choice": "specialist", "input_tokens": 2026, "output_tokens": 256, "reasoning_tokens": 0}
 {"id": "361_320", "raw": "A", "choice": "specialist", "input_tokens": 2023, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "8903_267", "raw": "D", "choice": "split", "input_tokens": 2030, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "8903_268", "raw": "A", "choice": "specialist", "input_tokens": 2025, "output_tokens": 1, "reasoning_tokens": 0}
@@ -406,7 +392,6 @@
 {"id": "3627_354", "raw": "A", "choice": "specialist", "input_tokens": 1511, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "321_10", "raw": "B", "choice": "vlm", "input_tokens": 1507, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "321_11", "raw": "A", "choice": "specialist", "input_tokens": 1507, "output_tokens": 1, "reasoning_tokens": 0}
-{"id": "321_12", "raw": "The user is asking to identify \"the nearest dessert to the coffee cup\".\n\nLet's analyze the image:\nThe image is a black and white, abstract-looking shot. It appears to be a close-up of a spiral stairca", "choice": "specialist", "input_tokens": 1510, "output_tokens": 256, "reasoning_tokens": 0}
 {"id": "321_320", "raw": "A", "choice": "specialist", "input_tokens": 1507, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "6294_193", "raw": "A", "choice": "specialist", "input_tokens": 2542, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "6294_194", "raw": "D", "choice": "split", "input_tokens": 2547, "output_tokens": 1, "reasoning_tokens": 0}
@@ -446,7 +431,6 @@
 {"id": "6004_378", "raw": "A", "choice": "specialist", "input_tokens": 2024, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "7995_241", "raw": "A", "choice": "specialist", "input_tokens": 1508, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "7995_242", "raw": "A", "choice": "specialist", "input_tokens": 1513, "output_tokens": 1, "reasoning_tokens": 0}
-{"id": "7995_243", "raw": "The user is asking to find \"a woman with dark glasses showing her eyes\". The image contains only sunglasses, and no people.\n\n*   **Pipeline A (Grounding DINO + SigLIP 2):** Grounding DINO is good at d", "choice": "specialist", "input_tokens": 1511, "output_tokens": 256, "reasoning_tokens": 0}
 {"id": "7995_397", "raw": "A", "choice": "specialist", "input_tokens": 1511, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "827_25", "raw": "A", "choice": "specialist", "input_tokens": 2026, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "827_26", "raw": "A", "choice": "specialist", "input_tokens": 2027, "output_tokens": 1, "reasoning_tokens": 0}
@@ -469,13 +453,11 @@
 {"id": "6842_210", "raw": "A", "choice": "specialist", "input_tokens": 1505, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "6842_386", "raw": "A", "choice": "specialist", "input_tokens": 1508, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "6989_211", "raw": "A", "choice": "specialist", "input_tokens": 1506, "output_tokens": 1, "reasoning_tokens": 0}
-{"id": "6989_212", "raw": "The user is asking for a specific action (\"bowing to eat grass\") from the deer. While a detector might find a deer, it won't understand the action. A VLM is much better suited for understanding action", "choice": "specialist", "input_tokens": 1508, "output_tokens": 149, "reasoning_tokens": 0}
 {"id": "6989_213", "raw": "A", "choice": "specialist", "input_tokens": 1505, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "6989_387", "raw": "A", "choice": "specialist", "input_tokens": 1507, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "4597_142", "raw": "A", "choice": "specialist", "input_tokens": 2027, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "4597_143", "raw": "A", "choice": "specialist", "input_tokens": 2024, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "4597_144", "raw": "A", "choice": "specialist", "input_tokens": 2028, "output_tokens": 1, "reasoning_tokens": 0}
-{"id": "4597_364", "raw": "The user is asking for a specific person in the image: \"a person standing at the table of table tennis who is not waving table tennis rackets\". This requires understanding the action of \"waving table ", "choice": "specialist", "input_tokens": 2035, "output_tokens": 256, "reasoning_tokens": 0}
 {"id": "1197_37", "raw": "A", "choice": "specialist", "input_tokens": 1505, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "1197_38", "raw": "A", "choice": "specialist", "input_tokens": 1510, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "1197_39", "raw": "A", "choice": "specialist", "input_tokens": 1505, "output_tokens": 1, "reasoning_tokens": 0}
@@ -503,7 +485,6 @@
 {"id": "4802_148", "raw": "D", "choice": "split", "input_tokens": 1510, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "4802_149", "raw": "A", "choice": "specialist", "input_tokens": 1506, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "4802_150", "raw": "A", "choice": "specialist", "input_tokens": 1509, "output_tokens": 1, "reasoning_tokens": 0}
-{"id": "4802_366", "raw": "The user is asking for a person who is *not* standing upright. In the image, there is clearly a person standing upright on skis. This is a negative condition (\"not standing upright\") that VLMs often s", "choice": "specialist", "input_tokens": 1514, "output_tokens": 256, "reasoning_tokens": 0}
 {"id": "5815_178", "raw": "A", "choice": "specialist", "input_tokens": 2028, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "5815_179", "raw": "D", "choice": "split", "input_tokens": 2027, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "5815_180", "raw": "D", "choice": "split", "input_tokens": 2027, "output_tokens": 1, "reasoning_tokens": 0}
@@ -525,7 +506,6 @@
 {"id": "4937_156", "raw": "A", "choice": "specialist", "input_tokens": 2027, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "4937_368", "raw": "C", "choice": "vlm_think", "input_tokens": 2029, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "6961_211", "raw": "A", "choice": "specialist", "input_tokens": 1506, "output_tokens": 1, "reasoning_tokens": 0}
-{"id": "6961_212", "raw": "The user is asking for a specific action (\"bowing to eat grass\") from the deer. This requires understanding the posture and intent, which is beyond the capabilities of a simple open-vocabulary detecto", "choice": "specialist", "input_tokens": 1508, "output_tokens": 256, "reasoning_tokens": 0}
 {"id": "6961_213", "raw": "A", "choice": "specialist", "input_tokens": 1505, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "6961_387", "raw": "A", "choice": "specialist", "input_tokens": 1507, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "8171_247", "raw": "A", "choice": "specialist", "input_tokens": 2029, "output_tokens": 1, "reasoning_tokens": 0}
@@ -608,7 +588,6 @@
 {"id": "3277_351", "raw": "D", "choice": "split", "input_tokens": 2032, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "1020_31", "raw": "A", "choice": "specialist", "input_tokens": 1513, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "1020_32", "raw": "D", "choice": "split", "input_tokens": 1511, "output_tokens": 1, "reasoning_tokens": 0}
-{"id": "1020_33", "raw": "The user is asking to identify a \"person who touches books in the library.\" This implies looking for a human figure actively interacting with the books.\n\n*   **Pipeline A (Grounding DINO + SigLIP 2):*", "choice": "specialist", "input_tokens": 1511, "output_tokens": 256, "reasoning_tokens": 0}
 {"id": "1020_327", "raw": "A", "choice": "specialist", "input_tokens": 1508, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "7347_223", "raw": "A", "choice": "specialist", "input_tokens": 2026, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "7347_224", "raw": "A", "choice": "specialist", "input_tokens": 2026, "output_tokens": 1, "reasoning_tokens": 0}
@@ -631,7 +610,6 @@
 {"id": "4588_144", "raw": "D", "choice": "split", "input_tokens": 2028, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "4588_364", "raw": "D", "choice": "split", "input_tokens": 2035, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "9871_296", "raw": "A", "choice": "specialist", "input_tokens": 2026, "output_tokens": 1, "reasoning_tokens": 0}
-{"id": "9871_297", "raw": "The user is asking for \"single parking space marked\". In the image, there are many cars parked in what appears to be an unpaved parking lot. There are no visible markings on the ground to delineate in", "choice": "specialist", "input_tokens": 2023, "output_tokens": 256, "reasoning_tokens": 0}
 {"id": "9871_298", "raw": "D", "choice": "split", "input_tokens": 2023, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "9871_416", "raw": "A", "choice": "specialist", "input_tokens": 2028, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "7032_214", "raw": "A", "choice": "specialist", "input_tokens": 1507, "output_tokens": 1, "reasoning_tokens": 0}
@@ -647,13 +625,10 @@
 {"id": "2382_78", "raw": "A", "choice": "specialist", "input_tokens": 2031, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "2382_342", "raw": "A", "choice": "specialist", "input_tokens": 2035, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "3467_106", "raw": "A", "choice": "specialist", "input_tokens": 1512, "output_tokens": 1, "reasoning_tokens": 0}
-{"id": "3467_107", "raw": "The user is asking to find \"a person holding animals\".\nLooking at the image, there are two people, but neither of them is holding any animals.\n\nPipeline A (Grounding DINO + SigLIP 2):\n- Grounding DINO", "choice": "specialist", "input_tokens": 1507, "output_tokens": 256, "reasoning_tokens": 0}
 {"id": "3467_108", "raw": "A", "choice": "specialist", "input_tokens": 1508, "output_tokens": 1, "reasoning_tokens": 0}
-{"id": "3467_352", "raw": "The user is asking for a specific interaction between two people: one person hugging another without touching their face. This requires understanding the pose and relationship between the individuals,", "choice": "specialist", "input_tokens": 1516, "output_tokens": 256, "reasoning_tokens": 0}
 {"id": "4996_154", "raw": "A", "choice": "specialist", "input_tokens": 2024, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "4996_155", "raw": "D", "choice": "split", "input_tokens": 2025, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "4996_156", "raw": "D", "choice": "split", "input_tokens": 2027, "output_tokens": 1, "reasoning_tokens": 0}
-{"id": "4996_368", "raw": "The user is asking for a very specific condition: \"a gymnast who is not touching anything in the air\".\n\nPipeline A (Grounding DINO + SigLIP 2):\n- Grounding DINO might detect \"gymnast\" but it's unlikel", "choice": "specialist", "input_tokens": 2029, "output_tokens": 256, "reasoning_tokens": 0}
 {"id": "7210_220", "raw": "A", "choice": "specialist", "input_tokens": 2021, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "7210_221", "raw": "A", "choice": "specialist", "input_tokens": 2024, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "7210_222", "raw": "A", "choice": "specialist", "input_tokens": 2025, "output_tokens": 1, "reasoning_tokens": 0}
@@ -688,7 +663,6 @@
 {"id": "9518_284", "raw": "D", "choice": "split", "input_tokens": 2030, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "9518_285", "raw": "A", "choice": "specialist", "input_tokens": 2024, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "9518_286", "raw": "D", "choice": "split", "input_tokens": 2032, "output_tokens": 1, "reasoning_tokens": 0}
-{"id": "9518_412", "raw": "The user is asking for a specific type of person: one wearing a helmet and sling equipment but *not* actively on the sling. This requires understanding the state of the person relative to the equipmen", "choice": "specialist", "input_tokens": 2034, "output_tokens": 256, "reasoning_tokens": 0}
 {"id": "3425_106", "raw": "A", "choice": "specialist", "input_tokens": 1512, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "3425_107", "raw": "A", "choice": "specialist", "input_tokens": 1507, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "3425_108", "raw": "A", "choice": "specialist", "input_tokens": 1508, "output_tokens": 1, "reasoning_tokens": 0}
@@ -700,7 +674,6 @@
 {"id": "10173_305", "raw": "A", "choice": "specialist", "input_tokens": 2031, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "10173_306", "raw": "D", "choice": "split", "input_tokens": 2028, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "10173_307", "raw": "A", "choice": "specialist", "input_tokens": 2030, "output_tokens": 1, "reasoning_tokens": 0}
-{"id": "10173_419", "raw": "The user is asking for a very specific pose and action (\"kneels on one knee and proposes but has nothing in his hand\"). This is a nuanced request that a simple open-vocabulary detector might struggle ", "choice": "specialist", "input_tokens": 2034, "output_tokens": 256, "reasoning_tokens": 0}
 {"id": "3855_118", "raw": "A", "choice": "specialist", "input_tokens": 1510, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "3855_119", "raw": "A", "choice": "specialist", "input_tokens": 1513, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "3855_120", "raw": "A", "choice": "specialist", "input_tokens": 1511, "output_tokens": 1, "reasoning_tokens": 0}
@@ -739,7 +712,6 @@
 {"id": "5238_371", "raw": "C", "choice": "vlm_think", "input_tokens": 1510, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "4912_151", "raw": "B", "choice": "vlm", "input_tokens": 2025, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "4912_152", "raw": "A", "choice": "specialist", "input_tokens": 2024, "output_tokens": 1, "reasoning_tokens": 0}
-{"id": "4912_153", "raw": "The user is asking for a \"surfboard touched by human hands\". This implies a need to infer past interaction, which is a complex semantic understanding beyond simple object detection.\n\n*   **A. Groundin", "choice": "specialist", "input_tokens": 2025, "output_tokens": 256, "reasoning_tokens": 0}
 {"id": "4912_367", "raw": "D", "choice": "split", "input_tokens": 2025, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "3830_118", "raw": "A", "choice": "specialist", "input_tokens": 2026, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "3830_119", "raw": "A", "choice": "specialist", "input_tokens": 2029, "output_tokens": 1, "reasoning_tokens": 0}
@@ -759,18 +731,14 @@
 {"id": "8195_399", "raw": "A", "choice": "specialist", "input_tokens": 2031, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "7138_217", "raw": "B", "choice": "vlm", "input_tokens": 1512, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "7138_218", "raw": "A", "choice": "specialist", "input_tokens": 1508, "output_tokens": 1, "reasoning_tokens": 0}
-{"id": "7138_219", "raw": "The user is asking for a very specific and somewhat unusual condition: \"a woodpecker with only its head exposed.\"\n\nLet's analyze the image and the request:\nThe image clearly shows a woodpecker, but it", "choice": "specialist", "input_tokens": 1511, "output_tokens": 256, "reasoning_tokens": 0}
 {"id": "7138_389", "raw": "B", "choice": "vlm", "input_tokens": 1513, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "9405_281", "raw": "A", "choice": "specialist", "input_tokens": 2026, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "9405_282", "raw": "A", "choice": "specialist", "input_tokens": 2027, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "9405_283", "raw": "A", "choice": "specialist", "input_tokens": 2030, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "9405_411", "raw": "A", "choice": "specialist", "input_tokens": 2028, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "4693_145", "raw": "A", "choice": "specialist", "input_tokens": 2025, "output_tokens": 1, "reasoning_tokens": 0}
-{"id": "4693_146", "raw": "The user is asking to identify a \"player who is ready to bat with both feet leaving the ground in the room\". This description is highly specific and contains elements that are not present in the image", "choice": "specialist", "input_tokens": 2035, "output_tokens": 256, "reasoning_tokens": 0}
 {"id": "4693_147", "raw": "A", "choice": "specialist", "input_tokens": 2025, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "4693_365", "raw": "A", "choice": "specialist", "input_tokens": 2025, "output_tokens": 1, "reasoning_tokens": 0}
-{"id": "10224_305", "raw": "The user is asking for a very specific action: \"a person who kneels down to propose to the opposite sex.\" This requires a high level of semantic understanding and the ability to infer intent and conte", "choice": "specialist", "input_tokens": 1515, "output_tokens": 256, "reasoning_tokens": 0}
-{"id": "10224_306", "raw": "The user is asking to identify a person based on a very specific, unobservable past event (\"who was proposed to on one knee\"). This kind of information cannot be inferred from visual cues in the image", "choice": "specialist", "input_tokens": 1512, "output_tokens": 256, "reasoning_tokens": 0}
 {"id": "10224_307", "raw": "A", "choice": "specialist", "input_tokens": 1514, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "10224_419", "raw": "A", "choice": "specialist", "input_tokens": 1518, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "715_19", "raw": "A", "choice": "specialist", "input_tokens": 1508, "output_tokens": 1, "reasoning_tokens": 0}
@@ -804,25 +772,20 @@
 {"id": "8724_261", "raw": "A", "choice": "specialist", "input_tokens": 2030, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "8724_262", "raw": "A", "choice": "specialist", "input_tokens": 2024, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "8724_263", "raw": "A", "choice": "specialist", "input_tokens": 2030, "output_tokens": 1, "reasoning_tokens": 0}
-{"id": "8724_404", "raw": "The user is asking to identify a \"water polo player who is in the water but does not hold the ball\".\n\nLooking at the image, there are no individuals in the water. All the people are standing on the co", "choice": "specialist", "input_tokens": 2034, "output_tokens": 256, "reasoning_tokens": 0}
 {"id": "9048_273", "raw": "A", "choice": "specialist", "input_tokens": 2024, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "9048_274", "raw": "D", "choice": "split", "input_tokens": 2025, "output_tokens": 1, "reasoning_tokens": 0}
-{"id": "9048_275", "raw": "The user is asking for a \"surfboard in kite surfing\".\nLooking at the image, there is a kite in the sky and a person on the beach, but no visible surfboard. The person is standing on the sand, not on t", "choice": "specialist", "input_tokens": 2024, "output_tokens": 256, "reasoning_tokens": 0}
 {"id": "9048_408", "raw": "A", "choice": "specialist", "input_tokens": 2028, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "672_19", "raw": "A", "choice": "specialist", "input_tokens": 1508, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "672_20", "raw": "A", "choice": "specialist", "input_tokens": 1512, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "672_21", "raw": "A", "choice": "specialist", "input_tokens": 1508, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "672_323", "raw": "D", "choice": "split", "input_tokens": 1513, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "9361_281", "raw": "D", "choice": "split", "input_tokens": 2026, "output_tokens": 1, "reasoning_tokens": 0}
-{"id": "9361_282", "raw": "The user is asking to find \"a cyclist wearing a helmet on a bicycle\".\nLooking at the image, we can see part of a bicycle (handlebar and front wheel) but there is no cyclist visible, nor a helmet.\n\nLet", "choice": "specialist", "input_tokens": 2027, "output_tokens": 256, "reasoning_tokens": 0}
 {"id": "9361_283", "raw": "A", "choice": "specialist", "input_tokens": 2030, "output_tokens": 1, "reasoning_tokens": 0}
-{"id": "9361_411", "raw": "The user is asking for a \"helmeted cyclist without companions in the race\".\n\n1. **Analyze the image:** The image shows a first-person perspective from a bicycle on a dirt/muddy path through a forest. ", "choice": "specialist", "input_tokens": 2028, "output_tokens": 256, "reasoning_tokens": 0}
 {"id": "5848_178", "raw": "A", "choice": "specialist", "input_tokens": 2028, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "5848_179", "raw": "D", "choice": "split", "input_tokens": 2027, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "5848_180", "raw": "A", "choice": "specialist", "input_tokens": 2027, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "5848_376", "raw": "C", "choice": "vlm_think", "input_tokens": 2027, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "971_28", "raw": "A", "choice": "specialist", "input_tokens": 2027, "output_tokens": 1, "reasoning_tokens": 0}
-{"id": "971_29", "raw": "The user is asking to identify a \"blackboard or whiteboard with something pasted\".\n\nLet's analyze the image for this object.\nIn the background, there is a white board. On the left side of this whitebo", "choice": "specialist", "input_tokens": 2026, "output_tokens": 256, "reasoning_tokens": 0}
 {"id": "971_30", "raw": "D", "choice": "split", "input_tokens": 2026, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "971_326", "raw": "A", "choice": "specialist", "input_tokens": 2029, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "2396_76", "raw": "D", "choice": "split", "input_tokens": 1508, "output_tokens": 1, "reasoning_tokens": 0}
@@ -848,7 +811,6 @@
 {"id": "4246_130", "raw": "A", "choice": "specialist", "input_tokens": 2026, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "4246_131", "raw": "A", "choice": "specialist", "input_tokens": 2031, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "4246_132", "raw": "C", "choice": "vlm_think", "input_tokens": 2025, "output_tokens": 1, "reasoning_tokens": 0}
-{"id": "4246_360", "raw": "The user is asking to identify a baseball player *without* a cap on his head. Both players in the image are wearing helmets, which are a type of headwear. Therefore, there are no baseball players with", "choice": "specialist", "input_tokens": 2028, "output_tokens": 256, "reasoning_tokens": 0}
 {"id": "6794_205", "raw": "A", "choice": "specialist", "input_tokens": 2028, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "6794_206", "raw": "A", "choice": "specialist", "input_tokens": 2025, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "6794_207", "raw": "A", "choice": "specialist", "input_tokens": 2026, "output_tokens": 1, "reasoning_tokens": 0}
@@ -858,7 +820,6 @@
 {"id": "8248_252", "raw": "D", "choice": "split", "input_tokens": 1511, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "8248_400", "raw": "A", "choice": "specialist", "input_tokens": 1510, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "9782_293", "raw": "A", "choice": "specialist", "input_tokens": 2027, "output_tokens": 1, "reasoning_tokens": 0}
-{"id": "9782_294", "raw": "The request asks for \"motorcycle racing car running at a tilt\". The image clearly shows a stock car, which is a type of automobile, not a motorcycle. Therefore, the object described is not present in ", "choice": "specialist", "input_tokens": 2027, "output_tokens": 256, "reasoning_tokens": 0}
 {"id": "9782_295", "raw": "A", "choice": "specialist", "input_tokens": 2025, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "9782_415", "raw": "D", "choice": "split", "input_tokens": 2025, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "1926_61", "raw": "D", "choice": "split", "input_tokens": 2024, "output_tokens": 1, "reasoning_tokens": 0}
@@ -866,13 +827,11 @@
 {"id": "1926_63", "raw": "A", "choice": "specialist", "input_tokens": 2027, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "1926_337", "raw": "A", "choice": "specialist", "input_tokens": 2023, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "3914_121", "raw": "A", "choice": "specialist", "input_tokens": 2025, "output_tokens": 1, "reasoning_tokens": 0}
-{"id": "3914_122", "raw": "The user is asking to find \"a person around the chessboard\". Looking at the image, there are only chess pieces visible, and no people.\n\n*   **Pipeline A (Grounding DINO + SigLIP 2):** Grounding DINO i", "choice": "specialist", "input_tokens": 2024, "output_tokens": 256, "reasoning_tokens": 0}
 {"id": "3914_123", "raw": "A", "choice": "specialist", "input_tokens": 2024, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "3914_357", "raw": "A", "choice": "specialist", "input_tokens": 2022, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "5282_163", "raw": "A", "choice": "specialist", "input_tokens": 1506, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "5282_164", "raw": "A", "choice": "specialist", "input_tokens": 1509, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "5282_165", "raw": "A", "choice": "specialist", "input_tokens": 1509, "output_tokens": 1, "reasoning_tokens": 0}
-{"id": "5282_371", "raw": "The user is asking for a male lion that is *not* lying down. The image clearly shows a male lion *lying down* in the grass.\n\n*   **Pipeline A (Grounding DINO + SigLIP 2):** Grounding DINO might detect", "choice": "specialist", "input_tokens": 1510, "output_tokens": 256, "reasoning_tokens": 0}
 {"id": "4755_148", "raw": "D", "choice": "split", "input_tokens": 2026, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "4755_149", "raw": "B", "choice": "vlm", "input_tokens": 2022, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "4755_150", "raw": "A", "choice": "specialist", "input_tokens": 2025, "output_tokens": 1, "reasoning_tokens": 0}
@@ -880,7 +839,6 @@
 {"id": "8867_267", "raw": "A", "choice": "specialist", "input_tokens": 1514, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "8867_268", "raw": "A", "choice": "specialist", "input_tokens": 1509, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "8867_269", "raw": "A", "choice": "specialist", "input_tokens": 1512, "output_tokens": 1, "reasoning_tokens": 0}
-{"id": "8867_406", "raw": "The user is asking for a very specific and nuanced object: \"a kendo athlete without helmet\".\n\n*   **Pipeline A (Grounding DINO + SigLIP 2):** Grounding DINO is good at open-vocabulary detection, but \"", "choice": "specialist", "input_tokens": 1509, "output_tokens": 256, "reasoning_tokens": 0}
 {"id": "1353_40", "raw": "A", "choice": "specialist", "input_tokens": 1507, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "1353_41", "raw": "A", "choice": "specialist", "input_tokens": 1510, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "1353_42", "raw": "A", "choice": "specialist", "input_tokens": 1505, "output_tokens": 1, "reasoning_tokens": 0}
@@ -914,7 +872,6 @@
 {"id": "5563_174", "raw": "D", "choice": "split", "input_tokens": 2029, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "5563_374", "raw": "D", "choice": "split", "input_tokens": 2029, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "995_28", "raw": "A", "choice": "specialist", "input_tokens": 1511, "output_tokens": 1, "reasoning_tokens": 0}
-{"id": "995_29", "raw": "The user is looking for a \"blackboard or whiteboard with something pasted\".\n\nPipeline A (Grounding DINO + SigLIP 2):\n- Grounding DINO is good at detecting objects based on text prompts. It might detec", "choice": "specialist", "input_tokens": 1510, "output_tokens": 256, "reasoning_tokens": 0}
 {"id": "995_30", "raw": "A", "choice": "specialist", "input_tokens": 1510, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "995_326", "raw": "A", "choice": "specialist", "input_tokens": 1513, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "2129_67", "raw": "D", "choice": "split", "input_tokens": 1511, "output_tokens": 1, "reasoning_tokens": 0}
@@ -922,8 +879,6 @@
 {"id": "2129_69", "raw": "A", "choice": "specialist", "input_tokens": 1511, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "2129_339", "raw": "A", "choice": "specialist", "input_tokens": 1509, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "7371_223", "raw": "C", "choice": "vlm_think", "input_tokens": 1510, "output_tokens": 1, "reasoning_tokens": 0}
-{"id": "7371_224", "raw": "The user is asking for a \"dolphin completely out of the water\". In the provided image, the dolphin is clearly partially submerged in water. Therefore, there is no object matching the description.\n\nLet", "choice": "specialist", "input_tokens": 1510, "output_tokens": 256, "reasoning_tokens": 0}
-{"id": "7371_225", "raw": "The user is asking to find \"a dolphin doing the same action as other dolphins\". The image only contains one dolphin. Therefore, it's impossible for this dolphin to be doing the same action as *other* ", "choice": "specialist", "input_tokens": 1512, "output_tokens": 256, "reasoning_tokens": 0}
 {"id": "7371_391", "raw": "D", "choice": "split", "input_tokens": 1512, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "908_25", "raw": "B", "choice": "vlm", "input_tokens": 2026, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "908_26", "raw": "D", "choice": "split", "input_tokens": 2027, "output_tokens": 1, "reasoning_tokens": 0}
@@ -943,13 +898,58 @@
 {"id": "4641_364", "raw": "A", "choice": "specialist", "input_tokens": 2035, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "6922_211", "raw": "A", "choice": "specialist", "input_tokens": 2022, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "6922_212", "raw": "A", "choice": "specialist", "input_tokens": 2024, "output_tokens": 1, "reasoning_tokens": 0}
-{"id": "6922_213", "raw": "The user is looking for a \"running deer\".\nIn the image, there is a deer, but it is standing still, not running.\n\nPipeline A: Grounding DINO is good at detecting objects based on text descriptions. How", "choice": "specialist", "input_tokens": 2021, "output_tokens": 256, "reasoning_tokens": 0}
 {"id": "6922_387", "raw": "A", "choice": "specialist", "input_tokens": 2023, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "8186_247", "raw": "A", "choice": "specialist", "input_tokens": 1513, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "8186_248", "raw": "A", "choice": "specialist", "input_tokens": 1509, "output_tokens": 1, "reasoning_tokens": 0}
-{"id": "8186_249", "raw": "The user is asking for \"volleyball players on the beach with their feet off the ground\".\nLooking at the image, there is one volleyball player on the beach. However, her feet are clearly on the ground.", "choice": "specialist", "input_tokens": 1515, "output_tokens": 256, "reasoning_tokens": 0}
 {"id": "8186_399", "raw": "A", "choice": "specialist", "input_tokens": 1515, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "944_28", "raw": "A", "choice": "specialist", "input_tokens": 1511, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "944_29", "raw": "A", "choice": "specialist", "input_tokens": 1510, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "944_30", "raw": "A", "choice": "specialist", "input_tokens": 1510, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "944_326", "raw": "A", "choice": "specialist", "input_tokens": 1513, "output_tokens": 1, "reasoning_tokens": 0}
+{"id": "4468_141", "raw": "A", "choice": "specialist", "input_tokens": 2029, "output_tokens": 1, "reasoning_tokens": 0}
+{"id": "6859_208", "raw": "The user is looking for a \"mailbox marked with numbers\". The image contains a mailbox, but the text on it says \"NOT FOR DEPOSIT OF MAIL\", not numbers.\n\nLet's analyze the pipelines:\n\n*   **A. Open-vocabulary detector (Grounding DINO) with image-text verification (SigLIP 2):**\n    *   Grounding DINO might detect \"mailbox\" based on the visual cues.\n    *   However, the prompt specifies \"marked with numbers\". Grounding DINO might struggle with this specific attribute (\"marked with numbers\") as it's not a common object class. Even if it detects \"mailbox\", SigLIP 2 would then compare the detected region with \"mailbox marked with numbers\". Since the text is \"NOT FOR DEPOSIT OF MAIL\", SigLIP 2 is unlikely to verify it as \"marked with numbers\". This pipeline is good for detecting objects and verifying attributes, but the \"marked with numbers\" is a very specific textual attribute that might be hard for a general detector to handle.\n\n*   **B. VLM (Gemini 2.5 Flash, no thinking):**\n    *   A VLM can directly understand the image content and the textual prompt", "choice": "specialist", "input_tokens": 1507, "output_tokens": 256, "reasoning_tokens": 0}
+{"id": "7637_232", "raw": "The user is asking for a very specific pose of a \"black swan\".\n\n*   **Pipeline A (Grounding DINO + SigLIP 2):** Grounding DINO is good at detecting objects based on text descriptions, but \"head facing back\" is a nuanced pose that it might struggle with. SigLIP 2 might help refine the detection, but the initial detection might be too broad.\n*   **Pipeline B (VLM - no thinking):** A VLM like Gemini 2.5 Flash is generally good at understanding objects and their attributes, including poses. Without thinking, it might still be able to identify the specific pose.\n*   **Pipeline C (VLM - with thinking):** With a thinking budget, the VLM can analyze the image more deeply, compare the swan's head orientation to the description, and make a more accurate judgment. This is the most robust option for such a detailed request.\n*   **Pipeline D (Detector + SigLIP 2 then VLM):** This pipeline first checks for \"black swan\" and then uses the VLM. While it might correctly identify \"black swan,\" the VLM would still need to determine the \"head facing back\" part. This is", "choice": "split", "input_tokens": 2025, "output_tokens": 256, "reasoning_tokens": 0}
+{"id": "4657_146", "raw": "D", "choice": "split", "input_tokens": 2035, "output_tokens": 1, "reasoning_tokens": 0}
+{"id": "3757_117", "raw": "The user is asking to find \"a person sitting with a pen in his hand\".\n\nPipeline A (Grounding DINO + SigLIP 2):\n- Grounding DINO is good at detecting objects based on text descriptions. It might detect \"person\" and \"hand\".\n- However, the description specifies \"a pen in his hand\". There is no pen visible in the image.\n- SigLIP 2 would then verify the detected objects against the full description. Since there's no pen, it's unlikely to confirm the presence of \"a person sitting with a pen in his hand\".\n- This pipeline might incorrectly detect a person and then fail to verify the \"pen\" part, leading to a \"none\" answer, which is correct. Or it might detect a person and then fail to verify the \"pen\" part, leading to a \"none\" answer, which is correct.\n\nPipeline B (Gemini 2.5 Flash, no thinking):\n- Gemini 2.5 Flash is a VLM that can directly answer the request.\n- It can identify the person and their posture.\n- It can also identify the absence of a pen.\n- Without thinking, it might be prone to hallucination", "choice": "vlm", "input_tokens": 2028, "output_tokens": 256, "reasoning_tokens": 0}
+{"id": "1727_52", "raw": "The user is asking to identify \"a customer whose hair is being cut by barber\".\n\nLooking at the image, there are two people visible in the reflection of what appears to be a mirror or a doorway. Neither of them appears to be having their hair cut, nor is there a barber visible. They seem to be wearing helmets, possibly in a retail or recreational setting.\n\nLet's evaluate the pipelines:\n\n*   **A. Grounding DINO + SigLIP 2:** An open-vocabulary detector might struggle with the nuanced concept of \"hair being cut by a barber\" as it's an activity rather than a distinct object. While it might detect \"person\" or \"customer,\" it's unlikely to accurately identify the specific action. SigLIP 2 would then verify if the detected person matches the description, which is unlikely to be true here.\n*   **B. VLM (Gemini 2.5 Flash, no thinking):** A VLM can understand complex scenes and relationships. Without thinking, it might quickly scan for people and the activity. Given the absence of the described scene, it should correctly report none.\n*   **C. VLM (Gemini 2.5 Flash, with thinking budget", "choice": "vlm_think", "input_tokens": 2028, "output_tokens": 256, "reasoning_tokens": 0}
+{"id": "1727_54", "raw": "A", "choice": "specialist", "input_tokens": 2023, "output_tokens": 1, "reasoning_tokens": 0}
+{"id": "1727_334", "raw": "The user is asking to find a specific object (\"a chair where no one is sitting in the barber shop\") in the image.\n\nLet's analyze the image:\n- The image shows a wall with several signs.\n- Below the signs, there's a reflection in what appears to be a mirror, showing the interior of a room.\n- In the reflection, there are two people, and various items on shelves and walls.\n- It's not immediately clear if the room is a barber shop. There are no obvious barber chairs or typical barber shop equipment visible.\n\nNow let's evaluate the pipelines:\n\n*   **A. Grounding DINO with SigLIP 2:**\n    *   Grounding DINO is good at open-vocabulary detection. It might be able to detect \"chair\".\n    *   However, adding the context \"where no one is sitting in the barber shop\" makes it very complex for a detector. \"No one is sitting\" is a state, and \"in the barber shop\" requires scene understanding.\n    *   SigLIP 2 for verification might help, but the initial detection would likely be poor for such a nuanced query.\n\n*   **B. VLM (", "choice": "vlm", "input_tokens": 2030, "output_tokens": 256, "reasoning_tokens": 0}
+{"id": "9753_414", "raw": "D", "choice": "split", "input_tokens": 2031, "output_tokens": 1, "reasoning_tokens": 0}
+{"id": "3344_103", "raw": "A", "choice": "specialist", "input_tokens": 1510, "output_tokens": 1, "reasoning_tokens": 0}
+{"id": "3344_351", "raw": "D", "choice": "split", "input_tokens": 1516, "output_tokens": 1, "reasoning_tokens": 0}
+{"id": "5262_163", "raw": "A", "choice": "specialist", "input_tokens": 2022, "output_tokens": 1, "reasoning_tokens": 0}
+{"id": "9567_413", "raw": "A", "choice": "specialist", "input_tokens": 2029, "output_tokens": 1, "reasoning_tokens": 0}
+{"id": "361_12", "raw": "A", "choice": "specialist", "input_tokens": 2026, "output_tokens": 1, "reasoning_tokens": 0}
+{"id": "321_12", "raw": "A", "choice": "specialist", "input_tokens": 1510, "output_tokens": 1, "reasoning_tokens": 0}
+{"id": "7995_243", "raw": "The user is asking for \"a woman with dark glasses showing her eyes\". This is a complex request that involves identifying a person, their gender, the type of glasses, and a specific detail about their eyes being visible through the glasses.\n\nLet's analyze the image and the pipelines:\n\n*   **Image Analysis:** The image shows four pairs of sunglasses. There is no woman, nor any person, visible in the image.\n\n*   **Pipeline A (Grounding DINO + SigLIP 2):**\n    *   Grounding DINO is an open-vocabulary detector. It might detect \"dark glasses\" or \"sunglasses\". However, it's unlikely to detect \"woman\" or \"eyes\" in an image where they are not present.\n    *   SigLIP 2 is for image-text verification. If Grounding DINO somehow produced a box for \"woman\" (which it shouldn't), SigLIP 2 would then evaluate if that box truly contains a woman with dark glasses showing her eyes. Since there's no woman, this pipeline will likely fail to find anything relevant to the \"woman\" part of the query. It might detect \"dark glasses\" but won't connect it to a", "choice": "specialist", "input_tokens": 1511, "output_tokens": 256, "reasoning_tokens": 0}
+{"id": "6989_212", "raw": "C", "choice": "vlm_think", "input_tokens": 1508, "output_tokens": 1, "reasoning_tokens": 0}
+{"id": "4597_364", "raw": "D", "choice": "split", "input_tokens": 2035, "output_tokens": 1, "reasoning_tokens": 0}
+{"id": "4802_366", "raw": "A", "choice": "specialist", "input_tokens": 1514, "output_tokens": 1, "reasoning_tokens": 0}
+{"id": "6961_212", "raw": "A", "choice": "specialist", "input_tokens": 1508, "output_tokens": 1, "reasoning_tokens": 0}
+{"id": "1020_33", "raw": "The user is asking to identify a \"person who touches books in the library.\" This implies looking for a human figure interacting with the books.\n\n*   **Pipeline A (Grounding DINO + SigLIP 2):** Grounding DINO is good at detecting objects based on text prompts. It might detect \"person\" and \"books,\" but it's unlikely to accurately identify the *action* of \"touching books\" or the *context* of \"in the library\" as a single entity. It would likely return separate boxes for people and books, and SigLIP 2 might struggle to verify the complex relationship.\n*   **Pipeline B (VLM - no thinking):** A VLM like Gemini 2.5 Flash can understand more complex queries than a simple object detector. It might be able to infer the action and context. However, without a thinking budget, it might miss subtle cues or misinterpret the scene if no one is explicitly touching books.\n*   **Pipeline C (VLM - with thinking):** With a thinking budget, the VLM can analyze the image more deeply. It can look for human figures, then analyze their posture and proximity to books to determine if they are \"touching books.\" It", "choice": "vlm_think", "input_tokens": 1511, "output_tokens": 256, "reasoning_tokens": 0}
+{"id": "9871_297", "raw": "A", "choice": "specialist", "input_tokens": 2023, "output_tokens": 1, "reasoning_tokens": 0}
+{"id": "3467_107", "raw": "A", "choice": "specialist", "input_tokens": 1507, "output_tokens": 1, "reasoning_tokens": 0}
+{"id": "3467_352", "raw": "The user is asking for a specific interaction between two people: one person hugging another without touching their face. This requires understanding the pose and relationship between the individuals, which is a nuanced task.\n\nLet's analyze the pipelines:\n\n*   **A. Open-vocabulary detector (Grounding DINO) with image-text verification (SigLIP 2):** Grounding DINO is good at detecting objects based on text prompts, but \"hugs another person but doesn't touch his face\" is a complex relational description. It might detect \"person\" but struggle with the \"hugs\" and \"doesn't touch face\" part. SigLIP 2 would then verify the detected boxes, but its ability to confirm such a nuanced interaction is limited. It's unlikely to accurately identify this specific action.\n\n*   **B. VLM (Gemini 2.5 Flash, no thinking) returns the boxes:** A VLM without a thinking budget might struggle with the subtlety of \"doesn't touch his face.\" It can likely identify people and perhaps even a hugging pose, but the negative constraint (\"doesn't touch his face\") requires more careful analysis.\n\n*   **C. The same VLM with a 1", "choice": "vlm_think", "input_tokens": 1516, "output_tokens": 256, "reasoning_tokens": 0}
+{"id": "4996_368", "raw": "A", "choice": "specialist", "input_tokens": 2029, "output_tokens": 1, "reasoning_tokens": 0}
+{"id": "9518_412", "raw": "D", "choice": "split", "input_tokens": 2034, "output_tokens": 1, "reasoning_tokens": 0}
+{"id": "10173_419", "raw": "C", "choice": "vlm_think", "input_tokens": 2034, "output_tokens": 1, "reasoning_tokens": 0}
+{"id": "4912_153", "raw": "A", "choice": "specialist", "input_tokens": 2025, "output_tokens": 1, "reasoning_tokens": 0}
+{"id": "7138_219", "raw": "D", "choice": "split", "input_tokens": 1511, "output_tokens": 1, "reasoning_tokens": 0}
+{"id": "4693_146", "raw": "A", "choice": "specialist", "input_tokens": 2035, "output_tokens": 1, "reasoning_tokens": 0}
+{"id": "10224_305", "raw": "A", "choice": "specialist", "input_tokens": 1515, "output_tokens": 1, "reasoning_tokens": 0}
+{"id": "10224_306", "raw": "The user is asking to identify a person based on a very specific, unobservable past event (\"who was proposed to on one knee\"). This information is not visually present in the image.\n\n*   **Pipeline A (Grounding DINO + SigLIP 2):** Open-vocabulary detectors and image-text verification models rely on visual cues. They cannot infer past events or relationships.\n*   **Pipeline B (VLM, no thinking):** A VLM without thinking would also primarily rely on visual information. It cannot know the history of the person in the image.\n*   **Pipeline C (VLM, with thinking):** Even with a thinking budget, a VLM cannot invent information that is not visually present or infer complex, unobservable past events like a marriage proposal from a single image of a person walking on a trail.\n*   **Pipeline D (Detector + SigLIP 2, then VLM):** This pipeline would first fail to detect anything related to \"proposed to on one knee\" and then the VLM would also not be able to identify such a person.\n\nSince the requested information is not visually discernible from the image, no pipeline can correctly identify \"the person who was proposed to on one knee.\" All", "choice": "split", "input_tokens": 1512, "output_tokens": 256, "reasoning_tokens": 0}
+{"id": "8724_404", "raw": "The user is asking to identify a \"water polo player who is in the water but does not hold the ball\".\n\nLooking at the image, there are no individuals in the water. All the people are standing on the concrete area next to the pool. Therefore, there are no objects matching the description.\n\nPipeline A (Grounding DINO + SigLIP 2) is an open-vocabulary detector. While it might detect \"water polo player\" or \"person in water\", it's unlikely to accurately combine these conditions and then verify the absence of a ball, especially if no one is in the water. It might produce false positives or miss the nuance of \"in the water\".\n\nPipeline B (VLM without thinking) could potentially understand the request. However, without a thinking budget, it might struggle with the multiple conditions (\"in the water\", \"not holding the ball\") and the fact that no one is in the water. It might hallucinate or incorrectly identify someone.\n\nPipeline C (VLM with thinking) would be the most robust. The VLM can analyze the image, understand that no one is in the water, and therefore correctly conclude that no object matches the description. The thinking budget would allow it to process the conditions logically.", "choice": "vlm_think", "input_tokens": 2034, "output_tokens": 256, "reasoning_tokens": 0}
+{"id": "9048_275", "raw": "The user is asking for a \"surfboard in kite surfing\". Looking at the image, there is a kite in the sky and a person on the beach, but no visible surfboard.\n\n*   **Pipeline A (Grounding DINO + SigLIP 2):** Grounding DINO is good at open-vocabulary detection. It might detect the kite and the person, but \"surfboard in kite surfing\" is a specific object that is not present. It's unlikely to hallucinate a surfboard. If it doesn't detect a surfboard, SigLIP 2 would confirm its absence. This pipeline is likely to correctly report that there is none.\n\n*   **Pipeline B (Gemini 2.5 Flash, no thinking):** A VLM without thinking might struggle with the nuance of \"surfboard *in* kite surfing\" if there's no actual surfboard. It might incorrectly associate the kite and person with the concept and hallucinate a box, or it might correctly identify the absence. Its performance can be less reliable for non-present objects.\n\n*   **Pipeline C (Gemini 2.5 Flash, with thinking):** With a thinking budget, the VLM would be more likely to carefully analyze the scene and", "choice": "vlm_think", "input_tokens": 2024, "output_tokens": 256, "reasoning_tokens": 0}
+{"id": "9361_282", "raw": "A", "choice": "specialist", "input_tokens": 2027, "output_tokens": 1, "reasoning_tokens": 0}
+{"id": "9361_411", "raw": "A", "choice": "specialist", "input_tokens": 2028, "output_tokens": 1, "reasoning_tokens": 0}
+{"id": "971_29", "raw": "The user is asking to identify a \"blackboard or whiteboard with something pasted\".\n\nLet's analyze the image for this object.\nIn the background, there is a white board. On this whiteboard, there are several posters pasted:\n- A blue poster with a large question mark and the text \"THE MYSTERY SPOT\".\n- An orange poster with \"MAGICAL!\" written on it.\n- A purple poster with \"Write!\" written on it.\n\nThis clearly matches the description \"a blackboard or whiteboard with something pasted\".\n\nNow let's evaluate the pipelines:\n\nA. **Grounding DINO + SigLIP 2**:\n    - Grounding DINO is good at open-vocabulary detection. It might detect \"whiteboard\" and \"poster\".\n    - The challenge is combining these two concepts (\"whiteboard\" AND \"something pasted\") and ensuring the \"pasted\" part is correctly interpreted as posters on the board. SigLIP 2 would then verify if the detected region matches the full description. This pipeline has a good chance of success.\n\nB. **VLM (Gemini 2.5 Flash, no thinking)**:\n    - A VLM can directly understand the complex query. It should", "choice": "specialist", "input_tokens": 2026, "output_tokens": 256, "reasoning_tokens": 0}
+{"id": "4246_360", "raw": "The user is asking to identify a baseball player *without* a cap on his head.\n\nPipeline A (Grounding DINO + SigLIP 2): Grounding DINO is good at detecting objects based on text prompts. However, the \"without a cap\" part is a negative constraint, which can be tricky for open-vocabulary detectors. It might detect all baseball players and then SigLIP would have to filter them, which it might not be good at for negative conditions.\n\nPipeline B (VLM without thinking): A VLM can understand the concept of \"baseball player\" and \"without a cap.\" It might be able to directly identify if such a player exists.\n\nPipeline C (VLM with thinking): With a thinking budget, the VLM can analyze the image more thoroughly, understand the negative constraint, and confirm if any of the players fit the description. This is likely to be more accurate for a nuanced request like this.\n\nPipeline D (Detector + SigLIP 2 then VLM): This pipeline would first try to detect \"baseball player without a cap\" which, as mentioned for A, is difficult for the detector. If it fails to detect, the VLM won't even be called. If it detects something,", "choice": "specialist", "input_tokens": 2028, "output_tokens": 256, "reasoning_tokens": 0}
+{"id": "9782_294", "raw": "The request asks for \"motorcycle racing car running at a tilt\". The image clearly shows a stock car, which is a type of automobile, not a motorcycle. Therefore, the object described is not present in the image.\n\nPipeline A (Grounding DINO + SigLIP 2) is an open-vocabulary detector. It might detect \"racing car\" but would likely struggle with the \"motorcycle\" part of the description, or it might incorrectly identify the car as a motorcycle due to the broad nature of open-vocabulary detection. The image-text verification (SigLIP 2) would then have to correctly determine that a \"motorcycle racing car\" is not present. This pipeline has a risk of false positives or negatives due to the complex and contradictory nature of the query.\n\nPipeline B (VLM without thinking) would directly attempt to find the object. Given the clear contradiction in the description (\"motorcycle racing car\"), a VLM without thinking might struggle to correctly identify that such an object is not present. It might focus on \"racing car\" and ignore \"motorcycle,\" leading to an incorrect detection.\n\nPipeline C (VLM with thinking) would have the best chance. The thinking budget would allow the VLM to parse the description", "choice": "vlm_think", "input_tokens": 2027, "output_tokens": 256, "reasoning_tokens": 0}
+{"id": "3914_122", "raw": "The user is asking to find \"a person around the chessboard\". Looking at the image, there are only chess pieces visible, and no people.\n\n*   **Pipeline A (Grounding DINO + SigLIP 2):** Grounding DINO is an open-vocabulary detector. It might struggle with abstract concepts like \"around the chessboard\" and is unlikely to correctly identify a person when none is present. It might hallucinate or misinterpret shapes.\n*   **Pipeline B (VLM - no thinking):** A VLM without thinking might also struggle with the absence of an object, or it might be prone to hallucinating a person if it misinterprets some background blur or reflections.\n*   **Pipeline C (VLM - with thinking):** A VLM with a thinking budget would be able to analyze the image more thoroughly and understand that there are no people present. It's less likely to hallucinate and more likely to correctly report the absence of a person.\n*   **Pipeline D (Detector + SigLIP 2, then VLM):** This pipeline would first try to detect a person. Since there isn't one, the detector would likely fail to find anything, and the VLM wouldn't even", "choice": "split", "input_tokens": 2024, "output_tokens": 256, "reasoning_tokens": 0}
+{"id": "5282_371", "raw": "The user is asking for a male lion that is *not* lying down. The image clearly shows a male lion *lying down* in the grass.\n\n*   **Pipeline A (Grounding DINO + SigLIP 2):** Grounding DINO might detect \"male lion,\" but SigLIP 2 would likely struggle with the \"not lying\" negation and the specific pose. It's unlikely to correctly identify the absence of a non-lying lion.\n*   **Pipeline B (VLM - no thinking):** A VLM without thinking might correctly identify the lion but could easily miss the \"not lying\" condition or misinterpret the pose. It might return a box for the lion even though it's lying down.\n*   **Pipeline C (VLM - with thinking):** With a thinking budget, the VLM has a much better chance of accurately analyzing the lion's pose and correctly determining that it *is* lying down, thus concluding that there is no \"male lion who is not lying.\" This pipeline is best suited for understanding nuanced conditions like negation and specific poses.\n*   **Pipeline D (Detector + SigLIP 2 then VLM):** The detector might find \"male lion.\" Sig", "choice": "split", "input_tokens": 1510, "output_tokens": 256, "reasoning_tokens": 0}
+{"id": "8867_406", "raw": "A", "choice": "specialist", "input_tokens": 1509, "output_tokens": 1, "reasoning_tokens": 0}
+{"id": "995_29", "raw": "The user is looking for a \"blackboard or whiteboard with something pasted.\"\n\nLet's analyze the image for this object.\nIn the image, there is a large cork board on the back wall with various papers and notices pinned to it. This fits the description of \"a blackboard or whiteboard with something pasted\" if we consider a cork board as a type of display board where things are \"pasted\" (or pinned).\n\nNow let's evaluate the pipelines:\n\n*   **A. Grounding DINO + SigLIP 2:**\n    *   Grounding DINO with the prompt \"a blackboard or whiteboard with something pasted\" might struggle with the \"something pasted\" part, especially if it's a cork board. It might detect \"blackboard\" or \"whiteboard\" but miss the specific context of \"pasted items\" or fail to recognize a cork board as fitting the general category. SigLIP 2 would then verify the detected boxes. This pipeline might be hit or miss depending on the exact phrasing and the model's understanding of \"blackboard/whiteboard\" to include cork boards and \"pasted\" to include pinned items.\n\n*   **B. VLM (Gemini 2.5 Flash", "choice": "vlm", "input_tokens": 1510, "output_tokens": 256, "reasoning_tokens": 0}
+{"id": "7371_224", "raw": "The user is asking for a \"dolphin completely out of the water\". In the provided image, the dolphin is clearly partially submerged in water. Therefore, there is no object matching the description.\n\nLet's evaluate the pipelines:\n\n*   **A. Grounding DINO with SigLIP 2:** Grounding DINO might detect a \"dolphin,\" but SigLIP 2 would likely struggle to accurately verify the \"completely out of the water\" condition, as it's a nuanced spatial relationship. It might incorrectly identify the dolphin as matching or miss it.\n*   **B. VLM (Gemini 2.5 Flash, no thinking):** A VLM without thinking might be able to understand \"dolphin\" and \"out of the water.\" Given the clear visual evidence that the dolphin is *not* completely out of the water, it should correctly identify that no such object exists.\n*   **C. VLM (Gemini 2.5 Flash, with thinking budget):** With a thinking budget, the VLM would have an even higher chance of correctly interpreting the request and the image, confirming that the dolphin is not completely out of the water. However, for this straightforward negative case, the extra thinking might not be", "choice": "vlm_think", "input_tokens": 1510, "output_tokens": 256, "reasoning_tokens": 0}
+{"id": "7371_225", "raw": "A", "choice": "specialist", "input_tokens": 1512, "output_tokens": 1, "reasoning_tokens": 0}
+{"id": "6922_213", "raw": "A", "choice": "specialist", "input_tokens": 2021, "output_tokens": 1, "reasoning_tokens": 0}
+{"id": "8186_249", "raw": "A", "choice": "specialist", "input_tokens": 1515, "output_tokens": 1, "reasoning_tokens": 0}

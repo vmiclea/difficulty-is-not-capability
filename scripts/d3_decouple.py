@@ -28,6 +28,7 @@ import d3_cell as d  # noqa: E402
 
 from vfmvlm.metrics import paired_bootstrap  # noqa: E402
 from vfmvlm.models import load_vlm  # noqa: E402
+from vfmvlm.vlm import thinking_unfinished  # noqa: E402
 
 PRESENCE_PROMPT = ("Description: \"{d}\"\nDoes anything in this image match the description exactly (all of its "
                    "attributes, relations and negations)? Answer yes or no.")
@@ -52,6 +53,8 @@ def presence(key: str, queries: list[dict], workers: int) -> dict:
                 return {"id": q["qid"], "error": str(error)[:200]}
             answer = out.text.rsplit("</think>", 1)[-1].strip().lower()
             yes = 1 if re.search(r"\byes\b", answer) else 0 if re.search(r"\bno\b", answer) else -1
+            if thinking_unfinished(out.text, vlm.spec):   # trace cut before "</think>": no answer
+                yes = -1
             return {"id": q["qid"], "present": yes, "raw": answer[:120], "input_tokens": out.input_tokens,
                     "output_tokens": out.output_tokens, "reasoning_tokens": out.reasoning_tokens}
 

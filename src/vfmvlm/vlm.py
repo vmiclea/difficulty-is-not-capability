@@ -117,35 +117,120 @@ def quantization_config(spec: dict | None):
     return BitsAndBytesConfig(**options)
 
 
+# Answer aliases, kept tiny: a model's spelling (normalised) -> the dataset's class name (normalised).
+ALIASES = {"arctic tern": "artic tern"}   # CUB-200 spells the class "Artic Tern"
+
+THINK_END = "</think>"
+_BOXED = re.compile(r"\\boxed\{((?:[^{}]|\{[^{}]*\})*)\}")
+# "Answer: X", "Answer - X", "The / final / correct / my answer is (:) X"; not prose such as "an answer is required"
+_ANSWER_PHRASE = re.compile(r"(?:\b(?:the|final|correct|my)\s+answer\s+is\s*:?|\banswer\s*[:\-])\s*(.+)",
+                            re.IGNORECASE)
+_SENTENCE_END = re.compile(r"[.!?)\]\"'*`$]\s*$")
+
+
 def _normalise(text: str) -> str:
     return re.sub(r"[^a-z0-9]+", " ", text.lower()).strip()
 
 
-def final_answer(text: str) -> str:
-    """The part of a reasoning output that holds the answer.
+def thinking_unfinished(text: str, spec: dict) -> bool:
+    """True if a Qwen thinking model stopped (token cap) before closing its trace, i.e. gave no answer.
 
-    Thinking models end their trace with "</think>"; chain-of-thought prompts end with
-    "Answer: <option>". Short direct answers pass through unchanged.
+    Qwen3-VL-Thinking ends its trace with "</think>" (kept by decode); without it the whole text is reasoning,
+    and no option, letter or coordinate in it may be read as the answer.
     """
-    text = text.rsplit("</think>", 1)[-1]
-    found = re.findall(r"answer\s*[:\-]\s*(.+)", text, flags=re.IGNORECASE)
+    return bool(spec.get("thinking")) and spec.get("family") == "qwen" and THINK_END not in text
+
+
+def _final(text: str) -> tuple[str, str]:
+    """(final answer, where it came from: "boxed" | "phrase" | "line" | "last_line" | "none")."""
+    text = text.rsplit(THINK_END, 1)[-1].strip()
+    boxed = _BOXED.findall(text)
+    if boxed:
+        return re.sub(r"\\text\{([^{}]*)\}", r"\1", boxed[-1]).replace("$", "").strip(), "boxed"
+    found = _ANSWER_PHRASE.findall(re.split(r"\n\s*\n", text)[-1])   # in the last paragraph only
     if found:
-        return found[-1].strip().strip("*").strip()
-    lines = [line for line in text.strip().splitlines() if line.strip()]
-    return lines[-1] if lines else ""
+        return found[-1].strip().strip("*$").strip(), "phrase"
+    lines = [line.strip() for line in text.splitlines() if line.strip()]
+    if not lines:
+        return "", "none"
+    return lines[-1], "line" if len(lines) == 1 else "last_line"
+
+
+def final_answer(text: str) -> str:
+    """The part of a VLM output that states its final answer.
+
+    The text after the last "</think>" is kept; then, in order: its last \\boxed{...} (with \\text{} removed),
+    the last "answer: X" / "the (final, correct) answer is X" of its last paragraph, its last non-empty line.
+    A one-line answer passes through unchanged.
+    """
+    return _final(text)[0]
+
+
+def _match_letter(text: str, letters: list[str]) -> str | None:
+    """Single-letter options (name-anonymised prompts). A bare capital must be unique in the text, so that the
+    article "a" or a letter inside a word is never read as an option."""
+    allowed = "".join(letters)
+    m = re.fullmatch(rf"\W*(?:option\s+)?\(?([{allowed}])\)?\W*", text, re.IGNORECASE)
+    if m:
+        return m.group(1).upper() if m.group(1).upper() in letters else m.group(1)
+    found = re.findall(rf"\boption\s+\(?([{allowed}])\b", text, re.IGNORECASE)
+    if found:
+        return found[-1].upper() if found[-1].upper() in letters else found[-1]
+    capitals = set(re.findall(rf"\b([{allowed}])\b", text)) & set(letters)
+    return capitals.pop() if len(capitals) == 1 else None
 
 
 def match_label(text: str, candidates: list[str]) -> str | None:
     """Map a free-text VLM answer onto the permitted label set; None marks an invalid output.
 
     An exact match wins; otherwise the longest candidate contained in the answer is used,
-    so that "Boeing 737-300" is not mistaken for "Boeing 737".
+    so that "Boeing 737-300" is not mistaken for "Boeing 737". Single-letter candidates are read with
+    _match_letter; ALIASES map known misspellings. Pass a final answer (final_answer / parse_choice), not a
+    whole reasoning text.
     """
+    if candidates and all(len(c) == 1 for c in candidates):
+        return _match_letter(text.strip(), candidates)
     answer = _normalise(text)
     normalised = {_normalise(candidate): candidate for candidate in candidates}
+    for alias, canonical in ALIASES.items():
+        if canonical in normalised:
+            answer = re.sub(rf"\b{re.escape(alias)}\b", canonical, answer)
     if answer in normalised:
         return normalised[answer]
     contained = [key for key in normalised if key and re.search(rf"\b{re.escape(key)}\b", answer)]
     if not contained:
         return None
     return normalised[max(contained, key=len)]
+
+
+def parse_choice(text: str, options: list[str], ranked: bool = False, spec: dict | None = None) -> str | None:
+    """The option a VLM answer chooses, or None (invalid, scored wrong).
+
+    Only final_answer(text) is matched (match_label), never the whole reasoning; a one-line answer is its own
+    final answer. Invalid (None):
+      - a Qwen thinking trace cut before "</think>" (pass the model spec);
+      - a final answer starting "none of the" (for a one-line answer: the answer itself, e.g. "None of the
+        above. It is an MD-11, not a Boeing 717");
+      - a final answer that names several options (none nested in another), e.g. "Both 727-200 and 747-100";
+      - a last line of a multi-line answer that looks cut off (more than 12 words, no closing punctuation):
+        the model stopped before stating an answer.
+    ranked=True (options shown as "1. name", the POC prompt): a bare rank number 1..k picks the option at that
+    rank.
+    """
+    if spec is not None and thinking_unfinished(text, spec):
+        return None
+    final, source = _final(text)
+    if _normalise(final).startswith("none of the"):
+        return None
+    if source == "last_line" and len(final.split()) > 12 and not _SENTENCE_END.search(final):
+        return None
+    if ranked:
+        m = re.fullmatch(r"(?:option|candidate)?\s*#?\s*(\d+)\s*[.):]?", final, re.IGNORECASE)
+        if m and 1 <= int(m.group(1)) <= len(options):
+            return options[int(m.group(1)) - 1]
+    if not all(len(o) == 1 for o in options):
+        answer = _normalise(final)
+        keys = [k for k in (_normalise(o) for o in options) if k and re.search(rf"\b{re.escape(k)}\b", answer)]
+        if answer not in keys and len([k for k in keys if not any(k != j and k in j for j in keys)]) > 1:
+            return None
+    return match_label(final, options)

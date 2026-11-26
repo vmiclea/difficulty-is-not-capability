@@ -21,6 +21,7 @@ Usage:
 import argparse
 import csv
 import json
+import re
 import sys
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -156,8 +157,48 @@ def _priors(task: dict) -> dict:
     return {it["id"]: out[fold[it["id"]]] for it in items}
 
 
-def ask(planner, task: dict, key: str, workers: int, priors: bool = False) -> dict:
+def parse_letter(text: str, letters: str) -> str | None:
+    """The pipeline letter an answer finally states; None if it states none (never a letter inside a word).
+
+    In order: the last \\boxed{X}; the last "answer (is) (:) X"; the last bold **X**; the last line that is only a
+    letter ("C", "(C)", "C."); the last standalone capital option letter ("pipeline C", "pick C"), skipping the
+    article "A" at the start of a sentence ("A detector would ...")."""
+    t = (text or "").strip()
+    pats = (rf"\\boxed\{{\s*\(?([{letters}])\)?\s*\}}",
+            rf"\banswer(?:\s+is)?\s*:?\s*\**\s*\(?([{letters}])\)?(?![\w])",
+            rf"\*\*\s*\(?([{letters}])\)?\s*[.:]?\s*\*\*")
+    for pat in pats:
+        found = re.findall(pat, t, re.IGNORECASE if pat is pats[1] else 0)
+        if found:
+            return found[-1].upper()
+    for line in reversed([x for x in t.splitlines() if x.strip()]):
+        m = re.fullmatch(rf"\W*\(?([{letters}])\)?\W*", line)
+        if m:
+            return m.group(1)
+    tokens = [m for m in re.finditer(rf"(?<![\w-])([{letters}])(?![\w-])", t)
+              if not (re.search(r"(^|[.!?:]\s+|\n\s*)$", t[:m.start()]) and re.match(r"\s+[a-z]", t[m.end():]))]
+    return tokens[-1].group(1) if tokens else None
+
+
+def unreliable(row: dict) -> bool:
+    """A stored answer whose choice the first parser (first A-G character of the upper-cased text) may have read
+    from inside a word: anything but a bare letter. The raw text of these rows was cut at 200 characters."""
+    return "error" not in row and not re.fullmatch(r"\W*\(?[A-G]\)?\W*", row.get("raw", "").strip())
+
+
+def ask(planner, task: dict, key: str, workers: int, priors: bool = False, reask: bool = False) -> dict:
+    """reask=True: first drop the stored rows that are unreliable() (original file backed up next to it as
+    <name>.jsonl.bak-unreliable), so that only those items are asked again."""
     path = CELL / (planner.key + ("-priors" if priors else "")) / f"{key}.jsonl"
+    if reask and path.is_file():
+        rows = fc._read(path)
+        keep = [r for r in rows if not unreliable(r)]
+        if len(keep) < len(rows):
+            backup = path.with_name(path.name + ".bak-unreliable")
+            if not backup.exists():
+                backup.write_text(path.read_text())
+            path.write_text("".join(json.dumps(r) + "\n" for r in keep))
+            print(f"{path}: {len(rows) - len(keep)} unreliable answers removed, to be asked again")
     done = {r["id"]: r for r in fc._read(path)}
     names = list(task["options"])
     letters = "ABCDEFG"[:len(names)]
@@ -181,9 +222,8 @@ def ask(planner, task: dict, key: str, workers: int, priors: bool = False) -> di
             out = planner.generate([image], PROMPT.format(options=options_for(item), request=item["request"]))
         except Exception as error:   # logged and retried on the next run
             return {"id": item["id"], "error": str(error)[:300]}
-        text = out.text.strip().upper()
-        pick = next((c for c in text if c in letters), None)
-        return {"id": item["id"], "raw": out.text[:200], "choice": names[letters.index(pick)] if pick else None,
+        pick = parse_letter(out.text, letters)
+        return {"id": item["id"], "raw": out.text, "choice": names[letters.index(pick)] if pick else None,
                 "input_tokens": out.input_tokens, "output_tokens": out.output_tokens,
                 "reasoning_tokens": out.reasoning_tokens}
 
@@ -197,10 +237,13 @@ def ask(planner, task: dict, key: str, workers: int, priors: bool = False) -> di
 
 
 def evaluate(key: str, task: dict, picks: dict, planner_key: str, price) -> list[dict]:
-    items = [it for it in task["items"] if picks.get(it["id"], {}).get("choice")]
+    # every answered item counts; an answer that names no pipeline (e.g. cut at the output cap) scores 0, as an
+    # invalid answer does everywhere else in the study
+    items = [it for it in task["items"] if it["id"] in picks]
     names = list(task["options"])
     s = {k: np.array([it["scores"][k] for it in items]) for k in names}
-    chosen = np.array([it["scores"][picks[it["id"]]["choice"]] for it in items])
+    choice = [picks[it["id"]].get("choice") for it in items]
+    chosen = np.array([it["scores"][c] if c else 0.0 for it, c in zip(items, choice, strict=True)])
     oracle = np.max(np.stack([s[k] for k in names]), axis=0)
     groups = np.array([it["group"] for it in items])
     if task["metric"] == "balanced":
@@ -209,8 +252,10 @@ def evaluate(key: str, task: dict, picks: dict, planner_key: str, price) -> list
     else:
         w = np.ones(len(items))
     best = max(names, key=lambda k: float(np.mean(s[k] * w)))
-    rate = float(np.mean([picks[it["id"]]["choice"] in task["vlm_pipes"] for it in items]))
-    counts = {k: int(sum(picks[it["id"]]["choice"] == k for it in items)) for k in names}
+    rate = float(np.mean([c in task["vlm_pipes"] for c in choice]))
+    counts = {k: int(sum(c == k for c in choice)) for k in names}
+    if any(c is None for c in choice):
+        counts["invalid"] = int(sum(c is None for c in choice))
     rows = [fc._row("planner", key, f"n={len(items)}", k, task["metric"], s[k] * 1.0, weights=w) for k in names]
     rows.append(fc._row("planner", key, f"n={len(items)}", "oracle", task["metric"], oracle, weights=w))
     calls = list(picks.values())
@@ -244,6 +289,27 @@ def prior_only(key: str, task: dict) -> list[dict]:
                     note=f"choices {counts}")]
 
 
+OPTION_NAMES = {   # option order of each task (letters A, B, ... in this order), as in recognition() etc.
+    "recognition": ["specialist", "ensemble", "vlm"],
+    "reasonseg": ["gdino", "siglip", "rewrite", "box"],
+    "d3": ["specialist", "vlm", "vlm_think", "split"],
+}
+
+
+def reparse(planner_key: str, priors: bool, tasks: list[str]) -> None:
+    """Re-parse the stored answers (no calls): reliable rows must keep their choice; unreliable ones are counted."""
+    for key in tasks:
+        path = CELL / (planner_key + ("-priors" if priors else "")) / f"{key}.jsonl"
+        names = OPTION_NAMES["recognition" if key not in OPTION_NAMES else key]
+        letters = "ABCDEFG"[:len(names)]
+        rows = [r for r in fc._read(path) if "error" not in r]
+        bad = [r for r in rows if unreliable(r)]
+        changed = [r for r in rows if not unreliable(r)
+                   and (names[letters.index(p)] if (p := parse_letter(r["raw"], letters)) else None) != r["choice"]]
+        print(f"{path.relative_to(CELL)}: {len(rows)} answers, {len(bad)} unreliable (to re-ask), "
+              f"{len(changed)} reliable answers whose choice changes")
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--planner", default="gemini25_flash_t0")
@@ -253,7 +319,15 @@ def main() -> None:
                         help="tell the planner each pipeline's measured score on the other half of the items")
     parser.add_argument("--prior-only", action="store_true",
                         help="deterministic prior-only selector; no planner calls")
+    parser.add_argument("--reask-unreliable", action="store_true",
+                        help="ask again only the items whose stored answer is not a bare letter (parser audit), "
+                             "replacing those rows; then evaluate as usual")
+    parser.add_argument("--reparse", action="store_true",
+                        help="no calls: re-parse every stored answer with parse_letter and report differences")
     args = parser.parse_args()
+    if args.reparse:
+        reparse(args.planner, args.priors, args.tasks)
+        return
     if args.prior_only:
         rows = []
         for key in args.tasks:
@@ -274,7 +348,7 @@ def main() -> None:
     rows = []
     for key in args.tasks:
         task = reasonseg() if key == "reasonseg" else described() if key == "d3" else recognition(key)
-        picks = ask(planner, task, key, args.workers, args.priors)
+        picks = ask(planner, task, key, args.workers, args.priors, reask=args.reask_unreliable)
         out = evaluate(key, task, picks, args.planner + ("+priors" if args.priors else ""), price)
         rows += out
         for r in out:
