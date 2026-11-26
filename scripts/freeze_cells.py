@@ -45,7 +45,8 @@ D3_ROOT = Path(os.environ.get("VFMVLM_D3_ROOT", Path(__file__).resolve().parents
 def main() -> None:
     models = load_config("models")["vlms"]
     rows = []
-    for fn in (_seg, _seg_test, _depth, _fresh_depth, _pope, _d3, _gme, _recognition_thinking, _recognition_every):
+    for fn in (_seg, _seg_test, _seg_handoff, _depth, _fresh_depth, _pope, _d3, _gme, _recognition_thinking,
+               _recognition_every):
         new = fn(models)
         rows += new
         print(f"{fn.__name__[1:]:<12} {len(new)} rows", flush=True)
@@ -172,6 +173,39 @@ def _learned(family, bench, feats, base, alt, alt_name, ref_name, groups, weight
                  weights=weights, note=note),
             _row(family, bench, "eval", f"learned[{alt_name}] vs confidence@same-rate", "metric", learned,
                  f"route[{alt_name}]@same-rate", conf_ok, groups, weights=weights, note=note)]
+
+
+def _handoff(family, bench, subset, metric, ref_name, spec, plain, hands, groups=None, weights=None,
+             agree=None, usd=None) -> list[dict]:
+    """Information transfer (docs/handoff_extension_protocol.md): the VLM with the specialist's answer ("pred", B) or
+    answer + confidence ("conf", C) against the specialist (`spec`, per-item scores) and against the same VLM without
+    the hand-off (`plain`, A). Correction and breakage: the fixed and broken masses E_w[(V - S)+] and E_w[(S - V)+]
+    (for 0/1 scores these are P(S wrong) * kappa and P(S right) * beta; kappa and beta are reported too).
+    `agree`: per configuration, 1 where the VLM's answer matches the specialist's."""
+    w = np.ones(len(spec)) if weights is None else weights
+    binary = set(np.unique(spec)) <= {0.0, 1.0}
+
+    def terms(v):
+        t = {"fixed": float(np.mean(w * np.maximum(v - spec, 0))),
+             "broken": float(np.mean(w * np.maximum(spec - v, 0)))}
+        if binary:
+            s_ok = spec.astype(bool)
+            t.update(kappa=float(v[~s_ok].mean()), beta=float(1 - v[s_ok].mean()))
+        return t
+
+    base = terms(plain)
+    out = []
+    for cfg, v in hands.items():
+        t = terms(v)
+        note = "; ".join(f"{k} {base[k]:.3f} -> {t[k]:.3f}" for k in t)
+        if agree is not None:
+            note += f"; agreement with specialist {agree['A'].mean():.2f} -> {agree[cfg].mean():.2f}"
+        key = f"handoff[gemini25_flash_t0 {cfg}]"
+        out.append(_row(family, bench, subset, key, metric, v, ref_name, spec, groups, weights=weights,
+                        usd=(usd or {}).get(cfg), note=note))
+        out.append(_row(family, bench, subset, f"{key} vs no hand-off", metric, v, "gemini25_flash_t0", plain, groups,
+                        weights=weights, note=note))
+    return out
 
 
 def _crossfit(conf, base, alt, w, budgets, groups=None, repeats=20, seed=0):
@@ -337,6 +371,48 @@ def _depth(models) -> list[dict]:
             ok_f = ((fused > 0).astype(int) == label).astype(float)
             out.append(_row("depth", "CV-Bench-3D", task, "cheap fusion[depthpro + dav2]", "accuracy", ok_f, ref,
                             ok[ref], note="mean signed margin of the two depth models"))
+        hdir = CELLS / "depth" / "handoff"
+        hand = {c: {r["id"]: r for r in _read(hdir / f"gemini25_flash_t0_{task.lower()}_{c}.jsonl")
+                    if "error" not in r} for c in ("pred", "conf")}
+        if all(all(i in hand[c] for i in ids) for c in hand) and "gemini25_flash_t0" in files:
+            lab = {i: files[ref][i]["label"] for i in ids}
+            v = {c: np.array([float(hand[c][i]["pred"] == lab[i]) for i in ids]) for c in hand}
+            spec_pred = np.array([files[ref][i]["pred"] for i in ids])
+            agree = {"A": np.array([files["gemini25_flash_t0"][i]["pred"] for i in ids]) == spec_pred,
+                     **{c: np.array([hand[c][i]["pred"] for i in ids]) == spec_pred for c in hand}}
+            usd = {c: _usd(models, "gemini25_flash_t0", list(hand[c].values())) for c in hand}
+            out += _handoff("depth", "CV-Bench-3D", task, "accuracy", ref, ok[ref], ok["gemini25_flash_t0"], v,
+                            agree=agree, usd=usd)
+    return out
+
+
+def _seg_handoff(models) -> list[dict]:
+    """ReasonSeg information transfer (handoff_tasks.py): masks of the specialist (SigLIP 2 re-ranking of Grounding
+    DINO's top-5), of Flash without hand-off (A) and with the specialist's box (pred) or box + score (conf), all
+    recomputed in one local run."""
+    rows = _read(CELLS / "seg" / "handoff" / "results.jsonl")
+    if not rows:
+        return []
+    by = {}
+    for r in rows:
+        by.setdefault(r["pipeline"], {})[r["id"]] = r
+    ids = sorted(by["specialist"])
+    if not all(all(i in by.get(p, {}) for i in ids) for p in ("A", "pred", "conf")):
+        return []
+    iou = {p: np.array([by[p][i]["inter"] / max(by[p][i]["union"], 1) for i in ids]) for p in by}
+
+    def agree(p):
+        return np.array([by[p][i]["box"] is not None and by["specialist"][i]["box"] is not None
+                         and d3.iou(by[p][i]["box"], by["specialist"][i]["box"]) >= 0.5 for i in ids])
+
+    hand = {c: {r["id"]: r for r in _read(CELLS / "seg" / "handoff" / f"gemini25_flash_t0_reasonseg_{c}.jsonl")}
+            for c in ("pred", "conf")}
+    usd = {c: _usd(models, "gemini25_flash_t0", list(hand[c].values())) for c in hand}
+    out = [_row("seg", "ReasonSeg-val", "handoff run", "specialist (recomputed)", "gIoU", iou["specialist"],
+                note="SigLIP 2 re-ranking, boxes and masks recomputed with the hand-off run")]
+    out += _handoff("seg", "ReasonSeg-val", "handoff run", "gIoU", "specialist (recomputed)", iou["specialist"],
+                    iou["A"], {c: iou[c] for c in ("pred", "conf")},
+                    agree={p: agree(p) for p in ("A", "pred", "conf")}, usd=usd)
     return out
 
 
@@ -415,24 +491,24 @@ def _pope(models) -> list[dict]:
             feats = np.column_stack([conf_pope, np.log(s_ev), g_ev, ze, (s_ev >= thr_s) == (g_ev >= thr_g)])
             out += [dict(r, metric="accuracy")
                     for r in _learned("pope", "POPE-adv", feats, cheap[ref], ok, k, ref, img)]
-    # information transfer (pope_handoff.py): the VLM is told SigLIP 2's calibrated probability before it answers
-    for f in sorted((CELLS / "pope" / "handoff").glob("*_conf.jsonl")):
-        base_key = f.stem.removesuffix("_conf")
-        rows, plain = {r["id"]: r for r in _read(f)}, vlm.get(base_key, {})
-        if not all(i in rows and i in plain for i in ev):
-            continue
-        ok_h = np.array([float(rows[i]["pred"] == label[i]) for i in ev])
+    # information transfer (pope_handoff.py): the VLM is told SigLIP 2's yes/no answer (pred) or its calibrated
+    # probability (conf) before it answers
+    hand = {c: {r["id"]: r for r in _read(CELLS / "pope" / "handoff" / f"gemini25_flash_t0_{c}.jsonl")}
+            for c in ("pred", "conf")}
+    plain = vlm.get("gemini25_flash_t0", {})
+    hand = {c: h for c, h in hand.items() if all(i in h for i in ev)}
+    if hand and all(i in plain for i in ev):
+        v = {c: np.array([float(h[i]["pred"] == label[i]) for i in ev]) for c, h in hand.items()}
         ok_p = np.array([float(plain[i]["pred"] == label[i]) for i in ev])
-        spec_ok = cheap["siglip"].astype(bool)
-        kb = {name: (o[~spec_ok].mean(), 1 - o[spec_ok].mean()) for name, o in (("plain", ok_p), ("handoff", ok_h))}
-        note = (f"fixed (VLM right | SigLIP wrong) {kb['plain'][0]:.2f} -> {kb['handoff'][0]:.2f}; broken (VLM wrong | "
-                f"SigLIP right) {kb['plain'][1]:.2f} -> {kb['handoff'][1]:.2f}")
-        key = f"handoff[{base_key} conf]"
-        out.append(_row("pope", "POPE-adv", "eval", key, "accuracy", ok_h, ref, cheap[ref], groups=img,
-                        usd=_usd(models, base_key, list(rows.values())), note=note))
-        out.append(_row("pope", "POPE-adv", "eval", f"{key} vs no hand-off", "accuracy", ok_h, base_key, ok_p,
-                        groups=img, note=note))
-        out += _routing("pope", "POPE-adv", "eval", conf_pope, cheap[ref], ok_h, f"{base_key} conf", ref, img)
+        s_pred = np.array([spec[i]["siglip"] >= thr_s for i in ev]).astype(int)
+        agree = {"A": np.array([plain[i]["pred"] for i in ev]) == s_pred,
+                 **{c: np.array([h[i]["pred"] for i in ev]) == s_pred for c, h in hand.items()}}
+        usd = {c: _usd(models, "gemini25_flash_t0", list(h.values())) for c, h in hand.items()}
+        out += _handoff("pope", "POPE-adv", "eval", "accuracy", ref, cheap[ref], ok_p, v, groups=img, agree=agree,
+                        usd=usd)
+        if "conf" in v:
+            out += _routing("pope", "POPE-adv", "eval", conf_pope, cheap[ref], v["conf"], "gemini25_flash_t0 conf",
+                            ref, img)
     # thinking contrasts on common items
     for a, b in (("gemini25_flash_t4k", "gemini25_flash_t0"), ("qwen3vl_8b_thinking", "qwen3vl_8b")):
         common = [i for i in ev if i in vlm.get(a, {}) and i in vlm.get(b, {})]
@@ -554,6 +630,27 @@ def _d3(models, family: str = "d3", bench: str = "D3", q: dict | None = None, ce
                             image[common], weights=w,
                             note=f"absent {100 * b[~p].mean():.0f} -> {100 * a[~p].mean():.0f}; "
                                  f"present {100 * b[p].mean():.0f} -> {100 * a[p].mean():.0f}"))
+    # information transfer (handoff_tasks.py): the specialist's boxes (pred) or boxes + presence probability (conf)
+    hand = {c: {r["id"]: r for r in _read(cell / "handoff" / f"gemini25_flash_t0_{family}_{c}.jsonl")
+                if "error" not in r} for c in ("pred", "conf")}
+    plain = boxes.get("gemini25_flash_t0", {})
+    if all(all(x["qid"] in hand[c] and x["qid"] in plain for x in ev) for c in hand):
+        key = "sg" if ref == "siglip" else "gd"
+        spec_boxes = [d3.nms(det[x["qid"]]["raw"], key, tuned[ref]) for x in ev]
+
+        def agrees(pred, sb):   # same presence decision and, if present, an overlapping box
+            if not pred or not sb:
+                return not pred and not sb
+            return max(d3.iou(a, b) for a in pred for b in sb) >= 0.5
+
+        v = {c: np.array([d3.score(hand[c][x["qid"]].get("boxes", []), x["gt"]) for x in ev]) for c in hand}
+        a_scores = np.array([d3.score(plain[x["qid"]].get("boxes", []), x["gt"]) for x in ev])
+        agree = {name: np.array([agrees(src[x["qid"]].get("boxes", []), sb) for x, sb in zip(ev, spec_boxes,
+                                                                                           strict=True)])
+                 for name, src in (("A", plain), *hand.items())}
+        usd = {c: _usd(models, "gemini25_flash_t0", list(hand[c].values())) for c in hand}
+        out += _handoff(family, bench, "eval", "balanced", ref, cheap[ref], a_scores, v, image, weights_all,
+                        agree=agree, usd=usd)
     # decoupled verification (d3_decouple.py): a separate yes/no presence answer gates the no-thinking boxes
     for fast, presence_models in (("gemini25_flash_t0", ("gemini25_flash_t0", "gemini25_flash_t1k")),
                                   ("gemini25_pro_t128", ("gemini25_pro_t128", "gemini25_pro_t4k"))):

@@ -434,12 +434,17 @@ seg,ReasonSeg-test,all,route-full[qwen25_05b-textnp]@100%,routed,779,0.3407,sigl
 seg,ReasonSeg-test,all,random[qwen25_05b-textnp]@100%,routed,779,0.3407,siglip,0.048,0.015,0.0805,,,,
 seg,ReasonSeg-test,all,route-full[qwen25_05b-textnp]@holdout,routed,390,0.3492,siglip,0.0769,0.033,0.1207,,,,budget 100% chosen on the development half; reported on the held-out half
 seg,ReasonSeg-test,all,route-full[qwen25_05b-textnp]@cross-fit,routed,779,0.3368,siglip,0.044,0.0122,0.0755,0.0021,0.0795,,budget mode 100% (80% of folds)
+seg,ReasonSeg-val,handoff run,specialist (recomputed),gIoU,200,0.3362,,,,,,,,"SigLIP 2 re-ranking, boxes and masks recomputed with the hand-off run"
+seg,ReasonSeg-val,handoff run,handoff[gemini25_flash_t0 pred],gIoU,200,0.5753,specialist (recomputed),0.2391,0.1869,0.2901,,,0.5873,fixed 0.327 -> 0.253; broken 0.064 -> 0.014; agreement with specialist 0.33 -> 0.52
+seg,ReasonSeg-val,handoff run,handoff[gemini25_flash_t0 pred] vs no hand-off,gIoU,200,0.5753,gemini25_flash_t0,-0.0233,-0.0707,0.0226,,,,fixed 0.327 -> 0.253; broken 0.064 -> 0.014; agreement with specialist 0.33 -> 0.52
+seg,ReasonSeg-val,handoff run,handoff[gemini25_flash_t0 conf],gIoU,200,0.6262,specialist (recomputed),0.29,0.2351,0.343,,,0.5995,fixed 0.327 -> 0.299; broken 0.064 -> 0.009; agreement with specialist 0.33 -> 0.48
+seg,ReasonSeg-val,handoff run,handoff[gemini25_flash_t0 conf] vs no hand-off,gIoU,200,0.6262,gemini25_flash_t0,0.0277,-0.0149,0.0715,,,,fixed 0.327 -> 0.299; broken 0.064 -> 0.009; agreement with specialist 0.33 -> 0.48
 depth,CV-Bench-3D,Depth,qwen3vl_8b,accuracy,100,0.98,depthpro,-0.01,-0.03,0.0,,,,
 depth,CV-Bench-3D,Depth,depthpro,accuracy,100,0.99,,,,,,,,
-depth,CV-Bench-3D,Depth,gemini25_flash_t4k,accuracy,100,0.91,depthpro,-0.08,-0.14,-0.02,,,1.3591,
-depth,CV-Bench-3D,Depth,gemini25_flash_t0,accuracy,100,0.71,depthpro,-0.28,-0.37,-0.19,,,0.5484,
+depth,CV-Bench-3D,Depth,gemini25_flash_t4k,accuracy,100,0.91,depthpro,-0.08,-0.14,-0.03,,,1.3591,
+depth,CV-Bench-3D,Depth,gemini25_flash_t0,accuracy,100,0.85,depthpro,-0.14,-0.22,-0.07,,,0.5484,
 depth,CV-Bench-3D,Depth,dav2,accuracy,100,0.98,depthpro,-0.01,-0.03,0.0,,,,
-depth,CV-Bench-3D,Depth,thinking[gemini25_flash_t0 -> gemini25_flash_t4k],accuracy,100,0.91,gemini25_flash_t0,0.2,0.1,0.3,,,,thinking contrast
+depth,CV-Bench-3D,Depth,thinking[gemini25_flash_t0 -> gemini25_flash_t4k],accuracy,100,0.91,gemini25_flash_t0,0.06,-0.02,0.14,,,,thinking contrast
 depth,CV-Bench-3D,Depth,route[qwen3vl_8b]@10%,routed,100,0.98,depthpro,-0.01,-0.03,0.0,,,,
 depth,CV-Bench-3D,Depth,route[qwen3vl_8b]@20%,routed,100,0.98,depthpro,-0.01,-0.03,0.0,,,,
 depth,CV-Bench-3D,Depth,route[qwen3vl_8b]@30%,routed,100,0.98,depthpro,-0.01,-0.03,0.0,,,,
@@ -453,41 +458,49 @@ depth,CV-Bench-3D,Depth,route[gemini25_flash_t4k]@40%,routed,100,0.96,depthpro,-
 depth,CV-Bench-3D,Depth,route[gemini25_flash_t4k]@holdout,routed,50,1.0,depthpro,0.0,0.0,0.0,,,,budget 0% chosen on the development half; reported on the held-out half
 depth,CV-Bench-3D,Depth,route[gemini25_flash_t4k]@cross-fit,routed,100,0.99,depthpro,0.0,0.0,0.0,0.0,0.0,,budget mode 0% (100% of folds)
 depth,CV-Bench-3D,Depth,route[gemini25_flash_t0]@10%,routed,100,0.96,depthpro,-0.03,-0.07,0.0,,,,
-depth,CV-Bench-3D,Depth,route[gemini25_flash_t0]@20%,routed,100,0.92,depthpro,-0.07,-0.12,-0.02,,,,
-depth,CV-Bench-3D,Depth,route[gemini25_flash_t0]@30%,routed,100,0.91,depthpro,-0.08,-0.14,-0.03,,,,
-depth,CV-Bench-3D,Depth,route[gemini25_flash_t0]@40%,routed,100,0.88,depthpro,-0.11,-0.17,-0.05,,,,
+depth,CV-Bench-3D,Depth,route[gemini25_flash_t0]@20%,routed,100,0.93,depthpro,-0.06,-0.11,-0.02,,,,
+depth,CV-Bench-3D,Depth,route[gemini25_flash_t0]@30%,routed,100,0.92,depthpro,-0.07,-0.12,-0.02,,,,
+depth,CV-Bench-3D,Depth,route[gemini25_flash_t0]@40%,routed,100,0.91,depthpro,-0.08,-0.14,-0.03,,,,
 depth,CV-Bench-3D,Depth,route[gemini25_flash_t0]@holdout,routed,50,1.0,depthpro,0.0,0.0,0.0,,,,budget 0% chosen on the development half; reported on the held-out half
 depth,CV-Bench-3D,Depth,route[gemini25_flash_t0]@cross-fit,routed,100,0.99,depthpro,0.0,0.0,0.0,0.0,0.0,,budget mode 0% (100% of folds)
 depth,CV-Bench-3D,Depth,cheap fusion[depthpro + dav2],accuracy,100,0.99,depthpro,0.0,0.0,0.0,,,,mean signed margin of the two depth models
-depth,CV-Bench-3D,Distance,gemini25_flash_t4k,accuracy,100,0.79,depthpro,-0.12,-0.2,-0.04,,,2.4454,
-depth,CV-Bench-3D,Distance,gemini25_flash_t0,accuracy,100,0.54,depthpro,-0.37,-0.48,-0.26,,,0.6704,
+depth,CV-Bench-3D,Depth,handoff[gemini25_flash_t0 pred],accuracy,100,0.95,depthpro,-0.04,-0.08,-0.01,,,0.4987,fixed 0.010 -> 0.000; broken 0.150 -> 0.040; kappa 1.000 -> 0.000; beta 0.152 -> 0.040; agreement with specialist 0.84 -> 0.96
+depth,CV-Bench-3D,Depth,handoff[gemini25_flash_t0 pred] vs no hand-off,accuracy,100,0.95,gemini25_flash_t0,0.1,0.03,0.17,,,,fixed 0.010 -> 0.000; broken 0.150 -> 0.040; kappa 1.000 -> 0.000; beta 0.152 -> 0.040; agreement with specialist 0.84 -> 0.96
+depth,CV-Bench-3D,Depth,handoff[gemini25_flash_t0 conf],accuracy,100,0.9,depthpro,-0.09,-0.15,-0.04,,,0.5018,fixed 0.010 -> 0.000; broken 0.150 -> 0.090; kappa 1.000 -> 0.000; beta 0.152 -> 0.091; agreement with specialist 0.84 -> 0.91
+depth,CV-Bench-3D,Depth,handoff[gemini25_flash_t0 conf] vs no hand-off,accuracy,100,0.9,gemini25_flash_t0,0.05,-0.03,0.13,,,,fixed 0.010 -> 0.000; broken 0.150 -> 0.090; kappa 1.000 -> 0.000; beta 0.152 -> 0.091; agreement with specialist 0.84 -> 0.91
+depth,CV-Bench-3D,Distance,gemini25_flash_t4k,accuracy,100,0.86,depthpro,-0.05,-0.11,0.0,,,2.4454,
+depth,CV-Bench-3D,Distance,gemini25_flash_t0,accuracy,100,0.81,depthpro,-0.1,-0.17,-0.03,,,0.6704,
 depth,CV-Bench-3D,Distance,qwen3vl_8b,accuracy,100,0.92,depthpro,0.01,-0.04,0.06,,,,
 depth,CV-Bench-3D,Distance,depthpro,accuracy,100,0.91,,,,,,,,
-depth,CV-Bench-3D,Distance,thinking[gemini25_flash_t0 -> gemini25_flash_t4k],accuracy,100,0.79,gemini25_flash_t0,0.25,0.12,0.38,,,,thinking contrast
-depth,CV-Bench-3D,Distance,route[gemini25_flash_t4k]@10%,routed,100,0.89,depthpro,-0.02,-0.06,0.02,,,,
-depth,CV-Bench-3D,Distance,route[gemini25_flash_t4k]@20%,routed,100,0.86,depthpro,-0.05,-0.1,0.0,,,,
-depth,CV-Bench-3D,Distance,route[gemini25_flash_t4k]@30%,routed,100,0.83,depthpro,-0.08,-0.15,-0.02,,,,
-depth,CV-Bench-3D,Distance,route[gemini25_flash_t4k]@40%,routed,100,0.82,depthpro,-0.09,-0.16,-0.03,,,,
+depth,CV-Bench-3D,Distance,thinking[gemini25_flash_t0 -> gemini25_flash_t4k],accuracy,100,0.86,gemini25_flash_t0,0.05,-0.01,0.11,,,,thinking contrast
+depth,CV-Bench-3D,Distance,route[gemini25_flash_t4k]@10%,routed,100,0.88,depthpro,-0.03,-0.07,0.0,,,,
+depth,CV-Bench-3D,Distance,route[gemini25_flash_t4k]@20%,routed,100,0.86,depthpro,-0.05,-0.1,-0.01,,,,
+depth,CV-Bench-3D,Distance,route[gemini25_flash_t4k]@30%,routed,100,0.85,depthpro,-0.06,-0.11,-0.02,,,,
+depth,CV-Bench-3D,Distance,route[gemini25_flash_t4k]@40%,routed,100,0.84,depthpro,-0.07,-0.12,-0.03,,,,
 depth,CV-Bench-3D,Distance,route[gemini25_flash_t4k]@holdout,routed,50,0.94,depthpro,0.0,0.0,0.0,,,,budget 0% chosen on the development half; reported on the held-out half
-depth,CV-Bench-3D,Distance,route[gemini25_flash_t4k]@cross-fit,routed,100,0.9055,depthpro,-0.0045,-0.0105,0.0,-0.036,0.0,,budget mode 0% (92% of folds)
-depth,CV-Bench-3D,Distance,route[gemini25_flash_t0]@10%,routed,100,0.89,depthpro,-0.02,-0.07,0.03,,,,
-depth,CV-Bench-3D,Distance,route[gemini25_flash_t0]@20%,routed,100,0.87,depthpro,-0.04,-0.11,0.02,,,,
-depth,CV-Bench-3D,Distance,route[gemini25_flash_t0]@30%,routed,100,0.82,depthpro,-0.09,-0.17,-0.01,,,,
-depth,CV-Bench-3D,Distance,route[gemini25_flash_t0]@40%,routed,100,0.77,depthpro,-0.14,-0.23,-0.05,,,,
+depth,CV-Bench-3D,Distance,route[gemini25_flash_t4k]@cross-fit,routed,100,0.91,depthpro,0.0,0.0,0.0,-0.018,0.0,,budget mode 0% (100% of folds)
+depth,CV-Bench-3D,Distance,route[gemini25_flash_t0]@10%,routed,100,0.86,depthpro,-0.05,-0.1,-0.01,,,,
+depth,CV-Bench-3D,Distance,route[gemini25_flash_t0]@20%,routed,100,0.85,depthpro,-0.06,-0.11,-0.02,,,,
+depth,CV-Bench-3D,Distance,route[gemini25_flash_t0]@30%,routed,100,0.85,depthpro,-0.06,-0.12,-0.01,,,,
+depth,CV-Bench-3D,Distance,route[gemini25_flash_t0]@40%,routed,100,0.83,depthpro,-0.08,-0.14,-0.02,,,,
 depth,CV-Bench-3D,Distance,route[gemini25_flash_t0]@holdout,routed,50,0.94,depthpro,0.0,0.0,0.0,,,,budget 0% chosen on the development half; reported on the held-out half
-depth,CV-Bench-3D,Distance,route[gemini25_flash_t0]@cross-fit,routed,100,0.901,depthpro,-0.009,-0.0175,-0.002,-0.0481,0.012,,budget mode 0% (90% of folds)
+depth,CV-Bench-3D,Distance,route[gemini25_flash_t0]@cross-fit,routed,100,0.91,depthpro,0.0,0.0,0.0,-0.028,0.0,,budget mode 0% (100% of folds)
 depth,CV-Bench-3D,Distance,route[qwen3vl_8b]@10%,routed,100,0.91,depthpro,0.0,-0.03,0.03,,,,
 depth,CV-Bench-3D,Distance,route[qwen3vl_8b]@20%,routed,100,0.91,depthpro,0.0,-0.04,0.04,,,,
 depth,CV-Bench-3D,Distance,route[qwen3vl_8b]@30%,routed,100,0.92,depthpro,0.01,-0.03,0.06,,,,
 depth,CV-Bench-3D,Distance,route[qwen3vl_8b]@40%,routed,100,0.91,depthpro,0.0,-0.05,0.05,,,,
 depth,CV-Bench-3D,Distance,route[qwen3vl_8b]@holdout,routed,50,0.94,depthpro,0.0,-0.06,0.06,,,,budget 30% chosen on the development half; reported on the held-out half
 depth,CV-Bench-3D,Distance,route[qwen3vl_8b]@cross-fit,routed,100,0.9005,depthpro,-0.0095,-0.0335,0.0075,-0.0261,0.024,,budget mode 0% (50% of folds)
+depth,CV-Bench-3D,Distance,handoff[gemini25_flash_t0 pred],accuracy,100,0.89,depthpro,-0.02,-0.07,0.03,,,0.5268,fixed 0.020 -> 0.020; broken 0.120 -> 0.040; kappa 0.222 -> 0.222; beta 0.132 -> 0.044; agreement with specialist 0.84 -> 0.94
+depth,CV-Bench-3D,Distance,handoff[gemini25_flash_t0 pred] vs no hand-off,accuracy,100,0.89,gemini25_flash_t0,0.08,0.01,0.15,,,,fixed 0.020 -> 0.020; broken 0.120 -> 0.040; kappa 0.222 -> 0.222; beta 0.132 -> 0.044; agreement with specialist 0.84 -> 0.94
+depth,CV-Bench-3D,Distance,handoff[gemini25_flash_t0 conf],accuracy,100,0.86,depthpro,-0.05,-0.12,0.01,,,0.5442,fixed 0.020 -> 0.030; broken 0.120 -> 0.080; kappa 0.222 -> 0.333; beta 0.132 -> 0.088; agreement with specialist 0.84 -> 0.89
+depth,CV-Bench-3D,Distance,handoff[gemini25_flash_t0 conf] vs no hand-off,accuracy,100,0.86,gemini25_flash_t0,0.05,-0.03,0.13,,,,fixed 0.020 -> 0.030; broken 0.120 -> 0.080; kappa 0.222 -> 0.333; beta 0.132 -> 0.088; agreement with specialist 0.84 -> 0.89
 depth,fresh-NYUv2,points,qwen3vl_8b,accuracy,200,0.905,depthpro,-0.08,-0.12,-0.045,,,,
 depth,fresh-NYUv2,points,depthpro,accuracy,200,0.985,,,,,,,,
-depth,fresh-NYUv2,points,gemini25_flash_t0,accuracy,200,0.635,depthpro,-0.35,-0.42,-0.285,,,0.111,
+depth,fresh-NYUv2,points,gemini25_flash_t0,accuracy,200,0.64,depthpro,-0.345,-0.415,-0.28,,,0.1007,
 depth,fresh-NYUv2,objects,qwen3vl_8b,accuracy,200,0.95,depthpro,-0.03,-0.065,0.005,,,,
 depth,fresh-NYUv2,objects,depthpro,accuracy,200,0.98,,,,,,,,
-depth,fresh-NYUv2,objects,gemini25_flash_t0,accuracy,200,0.85,depthpro,-0.13,-0.18,-0.08,,,0.111,
+depth,fresh-NYUv2,objects,gemini25_flash_t0,accuracy,200,0.855,depthpro,-0.125,-0.175,-0.075,,,0.1007,
 pope,POPE-adv,eval,siglip,accuracy,1000,0.768,,,,,,,,458 images
 pope,POPE-adv,eval,gdino,accuracy,1000,0.741,siglip,-0.027,-0.0585,0.0041,,,,458 images
 pope,POPE-adv,eval,cheap fusion[siglip + gdino],accuracy,1000,0.813,siglip,0.045,0.0229,0.0673,,,,z-scored scores averaged; threshold on calibration
@@ -521,8 +534,10 @@ pope,POPE-adv,eval,route[gemini25_flash_t4k]@holdout,routed,511,0.8532,siglip,0.
 pope,POPE-adv,eval,route[gemini25_flash_t4k]@cross-fit,routed,1000,0.844,siglip,0.076,0.0558,0.0968,0.0501,0.0948,,budget mode 40% (100% of folds)
 pope,POPE-adv,eval,learned[gemini25_flash_t4k],accuracy,1000,0.844,siglip,0.076,0.0519,0.1009,,,,"learned router (abstaining), VLM calls 58.9%"
 pope,POPE-adv,eval,learned[gemini25_flash_t4k] vs confidence@same-rate,accuracy,1000,0.844,route[gemini25_flash_t4k]@same-rate,-0.014,-0.0316,0.0041,,,,"learned router (abstaining), VLM calls 58.9%"
-pope,POPE-adv,eval,handoff[gemini25_flash_t0 conf],accuracy,1000,0.867,siglip,0.099,0.0752,0.1228,,,0.4706,fixed (VLM right | SigLIP wrong) 0.74 -> 0.56; broken (VLM wrong | SigLIP right) 0.08 -> 0.04
-pope,POPE-adv,eval,handoff[gemini25_flash_t0 conf] vs no hand-off,accuracy,1000,0.867,gemini25_flash_t0,-0.01,-0.0276,0.0071,,,,fixed (VLM right | SigLIP wrong) 0.74 -> 0.56; broken (VLM wrong | SigLIP right) 0.08 -> 0.04
+pope,POPE-adv,eval,handoff[gemini25_flash_t0 pred],accuracy,1000,0.869,siglip,0.101,0.0763,0.1256,,,0.466,fixed 0.171 -> 0.140; broken 0.062 -> 0.039; kappa 0.737 -> 0.603; beta 0.081 -> 0.051; agreement with specialist 0.77 -> 0.82
+pope,POPE-adv,eval,handoff[gemini25_flash_t0 pred] vs no hand-off,accuracy,1000,0.869,gemini25_flash_t0,-0.008,-0.0231,0.0078,,,,fixed 0.171 -> 0.140; broken 0.062 -> 0.039; kappa 0.737 -> 0.603; beta 0.081 -> 0.051; agreement with specialist 0.77 -> 0.82
+pope,POPE-adv,eval,handoff[gemini25_flash_t0 conf],accuracy,1000,0.867,siglip,0.099,0.0752,0.1228,,,0.4706,fixed 0.171 -> 0.130; broken 0.062 -> 0.031; kappa 0.737 -> 0.560; beta 0.081 -> 0.040; agreement with specialist 0.77 -> 0.84
+pope,POPE-adv,eval,handoff[gemini25_flash_t0 conf] vs no hand-off,accuracy,1000,0.867,gemini25_flash_t0,-0.01,-0.0276,0.0071,,,,fixed 0.171 -> 0.130; broken 0.062 -> 0.031; kappa 0.737 -> 0.560; beta 0.081 -> 0.040; agreement with specialist 0.77 -> 0.84
 pope,POPE-adv,eval,route[gemini25_flash_t0 conf]@10%,routed,1000,0.805,siglip,0.037,0.0246,0.0503,,,,
 pope,POPE-adv,eval,route[gemini25_flash_t0 conf]@20%,routed,1000,0.818,siglip,0.05,0.0335,0.0667,,,,
 pope,POPE-adv,eval,route[gemini25_flash_t0 conf]@30%,routed,1000,0.829,siglip,0.061,0.0428,0.079,,,,
@@ -717,6 +732,10 @@ d3,D3,common 98,thinking[gemini25_flash_t0 -> gemini25_flash_t1k],balanced,98,0.
 d3,D3,common 98,thinking[qwen3vl_8b -> qwen3vl_8b_thinking],balanced,98,0.6859,qwen3vl_8b,0.0484,-0.0427,0.1483,,,,absent 45 -> 52; present 83 -> 85
 d3,D3,common 98,thinking[gemini25_pro_t128 -> gemini25_pro_t4k],balanced,98,0.579,gemini25_pro_t128,-0.1137,-0.2285,-0.0091,,,,absent 57 -> 64; present 81 -> 52
 d3,D3,common 98,thinking[gemini31_pro_low -> gemini31_pro_high],balanced,98,0.6975,gemini31_pro_low,0.0068,-0.0202,0.0338,,,,absent 50 -> 50; present 88 -> 90
+d3,D3,eval,handoff[gemini25_flash_t0 pred],balanced,955,0.6237,siglip,0.0713,0.0216,0.1206,,,0.6269,fixed 0.269 -> 0.256; broken 0.230 -> 0.184; agreement with specialist 0.46 -> 0.55
+d3,D3,eval,handoff[gemini25_flash_t0 pred] vs no hand-off,balanced,955,0.6237,gemini25_flash_t0,0.0326,0.0093,0.0568,,,,fixed 0.269 -> 0.256; broken 0.230 -> 0.184; agreement with specialist 0.46 -> 0.55
+d3,D3,eval,handoff[gemini25_flash_t0 conf],balanced,955,0.6816,siglip,0.1292,0.0834,0.1752,,,0.6205,fixed 0.269 -> 0.253; broken 0.230 -> 0.124; agreement with specialist 0.46 -> 0.64
+d3,D3,eval,handoff[gemini25_flash_t0 conf] vs no hand-off,balanced,955,0.6816,gemini25_flash_t0,0.0905,0.0623,0.1179,,,,fixed 0.269 -> 0.253; broken 0.230 -> 0.124; agreement with specialist 0.46 -> 0.64
 d3,D3,eval,decoupled[presence gemini25_flash_t0 + gemini25_flash_t0 boxes],balanced,955,0.6377,gemini25_flash_t0,0.0466,-0.0061,0.0956,,,0.5043,"present 30.7, absent 96.8"
 d3,D3,eval,decoupled[presence gemini25_flash_t1k + gemini25_flash_t0 boxes],balanced,955,0.7309,gemini25_flash_t0,0.1397,0.1019,0.1758,,,1.1915,"present 57.3, absent 88.9"
 d3,D3,subset 98,decoupled[presence gemini25_pro_t128 + gemini25_pro_t128 boxes],balanced,98,0.79,gemini25_pro_t128,0.0974,-0.0211,0.2025,,,3.2327,"present 63.4, absent 94.6"
@@ -829,6 +848,10 @@ gme,GroundingME,eval,split[siglip presence + qwen3vl_8b boxes],balanced,805,0.28
 gme,GroundingME,eval,split[siglip presence + qwen3vl_8b boxes] vs specialist,balanced,805,0.2873,gdino,-0.1923,-0.251,-0.1344,,,,role decomposition vs the best cheap specialist; gate 0.95
 gme,GroundingME,eval,route[qwen3vl_8b]@40% vs split,balanced,805,0.2934,split[qwen3vl_8b],0.0062,-0.0484,0.0605,,,,"VLM calls: deferral 40%, split 45% (VLM boxes used where the gate says present)"
 gme,GroundingME,eval,thinking[gemini25_flash_t0 -> gemini25_flash_t1k],balanced,805,0.2392,gemini25_flash_t0,0.1016,0.0623,0.1416,,,,thinking contrast
+gme,GroundingME,eval,handoff[gemini25_flash_t0 pred],balanced,805,0.1407,gdino,-0.3389,-0.412,-0.2692,,,0.7663,fixed 0.138 -> 0.141; broken 0.480 -> 0.480; kappa 0.272 -> 0.278; beta 1.000 -> 1.000; agreement with specialist 0.02 -> 0.04
+gme,GroundingME,eval,handoff[gemini25_flash_t0 pred] vs no hand-off,balanced,805,0.1407,gemini25_flash_t0,0.0031,-0.0114,0.0172,,,,fixed 0.138 -> 0.141; broken 0.480 -> 0.480; kappa 0.272 -> 0.278; beta 1.000 -> 1.000; agreement with specialist 0.02 -> 0.04
+gme,GroundingME,eval,handoff[gemini25_flash_t0 conf],balanced,805,0.1467,gdino,-0.3329,-0.4042,-0.263,,,0.7638,fixed 0.138 -> 0.135; broken 0.480 -> 0.468; kappa 0.272 -> 0.267; beta 1.000 -> 0.976; agreement with specialist 0.02 -> 0.05
+gme,GroundingME,eval,handoff[gemini25_flash_t0 conf] vs no hand-off,balanced,805,0.1467,gemini25_flash_t0,0.009,-0.0081,0.0274,,,,fixed 0.138 -> 0.135; broken 0.480 -> 0.468; kappa 0.272 -> 0.267; beta 1.000 -> 0.976; agreement with specialist 0.02 -> 0.05
 recognition,fgvc_aircraft,deferred 400,thinking[gemini25_flash_t0 -> gemini25_flash_t4k],accuracy,400,0.6475,gemini25_flash_t0,-0.03,-0.075,0.015,,,2.9547,VLM accuracy on the 40% least-confident images
 recognition,cub200,deferred 400,thinking[gemini25_flash_t0 -> gemini25_flash_t4k],accuracy,400,0.615,gemini25_flash_t0,-0.05,-0.095,-0.005,,,2.8308,VLM accuracy on the 40% least-confident images
 recognition,stanford_cars,deferred 400,thinking[gemini25_flash_t0 -> gemini25_flash_t4k],accuracy,400,0.87,gemini25_flash_t0,0.01,-0.015,0.0375,,,2.162,VLM accuracy on the 40% least-confident images

@@ -1,7 +1,7 @@
 task,policy,unit,n,before,after,fixed,broken,p,test,gain_mass,loss_mass,example
 Fine-grained recognition (CUB-200),SigLIP~2 $\rightarrow$ + DINOv3 features (joint probe),accuracy,1000,88.0,90.3,33,10,0.0006061066312668117,McNemar,,,043.Yellow_bellied_Flycatcher/Yellow_Bellied_Flycatcher_0017_795490.jpg
 Text-defined products (FineGrainOCR),SigLIP~2 $\rightarrow$ + OCR text probe,accuracy,1000,83.2,87.6,52,8,5.205691473372798e-09,McNemar,,,062000158068/rgb_20190626_194022.jpg
-Geometry (CV-Bench distance),"Flash, 4k thinking $\rightarrow$ Depth Pro",accuracy,100,79.0,91.0,15,3,0.007537841796875,McNemar,,,2449
+Geometry (CV-Bench distance),"Flash, 4k thinking $\rightarrow$ Depth Pro",accuracy,100,86.0,91.0,7,2,0.1796875,McNemar,,,2099
 Reasoning segmentation (ReasonSeg test),re-ranked detector $\rightarrow$ text-only rewrite,IoU $\ge 0.5$,779,27.5,51.9,250,60,1.0126737600428787e-28,McNemar,28.524610605907007,7.521485721238156,4553312960_f7ed055ddd_o
 Described objects (D$^3$),specialist $\rightarrow$ defer 40\% to Qwen,score $\ge 0.5$,955,67.3,75.0,125,52,4.999750012499375e-05,perm. (240 images),19.584467124919456,4.734247013138251,5754_178
 Object existence (POPE),SigLIP~2 $\rightarrow$ Gemini~2.5 Flash,accuracy,1000,76.8,87.7,171,62,4.999750012499375e-05,perm. (458 images),,,344

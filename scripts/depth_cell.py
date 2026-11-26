@@ -42,7 +42,11 @@ def main() -> None:
     parser.add_argument("--vlms", nargs="*", default=["gemini25_flash_t0"])
     parser.add_argument("--workers", type=int, default=8)
     parser.add_argument("--seed", type=int, default=42)
+    parser.add_argument("--reparse", action="store_true", help="re-score the cached answers with parse_option")
     args = parser.parse_args()
+    if args.reparse:
+        reparse()
+        return
 
     data = load_dataset("nyu-visionx/CV-Bench", split="test")
     items = {}
@@ -137,14 +141,46 @@ def _run_vlm(vlm, key: str, task: str, items, workers: int) -> None:
 
     def ask(r):
         out = vlm.generate([r["image"].convert("RGB")], r["prompt"] + "\nAnswer with the option letter only.")
-        match = re.search(r"\(?([AB])\)?", out.text.strip().upper())
-        return {"idx": str(r["idx"]), "pred": "AB".index(match.group(1)) if match else -1, "label": _label(r),
+        return {"idx": str(r["idx"]), "pred": parse_option(out.text), "label": _label(r),
                 "raw": out.text, "input_tokens": out.input_tokens, "output_tokens": out.output_tokens,
                 "reasoning_tokens": out.reasoning_tokens, "latency_s": round(out.latency_s, 3)}
 
     with ThreadPoolExecutor(workers if vlm.spec.get("backend") else 1) as pool:
         for row in tqdm(pool.map(ask, todo), total=len(todo), desc=f"{key}/{task}"):
             _append(path, row)
+
+
+def parse_option(text: str) -> int:
+    """Option index (A = 0, B = 1) from a VLM answer; -1 if it gives none (e.g. stops before answering).
+
+    Gemini 2.5 Flash often ignores "letter only" and reasons first ("... the trailer (green box) is closer ...
+    The final answer is $\\boxed{A}$"). Taking the first A/B anywhere in the upper-cased text, as the first version
+    of this function did, then reads the "B" of "BY" or "BOX". The final answer is taken instead: a boxed letter,
+    an "answer is (X)" phrase, a bare letter on the last line, or else the last "(X)"."""
+    t = text.strip()
+    for pattern in (r"boxed\{\s*\(?([AB])\)?\s*\}", r"answer(?: is)?\s*:?\s*\(?([AB])\)"):
+        found = re.findall(pattern, t, re.IGNORECASE)
+        if found:
+            return "AB".index(found[-1].upper())
+    last = re.fullmatch(r"\W*\(?([AB])\)?\W*", t.splitlines()[-1] if t else "", re.IGNORECASE)
+    if last:   # a bare letter on the last line (the whole answer, or after the reasoning)
+        return "AB".index(last.group(1).upper())
+    found = re.findall(r"\(([AB])\)", t)
+    return "AB".index(found[-1]) if found else -1
+
+
+def reparse() -> None:
+    """Re-score every cached VLM answer of this cell with parse_option (the answers keep their full text)."""
+    for path in sorted([*CELL.glob("*_D*.jsonl"), *CELL.glob("handoff/*.jsonl")]):
+        if path.name.startswith("._"):   # macOS metadata files
+            continue
+        rows = _read(path)
+        if not rows or "raw" not in rows[0]:
+            continue
+        new = [dict(r, pred=parse_option(r["raw"])) for r in rows]
+        changed = sum(a["pred"] != b["pred"] for a, b in zip(rows, new, strict=True))
+        path.write_text("".join(json.dumps(r) + "\n" for r in new))
+        print(f"{path.name}: {changed} of {len(rows)} predictions changed")
 
 
 # --- report -----------------------------------------------------------------------------------

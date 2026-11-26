@@ -14,7 +14,7 @@ Usage:
 
 import argparse
 import json
-import re
+import sys
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
@@ -25,9 +25,12 @@ from PIL import Image, ImageDraw
 from scipy import ndimage
 from tqdm.auto import tqdm
 
-from vfmvlm.config import OUTPUT_DIR
-from vfmvlm.metrics import accuracy, paired_bootstrap
-from vfmvlm.models import load_vlm
+sys.path.insert(0, str(Path(__file__).parent))
+from depth_cell import parse_option  # noqa: E402
+
+from vfmvlm.config import OUTPUT_DIR  # noqa: E402
+from vfmvlm.metrics import accuracy, paired_bootstrap  # noqa: E402
+from vfmvlm.models import load_vlm  # noqa: E402
 
 CELL = OUTPUT_DIR / "cells" / "fresh_depth"
 NYU13 = ["bed", "books", "ceiling", "chair", "floor", "furniture", "objects", "picture", "sofa", "table", "tv",
@@ -42,7 +45,9 @@ Q_OBJECTS = ("Two objects are marked in this image: the {a} in the red box (A) a
 def build(n: int, seed: int) -> list[dict]:
     path = CELL / "questions.jsonl"
     if path.is_file():
-        return [json.loads(line) for line in path.read_text().splitlines()]
+        # image paths were written on the machine that built the questions: resolve them in this cache folder
+        return [dict(q, image=str(CELL / "images" / Path(q["image"]).name))
+                for q in (json.loads(line) for line in path.read_text().splitlines())]
     rng = np.random.default_rng(seed)
     data = load_dataset("tanganke/nyuv2", split="val")
     order = rng.permutation(len(data))
@@ -150,8 +155,7 @@ def vlm_answers(key: str, questions: list[dict], workers: int) -> None:
 
     def ask(q):
         out = vlm.generate([Image.open(q["image"]).convert("RGB")], q["prompt"])
-        m = re.search(r"\(?([AB])\)?", out.text.strip().upper())
-        return {"id": q["id"], "pred": "AB".index(m.group(1)) if m else -1, "label": q["label"], "raw": out.text[:80],
+        return {"id": q["id"], "pred": parse_option(out.text), "label": q["label"], "raw": out.text,
                 "input_tokens": out.input_tokens, "output_tokens": out.output_tokens,
                 "reasoning_tokens": out.reasoning_tokens}
 

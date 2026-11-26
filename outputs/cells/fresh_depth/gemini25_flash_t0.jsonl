@@ -4,11 +4,9 @@
 {"id": "points_417", "pred": 0, "label": 0, "raw": "(A)", "input_tokens": 307, "output_tokens": 3, "reasoning_tokens": 0}
 {"id": "points_371", "pred": 0, "label": 1, "raw": "(A)", "input_tokens": 307, "output_tokens": 3, "reasoning_tokens": 0}
 {"id": "points_578", "pred": 0, "label": 1, "raw": "(A)", "input_tokens": 307, "output_tokens": 3, "reasoning_tokens": 0}
-{"id": "points_444", "pred": 0, "label": 1, "raw": "The visual cues in the image suggest that point A is closer to the camera than p", "input_tokens": 307, "output_tokens": 161, "reasoning_tokens": 0}
 {"id": "points_566", "pred": 0, "label": 1, "raw": "(A)", "input_tokens": 307, "output_tokens": 3, "reasoning_tokens": 0}
 {"id": "points_77", "pred": 0, "label": 0, "raw": "(A)", "input_tokens": 307, "output_tokens": 3, "reasoning_tokens": 0}
 {"id": "points_492", "pred": 0, "label": 0, "raw": "(A)", "input_tokens": 307, "output_tokens": 3, "reasoning_tokens": 0}
-{"id": "points_470", "pred": 0, "label": 1, "raw": "The image shows a bedroom with a bed in the foreground and a shelf unit in the b", "input_tokens": 307, "output_tokens": 96, "reasoning_tokens": 0}
 {"id": "points_151", "pred": 0, "label": 1, "raw": "(A)", "input_tokens": 307, "output_tokens": 3, "reasoning_tokens": 0}
 {"id": "points_459", "pred": 0, "label": 1, "raw": "(A)", "input_tokens": 307, "output_tokens": 3, "reasoning_tokens": 0}
 {"id": "points_479", "pred": 0, "label": 0, "raw": "(A)", "input_tokens": 307, "output_tokens": 3, "reasoning_tokens": 0}
@@ -18,7 +16,6 @@
 {"id": "points_273", "pred": 0, "label": 0, "raw": "(A)", "input_tokens": 307, "output_tokens": 3, "reasoning_tokens": 0}
 {"id": "points_219", "pred": 0, "label": 0, "raw": "(A)", "input_tokens": 307, "output_tokens": 3, "reasoning_tokens": 0}
 {"id": "points_261", "pred": 1, "label": 1, "raw": "B", "input_tokens": 307, "output_tokens": 1, "reasoning_tokens": 0}
-{"id": "points_421", "pred": 0, "label": 1, "raw": "The answer is **(A)**.\n\nPoint A is on the pillow, which is closer to the head of", "input_tokens": 307, "output_tokens": 47, "reasoning_tokens": 0}
 {"id": "points_124", "pred": 0, "label": 0, "raw": "(A)", "input_tokens": 307, "output_tokens": 3, "reasoning_tokens": 0}
 {"id": "points_180", "pred": 0, "label": 1, "raw": "(A)", "input_tokens": 307, "output_tokens": 3, "reasoning_tokens": 0}
 {"id": "points_135", "pred": 0, "label": 0, "raw": "(A)", "input_tokens": 307, "output_tokens": 3, "reasoning_tokens": 0}
@@ -37,7 +34,6 @@
 {"id": "points_204", "pred": 0, "label": 0, "raw": "(A)", "input_tokens": 307, "output_tokens": 3, "reasoning_tokens": 0}
 {"id": "points_569", "pred": 0, "label": 0, "raw": "(A)", "input_tokens": 307, "output_tokens": 3, "reasoning_tokens": 0}
 {"id": "points_36", "pred": 0, "label": 1, "raw": "(A)", "input_tokens": 307, "output_tokens": 3, "reasoning_tokens": 0}
-{"id": "points_541", "pred": 0, "label": 1, "raw": "The correct answer is **(A)**.\n\nHere's why:\n\n*   **Perspective and Size:** Objec", "input_tokens": 307, "output_tokens": 175, "reasoning_tokens": 0}
 {"id": "points_179", "pred": 1, "label": 1, "raw": "(B)", "input_tokens": 307, "output_tokens": 3, "reasoning_tokens": 0}
 {"id": "points_558", "pred": 0, "label": 0, "raw": "(A)", "input_tokens": 307, "output_tokens": 3, "reasoning_tokens": 0}
 {"id": "points_202", "pred": 0, "label": 1, "raw": "(A)", "input_tokens": 307, "output_tokens": 3, "reasoning_tokens": 0}
@@ -56,11 +52,9 @@
 {"id": "points_460", "pred": 0, "label": 1, "raw": "A", "input_tokens": 307, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "points_174", "pred": 1, "label": 1, "raw": "(B)", "input_tokens": 307, "output_tokens": 3, "reasoning_tokens": 0}
 {"id": "points_91", "pred": 0, "label": 0, "raw": "(A)", "input_tokens": 307, "output_tokens": 3, "reasoning_tokens": 0}
-{"id": "points_71", "pred": 0, "label": 1, "raw": "The image shows a room with a bed and other furniture. Point A is marked on the ", "input_tokens": 307, "output_tokens": 256, "reasoning_tokens": 0}
 {"id": "points_260", "pred": 0, "label": 1, "raw": "(A)", "input_tokens": 307, "output_tokens": 3, "reasoning_tokens": 0}
 {"id": "points_517", "pred": 1, "label": 1, "raw": "(B)", "input_tokens": 307, "output_tokens": 3, "reasoning_tokens": 0}
 {"id": "points_521", "pred": 1, "label": 1, "raw": "(B)", "input_tokens": 307, "output_tokens": 3, "reasoning_tokens": 0}
-{"id": "points_597", "pred": 0, "label": 1, "raw": "The red circle (point A) is on the floor in the foreground, while the blue circl", "input_tokens": 307, "output_tokens": 53, "reasoning_tokens": 0}
 {"id": "points_652", "pred": 1, "label": 1, "raw": "(B)", "input_tokens": 307, "output_tokens": 3, "reasoning_tokens": 0}
 {"id": "points_14", "pred": 0, "label": 0, "raw": "(A)", "input_tokens": 307, "output_tokens": 3, "reasoning_tokens": 0}
 {"id": "points_633", "pred": 0, "label": 0, "raw": "(A)", "input_tokens": 307, "output_tokens": 3, "reasoning_tokens": 0}
@@ -132,7 +126,6 @@
 {"id": "points_422", "pred": 0, "label": 1, "raw": "(A)", "input_tokens": 307, "output_tokens": 3, "reasoning_tokens": 0}
 {"id": "points_468", "pred": 0, "label": 0, "raw": "(A)", "input_tokens": 307, "output_tokens": 3, "reasoning_tokens": 0}
 {"id": "points_119", "pred": 0, "label": 0, "raw": "(A)", "input_tokens": 307, "output_tokens": 3, "reasoning_tokens": 0}
-{"id": "points_2", "pred": 0, "label": 1, "raw": "The image shows a perspective view of an office interior.\nPoint A (red circle) i", "input_tokens": 307, "output_tokens": 194, "reasoning_tokens": 0}
 {"id": "points_220", "pred": 0, "label": 0, "raw": "(A)", "input_tokens": 307, "output_tokens": 3, "reasoning_tokens": 0}
 {"id": "points_45", "pred": 0, "label": 1, "raw": "(A)", "input_tokens": 307, "output_tokens": 3, "reasoning_tokens": 0}
 {"id": "points_35", "pred": 0, "label": 0, "raw": "(A)", "input_tokens": 307, "output_tokens": 3, "reasoning_tokens": 0}
@@ -152,7 +145,6 @@
 {"id": "points_235", "pred": 0, "label": 1, "raw": "(A)", "input_tokens": 307, "output_tokens": 3, "reasoning_tokens": 0}
 {"id": "points_298", "pred": 0, "label": 1, "raw": "(A)", "input_tokens": 307, "output_tokens": 3, "reasoning_tokens": 0}
 {"id": "points_245", "pred": 1, "label": 1, "raw": "(B)", "input_tokens": 307, "output_tokens": 3, "reasoning_tokens": 0}
-{"id": "points_144", "pred": 0, "label": 0, "raw": "The answer is **(B)**.\n\nPoint B is on the desk in the foreground, while point A ", "input_tokens": 307, "output_tokens": 36, "reasoning_tokens": 0}
 {"id": "points_471", "pred": 0, "label": 0, "raw": "(A)", "input_tokens": 307, "output_tokens": 3, "reasoning_tokens": 0}
 {"id": "points_193", "pred": 1, "label": 1, "raw": "(B)", "input_tokens": 307, "output_tokens": 3, "reasoning_tokens": 0}
 {"id": "points_494", "pred": 1, "label": 0, "raw": "(B)", "input_tokens": 307, "output_tokens": 3, "reasoning_tokens": 0}
@@ -163,7 +155,6 @@
 {"id": "points_150", "pred": 1, "label": 0, "raw": "(B)", "input_tokens": 307, "output_tokens": 3, "reasoning_tokens": 0}
 {"id": "points_506", "pred": 0, "label": 1, "raw": "(A)", "input_tokens": 307, "output_tokens": 3, "reasoning_tokens": 0}
 {"id": "points_80", "pred": 1, "label": 1, "raw": "(B)", "input_tokens": 307, "output_tokens": 3, "reasoning_tokens": 0}
-{"id": "points_454", "pred": 0, "label": 0, "raw": "The correct answer is **(A)**.\n\nHere's why:\n\n* **Perspective and Overlap:** Poin", "input_tokens": 307, "output_tokens": 96, "reasoning_tokens": 0}
 {"id": "points_252", "pred": 0, "label": 1, "raw": "(A)", "input_tokens": 307, "output_tokens": 3, "reasoning_tokens": 0}
 {"id": "points_230", "pred": 1, "label": 0, "raw": "(B)", "input_tokens": 307, "output_tokens": 3, "reasoning_tokens": 0}
 {"id": "points_619", "pred": 0, "label": 0, "raw": "(A)", "input_tokens": 307, "output_tokens": 3, "reasoning_tokens": 0}
@@ -172,19 +163,14 @@
 {"id": "points_0", "pred": 0, "label": 0, "raw": "(A)", "input_tokens": 307, "output_tokens": 3, "reasoning_tokens": 0}
 {"id": "points_626", "pred": 0, "label": 0, "raw": "(A)", "input_tokens": 307, "output_tokens": 3, "reasoning_tokens": 0}
 {"id": "points_293", "pred": 0, "label": 0, "raw": "(A)", "input_tokens": 307, "output_tokens": 3, "reasoning_tokens": 0}
-{"id": "points_331", "pred": 0, "label": 0, "raw": "The camera is positioned in a way that objects further away appear smaller and h", "input_tokens": 307, "output_tokens": 101, "reasoning_tokens": 0}
 {"id": "points_145", "pred": 1, "label": 1, "raw": "(B)", "input_tokens": 307, "output_tokens": 3, "reasoning_tokens": 0}
 {"id": "points_353", "pred": 0, "label": 1, "raw": "(A)", "input_tokens": 307, "output_tokens": 3, "reasoning_tokens": 0}
 {"id": "points_50", "pred": 0, "label": 0, "raw": "(A)", "input_tokens": 307, "output_tokens": 3, "reasoning_tokens": 0}
 {"id": "points_156", "pred": 1, "label": 1, "raw": "(B)", "input_tokens": 307, "output_tokens": 3, "reasoning_tokens": 0}
 {"id": "points_90", "pred": 0, "label": 1, "raw": "(A)", "input_tokens": 307, "output_tokens": 3, "reasoning_tokens": 0}
 {"id": "points_244", "pred": 0, "label": 0, "raw": "(A)", "input_tokens": 307, "output_tokens": 3, "reasoning_tokens": 0}
-{"id": "points_601", "pred": 0, "label": 1, "raw": "The image shows a room with furniture and a person. Point A is located on the ba", "input_tokens": 307, "output_tokens": 73, "reasoning_tokens": 0}
 {"id": "points_72", "pred": 0, "label": 0, "raw": "A", "input_tokens": 307, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "points_108", "pred": 1, "label": 0, "raw": "(B)", "input_tokens": 307, "output_tokens": 3, "reasoning_tokens": 0}
-{"id": "points_383", "pred": 1, "label": 0, "raw": "The objects around point A appear larger and more detailed, suggesting they are ", "input_tokens": 307, "output_tokens": 51, "reasoning_tokens": 0}
-{"id": "points_192", "pred": 0, "label": 0, "raw": "The image shows a room with furniture and bookshelves.\nPoint A (red circle) is l", "input_tokens": 307, "output_tokens": 93, "reasoning_tokens": 0}
-{"id": "points_281", "pred": 0, "label": 0, "raw": "The image provided shows a bathroom scene.\nPoint A (red circle) is located on th", "input_tokens": 307, "output_tokens": 256, "reasoning_tokens": 0}
 {"id": "points_68", "pred": 0, "label": 0, "raw": "(A)", "input_tokens": 307, "output_tokens": 3, "reasoning_tokens": 0}
 {"id": "points_430", "pred": 0, "label": 0, "raw": "(A)", "input_tokens": 307, "output_tokens": 3, "reasoning_tokens": 0}
 {"id": "points_545", "pred": 0, "label": 0, "raw": "(A)", "input_tokens": 307, "output_tokens": 3, "reasoning_tokens": 0}
@@ -203,7 +189,6 @@
 {"id": "objects_554", "pred": 0, "label": 0, "raw": "A", "input_tokens": 315, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "objects_449", "pred": 0, "label": 0, "raw": "A", "input_tokens": 315, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "objects_142", "pred": 1, "label": 1, "raw": "(B)", "input_tokens": 315, "output_tokens": 3, "reasoning_tokens": 0}
-{"id": "objects_486", "pred": 0, "label": 1, "raw": "The picture (A) is closer to the camera.", "input_tokens": 315, "output_tokens": 11, "reasoning_tokens": 0}
 {"id": "objects_589", "pred": 0, "label": 0, "raw": "(A)", "input_tokens": 315, "output_tokens": 3, "reasoning_tokens": 0}
 {"id": "objects_516", "pred": 1, "label": 1, "raw": "(B)", "input_tokens": 315, "output_tokens": 3, "reasoning_tokens": 0}
 {"id": "objects_606", "pred": 0, "label": 0, "raw": "A", "input_tokens": 315, "output_tokens": 1, "reasoning_tokens": 0}
@@ -211,7 +196,6 @@
 {"id": "objects_125", "pred": 0, "label": 0, "raw": "(A)", "input_tokens": 315, "output_tokens": 3, "reasoning_tokens": 0}
 {"id": "objects_604", "pred": 1, "label": 1, "raw": "(B)", "input_tokens": 315, "output_tokens": 3, "reasoning_tokens": 0}
 {"id": "objects_456", "pred": 1, "label": 1, "raw": "(B)", "input_tokens": 315, "output_tokens": 3, "reasoning_tokens": 0}
-{"id": "objects_602", "pred": 1, "label": 1, "raw": "The window (B) is closer to the camera.", "input_tokens": 315, "output_tokens": 11, "reasoning_tokens": 0}
 {"id": "objects_436", "pred": 1, "label": 0, "raw": "B", "input_tokens": 315, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "objects_101", "pred": 1, "label": 1, "raw": "(B)", "input_tokens": 315, "output_tokens": 3, "reasoning_tokens": 0}
 {"id": "objects_561", "pred": 1, "label": 1, "raw": "B", "input_tokens": 315, "output_tokens": 1, "reasoning_tokens": 0}
@@ -275,7 +259,6 @@
 {"id": "objects_398", "pred": 1, "label": 1, "raw": "(B)", "input_tokens": 315, "output_tokens": 3, "reasoning_tokens": 0}
 {"id": "objects_325", "pred": 0, "label": 0, "raw": "(A)", "input_tokens": 315, "output_tokens": 3, "reasoning_tokens": 0}
 {"id": "objects_539", "pred": 1, "label": 1, "raw": "B", "input_tokens": 315, "output_tokens": 1, "reasoning_tokens": 0}
-{"id": "objects_16", "pred": 0, "label": 0, "raw": "The window (A) is closer to the camera. The picture (B) is further back in the r", "input_tokens": 315, "output_tokens": 33, "reasoning_tokens": 0}
 {"id": "objects_400", "pred": 1, "label": 1, "raw": "(B)", "input_tokens": 315, "output_tokens": 3, "reasoning_tokens": 0}
 {"id": "objects_579", "pred": 1, "label": 1, "raw": "(B)", "input_tokens": 315, "output_tokens": 3, "reasoning_tokens": 0}
 {"id": "objects_536", "pred": 0, "label": 0, "raw": "A", "input_tokens": 315, "output_tokens": 1, "reasoning_tokens": 0}
@@ -284,8 +267,6 @@
 {"id": "objects_62", "pred": 0, "label": 0, "raw": "(A)", "input_tokens": 315, "output_tokens": 3, "reasoning_tokens": 0}
 {"id": "objects_127", "pred": 1, "label": 1, "raw": "(B)", "input_tokens": 315, "output_tokens": 3, "reasoning_tokens": 0}
 {"id": "objects_146", "pred": 1, "label": 1, "raw": "B", "input_tokens": 315, "output_tokens": 1, "reasoning_tokens": 0}
-{"id": "objects_27", "pred": 1, "label": 1, "raw": "The bed (B) is closer to the camera.", "input_tokens": 315, "output_tokens": 11, "reasoning_tokens": 0}
-{"id": "objects_441", "pred": 1, "label": 0, "raw": "The objects are marked as follows:\n(A) the picture (red box)\n(B) the window (blu", "input_tokens": 315, "output_tokens": 101, "reasoning_tokens": 0}
 {"id": "objects_247", "pred": 0, "label": 0, "raw": "A", "input_tokens": 315, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "objects_330", "pred": 0, "label": 1, "raw": "A", "input_tokens": 315, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "objects_390", "pred": 0, "label": 1, "raw": "(A)", "input_tokens": 315, "output_tokens": 3, "reasoning_tokens": 0}
@@ -300,7 +281,6 @@
 {"id": "objects_498", "pred": 0, "label": 1, "raw": "A", "input_tokens": 315, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "objects_462", "pred": 0, "label": 0, "raw": "A", "input_tokens": 315, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "objects_67", "pred": 1, "label": 1, "raw": "B", "input_tokens": 315, "output_tokens": 1, "reasoning_tokens": 0}
-{"id": "objects_546", "pred": 1, "label": 1, "raw": "The object in the red box (A), the sofa, appears closer to the camera than the o", "input_tokens": 315, "output_tokens": 67, "reasoning_tokens": 0}
 {"id": "objects_340", "pred": 1, "label": 1, "raw": "B", "input_tokens": 315, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "objects_229", "pred": 0, "label": 0, "raw": "A", "input_tokens": 315, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "objects_201", "pred": 0, "label": 0, "raw": "(A)", "input_tokens": 315, "output_tokens": 3, "reasoning_tokens": 0}
@@ -334,7 +314,6 @@
 {"id": "objects_136", "pred": 1, "label": 1, "raw": "B", "input_tokens": 315, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "objects_625", "pred": 0, "label": 0, "raw": "A", "input_tokens": 315, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "objects_95", "pred": 1, "label": 1, "raw": "(B)", "input_tokens": 315, "output_tokens": 3, "reasoning_tokens": 0}
-{"id": "objects_175", "pred": 0, "label": 1, "raw": "The chair (B) is closer to the camera. The picture (A) is on the wall in the bac", "input_tokens": 315, "output_tokens": 45, "reasoning_tokens": 0}
 {"id": "objects_186", "pred": 0, "label": 0, "raw": "A", "input_tokens": 315, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "objects_263", "pred": 0, "label": 1, "raw": "A", "input_tokens": 315, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "objects_411", "pred": 0, "label": 0, "raw": "A", "input_tokens": 315, "output_tokens": 1, "reasoning_tokens": 0}
@@ -398,3 +377,24 @@
 {"id": "objects_583", "pred": 0, "label": 1, "raw": "A", "input_tokens": 315, "output_tokens": 1, "reasoning_tokens": 0}
 {"id": "objects_69", "pred": 1, "label": 1, "raw": "(B)", "input_tokens": 315, "output_tokens": 3, "reasoning_tokens": 0}
 {"id": "objects_410", "pred": 1, "label": 1, "raw": "(B)", "input_tokens": 315, "output_tokens": 3, "reasoning_tokens": 0}
+{"id": "points_444", "pred": 1, "label": 1, "raw": "(B)", "input_tokens": 307, "output_tokens": 3, "reasoning_tokens": 0}
+{"id": "points_470", "pred": 1, "label": 1, "raw": "(B)", "input_tokens": 307, "output_tokens": 3, "reasoning_tokens": 0}
+{"id": "points_421", "pred": 1, "label": 1, "raw": "(B)", "input_tokens": 307, "output_tokens": 3, "reasoning_tokens": 0}
+{"id": "points_541", "pred": 0, "label": 1, "raw": "(A)", "input_tokens": 307, "output_tokens": 3, "reasoning_tokens": 0}
+{"id": "points_71", "pred": 0, "label": 1, "raw": "(A)", "input_tokens": 307, "output_tokens": 3, "reasoning_tokens": 0}
+{"id": "points_597", "pred": 0, "label": 1, "raw": "A", "input_tokens": 307, "output_tokens": 1, "reasoning_tokens": 0}
+{"id": "points_2", "pred": 0, "label": 1, "raw": "(A)", "input_tokens": 307, "output_tokens": 3, "reasoning_tokens": 0}
+{"id": "points_144", "pred": 1, "label": 0, "raw": "(B)", "input_tokens": 307, "output_tokens": 3, "reasoning_tokens": 0}
+{"id": "points_454", "pred": 0, "label": 0, "raw": "(A)", "input_tokens": 307, "output_tokens": 3, "reasoning_tokens": 0}
+{"id": "points_331", "pred": 1, "label": 0, "raw": "The image shows a kitchen scene.\nPoint A (red circle) is located on the kitchen counter, near the sink.\nPoint B (blue circle) is located on the floor, near the base of the dishwasher.\n\nTo determine which point is closer to the camera, we need to consider the perspective and depth cues in the image.\n\nObjects that appear higher in the image (assuming a typical camera angle looking slightly down or straight ahead) and are on a surface that recedes away from the camera (like a counter) tend to be further away. Objects on the floor that are closer to the bottom of the image tend to be closer to the camera.\n\nIn this image:\n- Point A is on the counter. The counter surface recedes into the background. Point A is positioned further back on the counter relative to the front edge of the counter.\n- Point B is on the floor. The floor surface extends from the foreground towards the background. Point B is positioned closer to the foreground of the floor.\n\nBased on these observations, point B appears to be closer to the camera than point A.\n\nThe final answer is $\\boxed{B}$", "input_tokens": 307, "output_tokens": 236, "reasoning_tokens": 0}
+{"id": "points_601", "pred": 0, "label": 1, "raw": "(A)", "input_tokens": 307, "output_tokens": 3, "reasoning_tokens": 0}
+{"id": "points_383", "pred": 0, "label": 0, "raw": "The point closer to the camera is **point A**.\n\nPoint A is located on the countertop in the foreground, while point B is on the refrigerator in the background.\n\nThe final answer is $\\boxed{A}$", "input_tokens": 307, "output_tokens": 44, "reasoning_tokens": 0}
+{"id": "points_192", "pred": 0, "label": 0, "raw": "(A)", "input_tokens": 307, "output_tokens": 3, "reasoning_tokens": 0}
+{"id": "points_281", "pred": 1, "label": 0, "raw": "(B)", "input_tokens": 307, "output_tokens": 3, "reasoning_tokens": 0}
+{"id": "objects_486", "pred": 1, "label": 1, "raw": "B", "input_tokens": 315, "output_tokens": 1, "reasoning_tokens": 0}
+{"id": "objects_602", "pred": 1, "label": 1, "raw": "(B)", "input_tokens": 315, "output_tokens": 3, "reasoning_tokens": 0}
+{"id": "objects_16", "pred": 1, "label": 0, "raw": "(B)", "input_tokens": 315, "output_tokens": 3, "reasoning_tokens": 0}
+{"id": "objects_27", "pred": 1, "label": 1, "raw": "(B)", "input_tokens": 315, "output_tokens": 3, "reasoning_tokens": 0}
+{"id": "objects_441", "pred": 1, "label": 0, "raw": "B", "input_tokens": 315, "output_tokens": 1, "reasoning_tokens": 0}
+{"id": "objects_546", "pred": 1, "label": 1, "raw": "(B)", "input_tokens": 315, "output_tokens": 3, "reasoning_tokens": 0}
+{"id": "objects_175", "pred": 1, "label": 1, "raw": "(B)", "input_tokens": 315, "output_tokens": 3, "reasoning_tokens": 0}
