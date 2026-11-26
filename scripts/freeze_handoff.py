@@ -88,9 +88,9 @@ def main() -> None:
             print(f"{head:<8} {name:<14} done", flush=True)
     _write(rows)
     _pooled()
-    _pooled(heads=("ce", "arcface"), tag="_shared")
+    _pooled(heads=("ce", "arcface"), tag="_shared")   # heads every VLM was run on: like-for-like across VLMs
     for name in DATASETS:   # per dataset (Figure 2): the same pooled contrasts, one dataset at a time
-        _pooled(heads=("ce", "arcface"), tag=f"_shared_{name}", datasets=(name,))   # heads every VLM was run on: like-for-like across VLMs
+        _pooled(heads=("ce", "arcface"), tag=f"_shared_{name}", datasets=(name,))
     _framing_did()
     _kappa_beta()
 

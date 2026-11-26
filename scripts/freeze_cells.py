@@ -282,8 +282,10 @@ def _recognition_thinking(models) -> list[dict]:
         oa = np.array([float(ra[i]["pred"] == ra[i]["label"]) for i in ids])
         ob = np.array([float(rb[i]["pred"] == rb[i]["label"]) for i in ids])
         out.append(_row("recognition", ds, f"deferred {len(ids)}", "thinking[gemini25_flash_t0 -> gemini25_flash_t4k]",
-                        "accuracy", oa, "gemini25_flash_t0", ob, usd=_usd(models, "gemini25_flash_t4k", list(ra.values())),
-                        note="VLM accuracy on the 40% least-confident images" + (", anonymised prompt" if suffix else "")))
+                        "accuracy", oa, "gemini25_flash_t0", ob,
+                        usd=_usd(models, "gemini25_flash_t4k", list(ra.values())),
+                        note="VLM accuracy on the 40% least-confident images"
+                             + (", anonymised prompt" if suffix else "")))
     return out
 
 
@@ -301,7 +303,8 @@ def _recognition_every(models) -> list[dict]:
         spec = np.array([float(x["candidates"][0] == x["label"]) for x in r])
         ok = np.array([float(x["pred"] == x["label"]) for x in r])
         enc = f.stem.removeprefix("test_top3-").removesuffix("-lp-s42")
-        out.append(_row("recognition", ds, f"test 1000 ({enc})", f"every[{model}]", "accuracy", ok, f"specialist[{enc}]",
+        out.append(_row("recognition", ds, f"test 1000 ({enc})", f"every[{model}]", "accuracy", ok,
+                        f"specialist[{enc}]",
                         spec, usd=_usd(models, model, r), note="VLM answers every image (top-3 candidates)"))
     return out
 
@@ -328,7 +331,7 @@ def _depth(models) -> list[dict]:
                 out += _routing("depth", "CV-Bench-3D", task, margin, ok[ref], ok[k], k, ref)
         if "dav2" in files:
             # cheap second opinion: average of the two depth models' signed margins (pre-specified, no fitting)
-            signed = lambda f: np.array([(1 if f[i]["pred"] == 1 else -1) * f[i]["margin"] for i in ids])  # noqa: E731
+            signed = lambda f, ids=ids: np.array([(1 if f[i]["pred"] == 1 else -1) * f[i]["margin"] for i in ids])  # noqa: E731
             fused = (signed(files[ref]) + signed(files["dav2"])) / 2
             label = np.array([files[ref][i]["label"] for i in ids])
             ok_f = ((fused > 0).astype(int) == label).astype(float)
@@ -410,7 +413,26 @@ def _pope(models) -> list[dict]:
             out += _routing("pope", "POPE-adv", "eval", conf_pope, cheap[ref], ok, k, ref, img)
             g_ev = np.array([spec[i]["gdino"] for i in ev])
             feats = np.column_stack([conf_pope, np.log(s_ev), g_ev, ze, (s_ev >= thr_s) == (g_ev >= thr_g)])
-            out += [dict(r, metric="accuracy") for r in _learned("pope", "POPE-adv", feats, cheap[ref], ok, k, ref, img)]
+            out += [dict(r, metric="accuracy")
+                    for r in _learned("pope", "POPE-adv", feats, cheap[ref], ok, k, ref, img)]
+    # information transfer (pope_handoff.py): the VLM is told SigLIP 2's calibrated probability before it answers
+    for f in sorted((CELLS / "pope" / "handoff").glob("*_conf.jsonl")):
+        base_key = f.stem.removesuffix("_conf")
+        rows, plain = {r["id"]: r for r in _read(f)}, vlm.get(base_key, {})
+        if not all(i in rows and i in plain for i in ev):
+            continue
+        ok_h = np.array([float(rows[i]["pred"] == label[i]) for i in ev])
+        ok_p = np.array([float(plain[i]["pred"] == label[i]) for i in ev])
+        spec_ok = cheap["siglip"].astype(bool)
+        kb = {name: (o[~spec_ok].mean(), 1 - o[spec_ok].mean()) for name, o in (("plain", ok_p), ("handoff", ok_h))}
+        note = (f"fixed (VLM right | SigLIP wrong) {kb['plain'][0]:.2f} -> {kb['handoff'][0]:.2f}; broken (VLM wrong | "
+                f"SigLIP right) {kb['plain'][1]:.2f} -> {kb['handoff'][1]:.2f}")
+        key = f"handoff[{base_key} conf]"
+        out.append(_row("pope", "POPE-adv", "eval", key, "accuracy", ok_h, ref, cheap[ref], groups=img,
+                        usd=_usd(models, base_key, list(rows.values())), note=note))
+        out.append(_row("pope", "POPE-adv", "eval", f"{key} vs no hand-off", "accuracy", ok_h, base_key, ok_p,
+                        groups=img, note=note))
+        out += _routing("pope", "POPE-adv", "eval", conf_pope, cheap[ref], ok_h, f"{base_key} conf", ref, img)
     # thinking contrasts on common items
     for a, b in (("gemini25_flash_t4k", "gemini25_flash_t0"), ("qwen3vl_8b_thinking", "qwen3vl_8b")):
         common = [i for i in ev if i in vlm.get(a, {}) and i in vlm.get(b, {})]

@@ -521,6 +521,14 @@ pope,POPE-adv,eval,route[gemini25_flash_t4k]@holdout,routed,511,0.8532,siglip,0.
 pope,POPE-adv,eval,route[gemini25_flash_t4k]@cross-fit,routed,1000,0.844,siglip,0.076,0.0558,0.0968,0.0501,0.0948,,budget mode 40% (100% of folds)
 pope,POPE-adv,eval,learned[gemini25_flash_t4k],accuracy,1000,0.844,siglip,0.076,0.0519,0.1009,,,,"learned router (abstaining), VLM calls 58.9%"
 pope,POPE-adv,eval,learned[gemini25_flash_t4k] vs confidence@same-rate,accuracy,1000,0.844,route[gemini25_flash_t4k]@same-rate,-0.014,-0.0316,0.0041,,,,"learned router (abstaining), VLM calls 58.9%"
+pope,POPE-adv,eval,handoff[gemini25_flash_t0 conf],accuracy,1000,0.867,siglip,0.099,0.0752,0.1228,,,0.4706,fixed (VLM right | SigLIP wrong) 0.74 -> 0.56; broken (VLM wrong | SigLIP right) 0.08 -> 0.04
+pope,POPE-adv,eval,handoff[gemini25_flash_t0 conf] vs no hand-off,accuracy,1000,0.867,gemini25_flash_t0,-0.01,-0.0276,0.0071,,,,fixed (VLM right | SigLIP wrong) 0.74 -> 0.56; broken (VLM wrong | SigLIP right) 0.08 -> 0.04
+pope,POPE-adv,eval,route[gemini25_flash_t0 conf]@10%,routed,1000,0.805,siglip,0.037,0.0246,0.0503,,,,
+pope,POPE-adv,eval,route[gemini25_flash_t0 conf]@20%,routed,1000,0.818,siglip,0.05,0.0335,0.0667,,,,
+pope,POPE-adv,eval,route[gemini25_flash_t0 conf]@30%,routed,1000,0.829,siglip,0.061,0.0428,0.079,,,,
+pope,POPE-adv,eval,route[gemini25_flash_t0 conf]@40%,routed,1000,0.843,siglip,0.075,0.056,0.0939,,,,
+pope,POPE-adv,eval,route[gemini25_flash_t0 conf]@holdout,routed,511,0.8532,siglip,0.0724,0.0474,0.0983,,,,budget 40% chosen on the development half; reported on the held-out half
+pope,POPE-adv,eval,route[gemini25_flash_t0 conf]@cross-fit,routed,1000,0.843,siglip,0.075,0.056,0.0939,0.0538,0.0913,,budget mode 40% (100% of folds)
 pope,POPE-adv,common 1000,gemini25_flash_t4k (thinking),accuracy,1000,0.866,gemini25_flash_t0,-0.011,-0.0252,0.003,,,,thinking contrast
 pope,POPE-adv,common 100,qwen3vl_8b_thinking (thinking),accuracy,100,0.86,qwen3vl_8b,0.01,-0.0306,0.0566,,,,thinking contrast
 d3,D3,eval,gdino,balanced,955,0.4888,siglip,-0.0636,-0.1022,-0.0271,,,,threshold 0.65

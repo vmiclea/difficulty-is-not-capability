@@ -56,7 +56,7 @@ official D³ release into `$VFMVLM_D3_ROOT` (default `./dataset/d3`); the recogn
 `configs/datasets.yaml` (`$VFMVLM_DATA_ROOT`, default `./dataset`).
 
 **Level 3** (re-running the models) uses `run_vlm.py`, `handoff_sweep.py` and the task scripts (`seg_cell.py`,
-`d3_cell.py`, `gme_cell.py`, `pope_cell.py`, `depth_cell.py`, `fresh_depth.py`, `planner.py`, `score_fusion.py
+`d3_cell.py`, `gme_cell.py`, `pope_cell.py`, `pope_handoff.py`, `depth_cell.py`, `fresh_depth.py`, `planner.py`, `score_fusion.py
 --score`). Open models need a GPU (one NVIDIA L4 was used); Gemini models need a Google Cloud project with Vertex AI
 (`GOOGLE_CLOUD_PROJECT`). Closed-model versions change over time, so re-running them will not reproduce the cached
 answers exactly; the model identifiers and query dates are given in the article.
@@ -68,7 +68,7 @@ In a fresh virtual environment installed only from this repository (`pip install
 - **Level 1**, offline: all 16 result tables in `outputs/results/` are regenerated identically.
 - **Level 2**, with the public benchmarks downloaded into an empty cache (plus the D³ annotations and the
   recognition datasets supplied through the environment variables above): the results of all other tasks
-  (`cells.csv`, 839 rows), the planner baselines and the price-sensitivity analysis are regenerated identically, and
+  (`cells.csv`, 847 rows), the planner baselines and the price-sensitivity analysis are regenerated identically, and
   `make_figures.py` reproduces the article's accuracy–cost frontier and correction/breakage figures pixel for pixel.
 
 Some article figures are designed versions of script output (the four-axes overview, the results map, the deferral
