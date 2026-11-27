@@ -310,6 +310,68 @@ def reparse(planner_key: str, priors: bool, tasks: list[str]) -> None:
               f"{len(changed)} reliable answers whose choice changes")
 
 
+def sensitivity(planner_key: str, tasks: list[str]) -> None:
+    """Parser-audit sensitivity (no calls). The items re-asked by --reask-unreliable (identified in the
+    <task>.jsonl.bak-unreliable backups) are scored three ways: as re-asked (the reported result), as an invalid
+    answer (score 0), and with a deterministic fallback to the task's first, cheapest pipeline (the specialist).
+    Output: outputs/results/planner_sensitivity.csv."""
+    rows = []
+    for priors in (False, True):
+        run = planner_key + ("-priors" if priors else "")
+        for key in tasks:
+            task = reasonseg() if key == "reasonseg" else described() if key == "d3" else recognition(key)
+            path = CELL / run / f"{key}.jsonl"
+            picks = {r["id"]: r for r in fc._read(path) if "error" not in r}
+            backup = path.with_name(path.name + ".bak-unreliable")
+            reasked = {r["id"] for r in fc._read(backup) if unreliable(r)} if backup.is_file() else set()
+            fallback = list(task["options"])[0]
+            for variant, choice in (("re-asked", None), ("invalid", ""), ("fallback to " + fallback, fallback)):
+                alt = {i: (dict(r, choice=choice or None) if variant != "re-asked" and i in reasked else r)
+                       for i, r in picks.items()}
+                r = evaluate(key, task, alt, run, None)[-1]
+                r.update(subset=f"{variant}; {len(reasked)} items re-asked")
+                rows.append(r)
+                print(f"{run:<26} {key:<14} {variant:<24} {100 * r['value']:5.1f}  {100 * r['delta']:+.1f} "
+                      f"[{100 * r['ci_lo']:+.1f}, {100 * r['ci_hi']:+.1f}] vs {r['ref']}  (n re-asked {len(reasked)})")
+    with open(fc.OUT / "planner_sensitivity.csv", "w", newline="") as f:
+        writer = csv.DictWriter(f, fieldnames=["family", "benchmark", "subset", "pipeline", "metric", "n", "value",
+                                               "ref", "delta", "ci_lo", "ci_hi", "note"], extrasaction="ignore")
+        writer.writeheader()
+        writer.writerows(rows)
+    # supplementary table: difference to the best fixed pipeline, per task, run and treatment of the re-asked items
+    label = {"fgvc_aircraft": "FGVC Aircraft", "cub200": "CUB-200", "reasonseg": "ReasonSeg val", "d3": "D$^3$"}
+    runs = (planner_key, planner_key + "-priors")
+
+    def find(key, run, variant):
+        return next(x for x in rows if x["benchmark"] == key and x["pipeline"] == f"planner[{run}]"
+                    and x["subset"].startswith(variant))
+
+    body = []
+    for key in tasks:
+        n = " / ".join(find(key, run, "re-asked")["subset"].split("; ")[1].split()[0] for run in runs)
+        cells = [find(key, run, v) for run in runs for v in ("re-asked", "invalid", "fallback")]
+        body.append(f"{label[key]} ({n}) & " + " & ".join(
+            f"${100 * r['delta']:+.1f}$ [${100 * r['ci_lo']:+.1f}$, ${100 * r['ci_hi']:+.1f}$]" for r in cells)
+            + " \\\\")
+    tex = [r"\begin{table}[htbp]", r"\centering", r"\small",
+           r"\caption{Sensitivity of the planner results (main paper, Table~\ref{main-tab:planner}) to the treatment "
+           r"of the answers whose choice could not be read unambiguously (in brackets: their number, zero-shot / "
+           r"+ priors). Re-asked: asked again with the same prompt (the reported result); invalid: scored 0; "
+           r"fallback: "
+           r"replaced by the task's first, cheapest pipeline (the specialist; Grounding DINO for ReasonSeg). "
+           r"Difference to the best fixed pipeline, points, 95\% paired bootstrap CI. No call is made.}",
+           r"\label{tab:s-planner-sensitivity}", r"\begin{adjustbox}{max width=\textwidth}",
+           r"\begin{tabular}{@{}lcccccc@{}}", r"\toprule",
+           r" & \multicolumn{3}{c}{Planner, zero-shot} & \multicolumn{3}{c}{Planner + priors} \\",
+           r"\cmidrule(lr){2-4}\cmidrule(lr){5-7}",
+           r"Task & re-asked & invalid & fallback & re-asked & invalid & fallback \\", r"\midrule", *body,
+           r"\bottomrule", r"\end{tabular}", r"\end{adjustbox}", r"\end{table}"]
+    sup = Path(__file__).resolve().parents[1] / "paper" / "supplementary" / "tab_s_planner_sensitivity.tex"
+    if sup.parent.is_dir():
+        sup.write_text("\n".join(tex) + "\n")
+        print(f"-> {sup}")
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--planner", default="gemini25_flash_t0")
@@ -324,7 +386,13 @@ def main() -> None:
                              "replacing those rows; then evaluate as usual")
     parser.add_argument("--reparse", action="store_true",
                         help="no calls: re-parse every stored answer with parse_letter and report differences")
+    parser.add_argument("--sensitivity", action="store_true",
+                        help="no calls: score the planner with the re-asked items (parser audit) replaced by an "
+                             "invalid answer (score 0) or by a deterministic fallback to the first, cheapest pipeline")
     args = parser.parse_args()
+    if args.sensitivity:
+        sensitivity(args.planner, args.tasks)
+        return
     if args.reparse:
         reparse(args.planner, args.priors, args.tasks)
         return
