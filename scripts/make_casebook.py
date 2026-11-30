@@ -582,23 +582,34 @@ def main() -> None:
         p = f"{st['p']:.1g}" if st["p"] >= 1e-4 else f"$<10^{{{int(np.ceil(np.log10(max(st['p'], 1e-300))))}}}$"
         p += "$^\\dagger$" if st["test"] != "McNemar" else ""
         mass = (f"$+{st['gain_mass']:.1f}$ / $-{st['loss_mass']:.1f}$" if st["gain_mass"] is not None else "---")
+        # change in the primary metric, unrounded: continuous masses where they exist, else exact counts
+        delta = (st["gain_mass"] - st["loss_mass"] if st["gain_mass"] is not None
+                 else 100 * (st["fixed"] - st["broken"]) / st["n"])
+        metric = "gIoU" if k == "seg" else "balanced" if k in ("d3", "think") else "acc."
         tex.append(f"{task} & {policy} & {unit} & {st['n']} & {st['before']:.1f} & {st['after']:.1f} & "
-                   f"{st['fixed']} & {st['broken']} & {p} & {mass} \\\\")
+                   f"{st['fixed']} & {st['broken']} & {p} & {mass} & ${delta:+.1f}$ {metric} \\\\")
     with open(OUTPUT_DIR / "results" / "casebook.csv", "w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=list(rows[0]))
         w.writeheader()
         w.writerows(rows)
     head = ["\\begin{table*}[tbp]", "\\centering", "\\small",
-            "\\caption{Inputs fixed and broken by each recommended fusion, against the policy it replaces (same items;",
+            "\\caption{Selected policy comparisons: inputs fixed and broken by each policy against the policy it replaces "
+            "(same items;",
             "cached per-item outputs, same subsets and thresholds as the main tables). Before/after: accuracy or share",
             "of items at IoU / score $\\ge 0.5$ (\\%). $p$: exact McNemar test, or ($^\\dagger$) an image-level sign-flip",
             "permutation test where several items share an image (D$^3$: 240 images; POPE: 458). Gain / loss mass: the",
             "continuous version of fixed / broken (Eq.~\\eqref{eq:fixbreak}) on the raw IoU or per-query score, in points,",
             "weighted as the task metric (D$^3$: balanced weights), so that gain $-$ loss equals the metric difference",
-            "(D$^3$ rows: the balanced-score gains of Table~\\ref{tab:d3}; ReasonSeg: the gIoU gain).}",
-            "\\label{tab:casebook}", "\\begin{adjustbox}{max width=\\textwidth}", "\\begin{tabular}{@{}lllrrrrrll@{}}",
+            "(D$^3$ rows: the balanced-score gains of Table~\\ref{tab:d3}; ReasonSeg: the gIoU gain). "
+            "$\\Delta$ metric: the change in",
+            "the primary task metric, from unrounded results. On ReasonSeg and D$^3$ it differs from the change "
+            "in the thresholded",
+            "share (after $-$ before).}",
+            "\\label{tab:casebook}", "\\begin{adjustbox}{max width=\\textwidth}", "\\begin{tabular}{@{}lllrrrrrlll@{}}",
             "\\toprule",
-            "Task & Before $\\rightarrow$ after & Criterion & $n$ & Before & After & Fixed & Broken & $p$ & Gain / loss mass \\\\",
+            "Task & Before $\\rightarrow$ after & Count criterion & $n$ & Before & After & Fixed & Broken & $p$ & "
+            "Gain / loss mass & "
+            "$\\Delta$ metric \\\\",
             "\\midrule"]
     tail = ["\\bottomrule", "\\end{tabular}", "\\end{adjustbox}", "\\end{table*}"]
     (ROOT / "paper" / "sections" / "tab_casebook.tex").write_text("\n".join(head + tex + tail) + "\n")

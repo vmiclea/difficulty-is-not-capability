@@ -26,7 +26,7 @@
   "ci_hi": -0.002,
   "routed": 100,
   "resolver_acc_on_routed": 0.41,
-  "usd_per_1k_images": 0.0335,
+  "usd_per_1k_images": 0.0332,
   "gpu_s_per_1k_images": 0.0
  },
  {
@@ -41,7 +41,7 @@
   "ci_hi": -0.009,
   "routed": 200,
   "resolver_acc_on_routed": 0.475,
-  "usd_per_1k_images": 0.067,
+  "usd_per_1k_images": 0.0664,
   "gpu_s_per_1k_images": 0.0
  },
  {
@@ -56,7 +56,7 @@
   "ci_hi": -0.025,
   "routed": 300,
   "resolver_acc_on_routed": 0.53,
-  "usd_per_1k_images": 0.1005,
+  "usd_per_1k_images": 0.0996,
   "gpu_s_per_1k_images": 0.0
  },
  {
@@ -132,7 +132,7 @@
   "ci_hi": 0.011,
   "routed": 100,
   "resolver_acc_on_routed": 0.57,
-  "usd_per_1k_images": 0.0359,
+  "usd_per_1k_images": 0.0364,
   "gpu_s_per_1k_images": 0.0
  },
  {
@@ -147,7 +147,7 @@
   "ci_hi": 0.013,
   "routed": 200,
   "resolver_acc_on_routed": 0.615,
-  "usd_per_1k_images": 0.0719,
+  "usd_per_1k_images": 0.0721,
   "gpu_s_per_1k_images": 0.0
  },
  {
@@ -162,7 +162,7 @@
   "ci_hi": 0.013,
   "routed": 300,
   "resolver_acc_on_routed": 0.6866666666666666,
-  "usd_per_1k_images": 0.1078,
+  "usd_per_1k_images": 0.108,
   "gpu_s_per_1k_images": 0.0
  },
  {
@@ -195,7 +195,7 @@
   "routed": 140,
   "selection": "cross-fit",
   "selected_budget": "10% (mode; 48%)",
-  "usd_per_1k_images": 0.0503,
+  "usd_per_1k_images": 0.0506,
   "gpu_s_per_1k_images": 0.0
  },
  {
@@ -238,7 +238,7 @@
   "ci_hi": 0.006,
   "routed": 100,
   "resolver_acc_on_routed": 0.49,
-  "usd_per_1k_images": 0.0344,
+  "usd_per_1k_images": 0.0343,
   "gpu_s_per_1k_images": 0.0
  },
  {
@@ -253,7 +253,7 @@
   "ci_hi": 0.004,
   "routed": 200,
   "resolver_acc_on_routed": 0.545,
-  "usd_per_1k_images": 0.0687,
+  "usd_per_1k_images": 0.0686,
   "gpu_s_per_1k_images": 0.0
  },
  {
@@ -344,7 +344,7 @@
   "ci_hi": 0.005,
   "routed": 100,
   "resolver_acc_on_routed": 0.48,
-  "usd_per_1k_images": 0.0403,
+  "usd_per_1k_images": 0.04,
   "gpu_s_per_1k_images": 0.0
  },
  {
@@ -359,7 +359,7 @@
   "ci_hi": 0.004,
   "routed": 200,
   "resolver_acc_on_routed": 0.545,
-  "usd_per_1k_images": 0.0805,
+  "usd_per_1k_images": 0.0804,
   "gpu_s_per_1k_images": 0.0
  },
  {
@@ -374,7 +374,7 @@
   "ci_hi": -0.002,
   "routed": 300,
   "resolver_acc_on_routed": 0.61,
-  "usd_per_1k_images": 0.1208,
+  "usd_per_1k_images": 0.1205,
   "gpu_s_per_1k_images": 0.0
  },
  {
@@ -402,12 +402,12 @@
   "delta": -0.0038000000000000004,
   "ci_lo": -0.006300000000000001,
   "ci_hi": -0.00135,
-  "ci_lo_nested": -0.011405,
+  "ci_lo_nested": -0.011600000000000001,
   "ci_hi_nested": 0.001,
   "routed": 27,
   "selection": "cross-fit",
   "selected_budget": "0% (mode; 82%)",
-  "usd_per_1k_images": 0.0111,
+  "usd_per_1k_images": 0.011,
   "gpu_s_per_1k_images": 0.0
  },
  {
@@ -450,7 +450,7 @@
   "ci_hi": 0.003,
   "routed": 100,
   "resolver_acc_on_routed": 0.46,
-  "usd_per_1k_images": 0.2825,
+  "usd_per_1k_images": 0.2992,
   "gpu_s_per_1k_images": 0.0
  },
  {
@@ -465,7 +465,7 @@
   "ci_hi": 0.005,
   "routed": 200,
   "resolver_acc_on_routed": 0.545,
-  "usd_per_1k_images": 0.565,
+  "usd_per_1k_images": 0.6022,
   "gpu_s_per_1k_images": 0.0
  },
  {
@@ -480,7 +480,7 @@
   "ci_hi": -0.002,
   "routed": 300,
   "resolver_acc_on_routed": 0.61,
-  "usd_per_1k_images": 0.8475,
+  "usd_per_1k_images": 0.9077,
   "gpu_s_per_1k_images": 0.0
  },
  {
@@ -513,7 +513,7 @@
   "routed": 20,
   "selection": "cross-fit",
   "selected_budget": "0% (mode; 88%)",
-  "usd_per_1k_images": 0.0565,
+  "usd_per_1k_images": 0.0601,
   "gpu_s_per_1k_images": 0.0
  },
  {
@@ -556,7 +556,7 @@
   "ci_hi": 0.004,
   "routed": 100,
   "resolver_acc_on_routed": 0.47,
-  "usd_per_1k_images": 0.2102,
+  "usd_per_1k_images": 0.23,
   "gpu_s_per_1k_images": 0.0
  },
  {
@@ -571,7 +571,7 @@
   "ci_hi": 0.0,
   "routed": 200,
   "resolver_acc_on_routed": 0.52,
-  "usd_per_1k_images": 0.4204,
+  "usd_per_1k_images": 0.4476,
   "gpu_s_per_1k_images": 0.0
  },
  {
@@ -586,7 +586,7 @@
   "ci_hi": -0.007,
   "routed": 300,
   "resolver_acc_on_routed": 0.59,
-  "usd_per_1k_images": 0.6305,
+  "usd_per_1k_images": 0.651,
   "gpu_s_per_1k_images": 0.0
  },
  {
@@ -619,7 +619,7 @@
   "routed": 12,
   "selection": "cross-fit",
   "selected_budget": "0% (mode; 90%)",
-  "usd_per_1k_images": 0.0263,
+  "usd_per_1k_images": 0.0284,
   "gpu_s_per_1k_images": 0.0
  },
  {
@@ -662,7 +662,7 @@
   "ci_hi": 0.004,
   "routed": 100,
   "resolver_acc_on_routed": 0.48,
-  "usd_per_1k_images": 0.2831,
+  "usd_per_1k_images": 0.3207,
   "gpu_s_per_1k_images": 0.0
  },
  {
@@ -677,7 +677,7 @@
   "ci_hi": -0.002,
   "routed": 200,
   "resolver_acc_on_routed": 0.51,
-  "usd_per_1k_images": 0.5662,
+  "usd_per_1k_images": 0.627,
   "gpu_s_per_1k_images": 0.0
  },
  {
@@ -692,7 +692,7 @@
   "ci_hi": -0.012,
   "routed": 300,
   "resolver_acc_on_routed": 0.5766666666666667,
-  "usd_per_1k_images": 0.8492,
+  "usd_per_1k_images": 0.9021,
   "gpu_s_per_1k_images": 0.0
  },
  {
@@ -725,7 +725,7 @@
   "routed": 15,
   "selection": "cross-fit",
   "selected_budget": "0% (mode; 88%)",
-  "usd_per_1k_images": 0.0425,
+  "usd_per_1k_images": 0.0477,
   "gpu_s_per_1k_images": 0.0
  },
  {
@@ -776,17 +776,62 @@
   "stage0": "siglip2_so400m16@384-lp-s42",
   "resolver": "gemini31_pro_high",
   "encoder_acc": 0.88,
+  "budget": "20%",
+  "hybrid_acc": 0.885,
+  "delta": 0.005,
+  "ci_lo": -0.01,
+  "ci_hi": 0.02,
+  "routed": 200,
+  "resolver_acc_on_routed": 0.625,
+  "usd_per_1k_images": 6.3145,
+  "gpu_s_per_1k_images": 0.0
+ },
+ {
+  "dataset": "cub200",
+  "stage0": "siglip2_so400m16@384-lp-s42",
+  "resolver": "gemini31_pro_high",
+  "encoder_acc": 0.88,
+  "budget": "30%",
+  "hybrid_acc": 0.887,
+  "delta": 0.007,
+  "ci_lo": -0.011,
+  "ci_hi": 0.024,
+  "routed": 300,
+  "resolver_acc_on_routed": 0.7,
+  "usd_per_1k_images": 7.7808,
+  "gpu_s_per_1k_images": 0.0
+ },
+ {
+  "dataset": "cub200",
+  "stage0": "siglip2_so400m16@384-lp-s42",
+  "resolver": "gemini31_pro_high",
+  "encoder_acc": 0.88,
+  "budget": "40%",
+  "hybrid_acc": 0.882,
+  "delta": 0.002,
+  "ci_lo": -0.016,
+  "ci_hi": 0.02,
+  "routed": 400,
+  "resolver_acc_on_routed": 0.745,
+  "usd_per_1k_images": 9.5298,
+  "gpu_s_per_1k_images": 0.0
+ },
+ {
+  "dataset": "cub200",
+  "stage0": "siglip2_so400m16@384-lp-s42",
+  "resolver": "gemini31_pro_high",
+  "encoder_acc": 0.88,
   "budget": "selected",
-  "hybrid_acc": 0.88065,
-  "delta": 0.0006500000000000004,
-  "ci_lo": -0.005952499999999999,
-  "ci_hi": 0.0074,
-  "ci_lo_nested": -0.005405,
-  "ci_hi_nested": 0.013000000000000001,
-  "routed": 67,
+  "hybrid_acc": 0.88035,
+  "delta": 0.0003499999999999979,
+  "ci_lo": -0.011899999999999999,
+  "ci_hi": 0.01245,
+  "ci_lo_nested": -0.008799999999999999,
+  "ci_hi_nested": 0.0212,
+  "routed": 202,
   "selection": "cross-fit",
-  "selected_budget": "10% (mode; 68%)",
-  "usd_per_1k_images": 2.7113,
+  "selected_budget": "30% (mode; 40%)",
+  "usd_per_1k_images": 5.7984,
   "gpu_s_per_1k_images": 0.0
  },
  {
@@ -830,7 +875,7 @@
   "routed": 100,
   "resolver_acc_on_routed": 0.29,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 47.5
+  "gpu_s_per_1k_images": 44.4
  },
  {
   "dataset": "cub200",
@@ -845,7 +890,7 @@
   "routed": 200,
   "resolver_acc_on_routed": 0.325,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 95.0
+  "gpu_s_per_1k_images": 89.5
  },
  {
   "dataset": "cub200",
@@ -860,7 +905,7 @@
   "routed": 300,
   "resolver_acc_on_routed": 0.36666666666666664,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 142.6
+  "gpu_s_per_1k_images": 136.4
  },
  {
   "dataset": "cub200",
@@ -875,7 +920,7 @@
   "routed": 400,
   "resolver_acc_on_routed": 0.42,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 190.1
+  "gpu_s_per_1k_images": 182.6
  },
  {
   "dataset": "cub200",
@@ -936,7 +981,7 @@
   "routed": 100,
   "resolver_acc_on_routed": 0.26,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 19.6
+  "gpu_s_per_1k_images": 19.5
  },
  {
   "dataset": "cub200",
@@ -951,7 +996,7 @@
   "routed": 200,
   "resolver_acc_on_routed": 0.29,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 39.1
+  "gpu_s_per_1k_images": 39.0
  },
  {
   "dataset": "cub200",
@@ -1042,7 +1087,7 @@
   "routed": 100,
   "resolver_acc_on_routed": 0.44,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 39.9
+  "gpu_s_per_1k_images": 39.5
  },
  {
   "dataset": "cub200",
@@ -1057,7 +1102,7 @@
   "routed": 200,
   "resolver_acc_on_routed": 0.545,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 79.7
+  "gpu_s_per_1k_images": 79.3
  },
  {
   "dataset": "cub200",
@@ -1072,7 +1117,7 @@
   "routed": 300,
   "resolver_acc_on_routed": 0.6333333333333333,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 119.6
+  "gpu_s_per_1k_images": 119.9
  },
  {
   "dataset": "cub200",
@@ -1105,7 +1150,7 @@
   "selection": "cross-fit",
   "selected_budget": "0% (mode; 98%)",
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 2.0
+  "gpu_s_per_1k_images": 1.9825
  },
  {
   "dataset": "cub200",
@@ -1148,7 +1193,7 @@
   "routed": 100,
   "resolver_acc_on_routed": 0.35,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 38.2
+  "gpu_s_per_1k_images": 37.8
  },
  {
   "dataset": "cub200",
@@ -1163,7 +1208,7 @@
   "routed": 200,
   "resolver_acc_on_routed": 0.45,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 76.5
+  "gpu_s_per_1k_images": 76.1
  },
  {
   "dataset": "cub200",
@@ -1178,7 +1223,7 @@
   "routed": 300,
   "resolver_acc_on_routed": 0.48,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 114.7
+  "gpu_s_per_1k_images": 115.0
  },
  {
   "dataset": "cub200",
@@ -1269,7 +1314,7 @@
   "routed": 100,
   "resolver_acc_on_routed": 0.31,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 36.6
+  "gpu_s_per_1k_images": 35.7
  },
  {
   "dataset": "cub200",
@@ -1284,7 +1329,7 @@
   "routed": 200,
   "resolver_acc_on_routed": 0.385,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 73.1
+  "gpu_s_per_1k_images": 72.0
  },
  {
   "dataset": "cub200",
@@ -1299,7 +1344,7 @@
   "routed": 300,
   "resolver_acc_on_routed": 0.42333333333333334,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 109.7
+  "gpu_s_per_1k_images": 108.9
  },
  {
   "dataset": "cub200",
@@ -1314,7 +1359,7 @@
   "routed": 400,
   "resolver_acc_on_routed": 0.4625,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 146.2
+  "gpu_s_per_1k_images": 145.9
  },
  {
   "dataset": "cub200",
@@ -1479,7 +1524,7 @@
   "routed": 100,
   "resolver_acc_on_routed": 0.42,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 36.1
+  "gpu_s_per_1k_images": 35.0
  },
  {
   "dataset": "cub200",
@@ -1494,7 +1539,7 @@
   "routed": 200,
   "resolver_acc_on_routed": 0.455,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 72.2
+  "gpu_s_per_1k_images": 71.6
  },
  {
   "dataset": "cub200",
@@ -1524,7 +1569,7 @@
   "routed": 400,
   "resolver_acc_on_routed": 0.55,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 144.3
+  "gpu_s_per_1k_images": 143.8
  },
  {
   "dataset": "cub200",
@@ -1583,7 +1628,7 @@
   "routed": 100,
   "resolver_acc_on_routed": 0.45,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 34.8
+  "gpu_s_per_1k_images": 34.0
  },
  {
   "dataset": "cub200",
@@ -1598,7 +1643,7 @@
   "routed": 200,
   "resolver_acc_on_routed": 0.43,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 69.7
+  "gpu_s_per_1k_images": 69.5
  },
  {
   "dataset": "cub200",
@@ -1613,7 +1658,7 @@
   "routed": 300,
   "resolver_acc_on_routed": 0.44,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 104.5
+  "gpu_s_per_1k_images": 105.0
  },
  {
   "dataset": "cub200",
@@ -1628,7 +1673,7 @@
   "routed": 400,
   "resolver_acc_on_routed": 0.4575,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 139.4
+  "gpu_s_per_1k_images": 138.9
  },
  {
   "dataset": "cub200",
@@ -1792,7 +1837,7 @@
   "ci_hi": 0.004,
   "routed": 100,
   "resolver_acc_on_routed": 0.31,
-  "usd_per_1k_images": 0.0345,
+  "usd_per_1k_images": 0.0343,
   "gpu_s_per_1k_images": 0.0
  },
  {
@@ -1807,7 +1852,7 @@
   "ci_hi": -0.016,
   "routed": 200,
   "resolver_acc_on_routed": 0.36,
-  "usd_per_1k_images": 0.0691,
+  "usd_per_1k_images": 0.0696,
   "gpu_s_per_1k_images": 0.0
  },
  {
@@ -1822,7 +1867,7 @@
   "ci_hi": -0.04397500000000036,
   "routed": 300,
   "resolver_acc_on_routed": 0.42,
-  "usd_per_1k_images": 0.1036,
+  "usd_per_1k_images": 0.1039,
   "gpu_s_per_1k_images": 0.0
  },
  {
@@ -1898,7 +1943,7 @@
   "ci_hi": 0.016,
   "routed": 100,
   "resolver_acc_on_routed": 0.47,
-  "usd_per_1k_images": 0.037,
+  "usd_per_1k_images": 0.0371,
   "gpu_s_per_1k_images": 0.0
  },
  {
@@ -1913,7 +1958,7 @@
   "ci_hi": 0.025,
   "routed": 200,
   "resolver_acc_on_routed": 0.6,
-  "usd_per_1k_images": 0.0741,
+  "usd_per_1k_images": 0.0742,
   "gpu_s_per_1k_images": 0.0
  },
  {
@@ -1928,7 +1973,7 @@
   "ci_hi": 0.028,
   "routed": 300,
   "resolver_acc_on_routed": 0.69,
-  "usd_per_1k_images": 0.1111,
+  "usd_per_1k_images": 0.1113,
   "gpu_s_per_1k_images": 0.0
  },
  {
@@ -2004,7 +2049,7 @@
   "ci_hi": 0.026,
   "routed": 100,
   "resolver_acc_on_routed": 0.53,
-  "usd_per_1k_images": 0.0356,
+  "usd_per_1k_images": 0.0357,
   "gpu_s_per_1k_images": 0.0
  },
  {
@@ -2019,7 +2064,7 @@
   "ci_hi": 0.025,
   "routed": 200,
   "resolver_acc_on_routed": 0.57,
-  "usd_per_1k_images": 0.0712,
+  "usd_per_1k_images": 0.0714,
   "gpu_s_per_1k_images": 0.0
  },
  {
@@ -2034,7 +2079,7 @@
   "ci_hi": 0.009,
   "routed": 300,
   "resolver_acc_on_routed": 0.5966666666666667,
-  "usd_per_1k_images": 0.1069,
+  "usd_per_1k_images": 0.107,
   "gpu_s_per_1k_images": 0.0
  },
  {
@@ -2067,7 +2112,7 @@
   "routed": 107,
   "selection": "cross-fit",
   "selected_budget": "10% (mode; 82%)",
-  "usd_per_1k_images": 0.0383,
+  "usd_per_1k_images": 0.0384,
   "gpu_s_per_1k_images": 0.0
  },
  {
@@ -2140,7 +2185,7 @@
   "ci_hi": 0.029,
   "routed": 300,
   "resolver_acc_on_routed": 0.6666666666666666,
-  "usd_per_1k_images": 0.1718,
+  "usd_per_1k_images": 0.172,
   "gpu_s_per_1k_images": 0.0
  },
  {
@@ -2168,8 +2213,8 @@
   "delta": 0.011949999999999999,
   "ci_lo": -0.0004512499999999998,
   "ci_hi": 0.024752499999999966,
-  "ci_lo_nested": -0.004205,
-  "ci_hi_nested": 0.029404999999999994,
+  "ci_lo_nested": -0.004409999999999999,
+  "ci_hi_nested": 0.0294,
   "routed": 145,
   "selection": "cross-fit",
   "selected_budget": "10% (mode; 58%)",
@@ -2216,7 +2261,7 @@
   "ci_hi": 0.025,
   "routed": 100,
   "resolver_acc_on_routed": 0.52,
-  "usd_per_1k_images": 0.3227,
+  "usd_per_1k_images": 0.3461,
   "gpu_s_per_1k_images": 0.0
  },
  {
@@ -2231,7 +2276,7 @@
   "ci_hi": 0.029,
   "routed": 200,
   "resolver_acc_on_routed": 0.595,
-  "usd_per_1k_images": 0.6454,
+  "usd_per_1k_images": 0.7544,
   "gpu_s_per_1k_images": 0.0
  },
  {
@@ -2246,7 +2291,7 @@
   "ci_hi": 0.026,
   "routed": 300,
   "resolver_acc_on_routed": 0.6566666666666666,
-  "usd_per_1k_images": 0.9681,
+  "usd_per_1k_images": 1.0499,
   "gpu_s_per_1k_images": 0.0
  },
  {
@@ -2279,7 +2324,7 @@
   "routed": 137,
   "selection": "cross-fit",
   "selected_budget": "10% (mode; 60%)",
-  "usd_per_1k_images": 0.4437,
+  "usd_per_1k_images": 0.4979,
   "gpu_s_per_1k_images": 0.0
  },
  {
@@ -2322,7 +2367,7 @@
   "ci_hi": 0.028,
   "routed": 100,
   "resolver_acc_on_routed": 0.55,
-  "usd_per_1k_images": 0.1992,
+  "usd_per_1k_images": 0.2123,
   "gpu_s_per_1k_images": 0.0
  },
  {
@@ -2337,7 +2382,7 @@
   "ci_hi": 0.031,
   "routed": 200,
   "resolver_acc_on_routed": 0.6,
-  "usd_per_1k_images": 0.3983,
+  "usd_per_1k_images": 0.4183,
   "gpu_s_per_1k_images": 0.0
  },
  {
@@ -2352,7 +2397,7 @@
   "ci_hi": 0.021,
   "routed": 300,
   "resolver_acc_on_routed": 0.64,
-  "usd_per_1k_images": 0.5975,
+  "usd_per_1k_images": 0.61,
   "gpu_s_per_1k_images": 0.0
  },
  {
@@ -2385,7 +2430,7 @@
   "routed": 135,
   "selection": "cross-fit",
   "selected_budget": "10% (mode; 65%)",
-  "usd_per_1k_images": 0.2689,
+  "usd_per_1k_images": 0.2844,
   "gpu_s_per_1k_images": 0.0
  },
  {
@@ -2428,7 +2473,7 @@
   "ci_hi": 0.03,
   "routed": 100,
   "resolver_acc_on_routed": 0.56,
-  "usd_per_1k_images": 0.2955,
+  "usd_per_1k_images": 0.3582,
   "gpu_s_per_1k_images": 0.0
  },
  {
@@ -2443,7 +2488,7 @@
   "ci_hi": 0.036,
   "routed": 200,
   "resolver_acc_on_routed": 0.62,
-  "usd_per_1k_images": 0.5909,
+  "usd_per_1k_images": 0.6523,
   "gpu_s_per_1k_images": 0.0
  },
  {
@@ -2458,7 +2503,7 @@
   "ci_hi": 0.029,
   "routed": 300,
   "resolver_acc_on_routed": 0.66,
-  "usd_per_1k_images": 0.8864,
+  "usd_per_1k_images": 0.9148,
   "gpu_s_per_1k_images": 0.0
  },
  {
@@ -2491,7 +2536,7 @@
   "routed": 150,
   "selection": "cross-fit",
   "selected_budget": "10% (mode; 50%)",
-  "usd_per_1k_images": 0.4432,
+  "usd_per_1k_images": 0.5052,
   "gpu_s_per_1k_images": 0.0
  },
  {
@@ -2534,7 +2579,52 @@
   "ci_hi": 0.046,
   "routed": 100,
   "resolver_acc_on_routed": 0.72,
-  "usd_per_1k_images": 2.6989,
+  "usd_per_1k_images": 2.9173,
+  "gpu_s_per_1k_images": 0.0
+ },
+ {
+  "dataset": "fgvc_aircraft",
+  "stage0": "siglip2_so400m16@384-lp-s42",
+  "resolver": "gemini31_pro_high",
+  "encoder_acc": 0.854,
+  "budget": "20%",
+  "hybrid_acc": 0.909,
+  "delta": 0.055,
+  "ci_lo": 0.039,
+  "ci_hi": 0.072,
+  "routed": 200,
+  "resolver_acc_on_routed": 0.805,
+  "usd_per_1k_images": 4.9571,
+  "gpu_s_per_1k_images": 0.0
+ },
+ {
+  "dataset": "fgvc_aircraft",
+  "stage0": "siglip2_so400m16@384-lp-s42",
+  "resolver": "gemini31_pro_high",
+  "encoder_acc": 0.854,
+  "budget": "30%",
+  "hybrid_acc": 0.911,
+  "delta": 0.057,
+  "ci_lo": 0.038,
+  "ci_hi": 0.077,
+  "routed": 300,
+  "resolver_acc_on_routed": 0.8266666666666667,
+  "usd_per_1k_images": 6.2995,
+  "gpu_s_per_1k_images": 0.0
+ },
+ {
+  "dataset": "fgvc_aircraft",
+  "stage0": "siglip2_so400m16@384-lp-s42",
+  "resolver": "gemini31_pro_high",
+  "encoder_acc": 0.854,
+  "budget": "40%",
+  "hybrid_acc": 0.911,
+  "delta": 0.057,
+  "ci_lo": 0.036,
+  "ci_hi": 0.079,
+  "routed": 400,
+  "resolver_acc_on_routed": 0.8275,
+  "usd_per_1k_images": 8.5805,
   "gpu_s_per_1k_images": 0.0
  },
  {
@@ -2543,16 +2633,16 @@
   "resolver": "gemini31_pro_high",
   "encoder_acc": 0.854,
   "budget": "selected",
-  "hybrid_acc": 0.887,
-  "delta": 0.033,
-  "ci_lo": 0.021,
-  "ci_hi": 0.046,
-  "ci_lo_nested": 0.008365000000000003,
-  "ci_hi_nested": 0.045024999999999975,
-  "routed": 100,
+  "hybrid_acc": 0.90705,
+  "delta": 0.05305000000000001,
+  "ci_lo": 0.03485,
+  "ci_hi": 0.07215,
+  "ci_lo_nested": 0.032795000000000005,
+  "ci_hi_nested": 0.07260499999999999,
+  "routed": 292,
   "selection": "cross-fit",
-  "selected_budget": "10% (mode; 100%)",
-  "usd_per_1k_images": 2.6989,
+  "selected_budget": "20% (mode; 40%)",
+  "usd_per_1k_images": 6.5039,
   "gpu_s_per_1k_images": 0.0
  },
  {
@@ -2561,12 +2651,12 @@
   "resolver": "gemini31_pro_high",
   "encoder_acc": 0.854,
   "budget": "holdout",
-  "hybrid_acc": 0.908,
-  "delta": 0.03,
+  "hybrid_acc": 0.922,
+  "delta": 0.044,
   "ci_lo": 0.014,
-  "ci_hi": 0.048,
+  "ci_hi": 0.074,
   "selection": "holdout",
-  "selected_budget": "10% (chosen on the development half; reported on the held-out half)"
+  "selected_budget": "40% (chosen on the development half; reported on the held-out half)"
  },
  {
   "dataset": "fgvc_aircraft",
@@ -2596,7 +2686,7 @@
   "routed": 100,
   "resolver_acc_on_routed": 0.4,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 70.7
+  "gpu_s_per_1k_images": 74.9
  },
  {
   "dataset": "fgvc_aircraft",
@@ -2611,7 +2701,7 @@
   "routed": 200,
   "resolver_acc_on_routed": 0.45,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 141.5
+  "gpu_s_per_1k_images": 151.8
  },
  {
   "dataset": "fgvc_aircraft",
@@ -2626,7 +2716,7 @@
   "routed": 300,
   "resolver_acc_on_routed": 0.45,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 212.2
+  "gpu_s_per_1k_images": 230.2
  },
  {
   "dataset": "fgvc_aircraft",
@@ -2641,7 +2731,7 @@
   "routed": 400,
   "resolver_acc_on_routed": 0.455,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 283.0
+  "gpu_s_per_1k_images": 301.0
  },
  {
   "dataset": "fgvc_aircraft",
@@ -2659,7 +2749,7 @@
   "selection": "cross-fit",
   "selected_budget": "0% (mode; 50%)",
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 35.4
+  "gpu_s_per_1k_images": 37.45
  },
  {
   "dataset": "fgvc_aircraft",
@@ -2702,7 +2792,7 @@
   "routed": 100,
   "resolver_acc_on_routed": 0.2,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 50.2
+  "gpu_s_per_1k_images": 48.8
  },
  {
   "dataset": "fgvc_aircraft",
@@ -2717,7 +2807,7 @@
   "routed": 200,
   "resolver_acc_on_routed": 0.25,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 100.4
+  "gpu_s_per_1k_images": 100.1
  },
  {
   "dataset": "fgvc_aircraft",
@@ -2732,7 +2822,7 @@
   "routed": 300,
   "resolver_acc_on_routed": 0.28,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 150.5
+  "gpu_s_per_1k_images": 151.6
  },
  {
   "dataset": "fgvc_aircraft",
@@ -2808,7 +2898,7 @@
   "routed": 100,
   "resolver_acc_on_routed": 0.38,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 92.4
+  "gpu_s_per_1k_images": 90.2
  },
  {
   "dataset": "fgvc_aircraft",
@@ -2823,7 +2913,7 @@
   "routed": 200,
   "resolver_acc_on_routed": 0.505,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 184.8
+  "gpu_s_per_1k_images": 182.8
  },
  {
   "dataset": "fgvc_aircraft",
@@ -2838,7 +2928,7 @@
   "routed": 300,
   "resolver_acc_on_routed": 0.5866666666666667,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 277.2
+  "gpu_s_per_1k_images": 278.4
  },
  {
   "dataset": "fgvc_aircraft",
@@ -2871,7 +2961,7 @@
   "selection": "cross-fit",
   "selected_budget": "0% (mode; 68%)",
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 34.6
+  "gpu_s_per_1k_images": 33.945
  },
  {
   "dataset": "fgvc_aircraft",
@@ -2914,7 +3004,7 @@
   "routed": 100,
   "resolver_acc_on_routed": 0.37,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 78.7
+  "gpu_s_per_1k_images": 77.3
  },
  {
   "dataset": "fgvc_aircraft",
@@ -2929,7 +3019,7 @@
   "routed": 200,
   "resolver_acc_on_routed": 0.475,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 157.5
+  "gpu_s_per_1k_images": 157.9
  },
  {
   "dataset": "fgvc_aircraft",
@@ -2944,7 +3034,7 @@
   "routed": 300,
   "resolver_acc_on_routed": 0.5333333333333333,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 236.2
+  "gpu_s_per_1k_images": 238.4
  },
  {
   "dataset": "fgvc_aircraft",
@@ -2977,7 +3067,7 @@
   "selection": "cross-fit",
   "selected_budget": "0% (mode; 75%)",
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 19.7
+  "gpu_s_per_1k_images": 19.325
  },
  {
   "dataset": "fgvc_aircraft",
@@ -3020,7 +3110,7 @@
   "routed": 100,
   "resolver_acc_on_routed": 0.46,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 42.9
+  "gpu_s_per_1k_images": 44.2
  },
  {
   "dataset": "fgvc_aircraft",
@@ -3035,7 +3125,7 @@
   "routed": 200,
   "resolver_acc_on_routed": 0.505,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 85.9
+  "gpu_s_per_1k_images": 89.5
  },
  {
   "dataset": "fgvc_aircraft",
@@ -3050,7 +3140,7 @@
   "routed": 300,
   "resolver_acc_on_routed": 0.5366666666666666,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 128.8
+  "gpu_s_per_1k_images": 134.3
  },
  {
   "dataset": "fgvc_aircraft",
@@ -3065,7 +3155,7 @@
   "routed": 400,
   "resolver_acc_on_routed": 0.5475,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 171.8
+  "gpu_s_per_1k_images": 176.2
  },
  {
   "dataset": "fgvc_aircraft",
@@ -3230,7 +3320,7 @@
   "routed": 100,
   "resolver_acc_on_routed": 0.4,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 75.7
+  "gpu_s_per_1k_images": 76.0
  },
  {
   "dataset": "fgvc_aircraft",
@@ -3245,7 +3335,7 @@
   "routed": 200,
   "resolver_acc_on_routed": 0.455,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 151.4
+  "gpu_s_per_1k_images": 152.6
  },
  {
   "dataset": "fgvc_aircraft",
@@ -3260,7 +3350,7 @@
   "routed": 300,
   "resolver_acc_on_routed": 0.47,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 227.1
+  "gpu_s_per_1k_images": 230.8
  },
  {
   "dataset": "fgvc_aircraft",
@@ -3275,7 +3365,7 @@
   "routed": 400,
   "resolver_acc_on_routed": 0.49,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 302.8
+  "gpu_s_per_1k_images": 307.0
  },
  {
   "dataset": "fgvc_aircraft",
@@ -3291,7 +3381,7 @@
   "selection": "validation",
   "selected_budget": "10%",
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 75.7
+  "gpu_s_per_1k_images": 76.0
  },
  {
   "dataset": "fgvc_aircraft",
@@ -3334,7 +3424,7 @@
   "routed": 100,
   "resolver_acc_on_routed": 0.37,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 43.4
+  "gpu_s_per_1k_images": 46.6
  },
  {
   "dataset": "fgvc_aircraft",
@@ -3349,7 +3439,7 @@
   "routed": 200,
   "resolver_acc_on_routed": 0.44,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 86.7
+  "gpu_s_per_1k_images": 90.5
  },
  {
   "dataset": "fgvc_aircraft",
@@ -3364,7 +3454,7 @@
   "routed": 300,
   "resolver_acc_on_routed": 0.48,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 130.1
+  "gpu_s_per_1k_images": 135.3
  },
  {
   "dataset": "fgvc_aircraft",
@@ -3379,7 +3469,7 @@
   "routed": 400,
   "resolver_acc_on_routed": 0.4975,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 173.4
+  "gpu_s_per_1k_images": 179.0
  },
  {
   "dataset": "fgvc_aircraft",
@@ -3395,7 +3485,7 @@
   "selection": "validation",
   "selected_budget": "10%",
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 43.4
+  "gpu_s_per_1k_images": 46.6
  },
  {
   "dataset": "fgvc_aircraft",
@@ -3558,7 +3648,7 @@
   "ci_hi": 0.005,
   "routed": 200,
   "resolver_acc_on_routed": 0.855,
-  "usd_per_1k_images": 0.0772,
+  "usd_per_1k_images": 0.0773,
   "gpu_s_per_1k_images": 0.0
  },
  {
@@ -3573,7 +3663,7 @@
   "ci_hi": 0.005,
   "routed": 300,
   "resolver_acc_on_routed": 0.89,
-  "usd_per_1k_images": 0.1158,
+  "usd_per_1k_images": 0.1157,
   "gpu_s_per_1k_images": 0.0
  },
  {
@@ -3664,7 +3754,7 @@
   "ci_hi": 0.005,
   "routed": 200,
   "resolver_acc_on_routed": 0.835,
-  "usd_per_1k_images": 0.0746,
+  "usd_per_1k_images": 0.0745,
   "gpu_s_per_1k_images": 0.0
  },
  {
@@ -3679,7 +3769,7 @@
   "ci_hi": 0.001,
   "routed": 300,
   "resolver_acc_on_routed": 0.86,
-  "usd_per_1k_images": 0.1119,
+  "usd_per_1k_images": 0.1117,
   "gpu_s_per_1k_images": 0.0
  },
  {
@@ -3755,7 +3845,7 @@
   "ci_hi": 0.001,
   "routed": 100,
   "resolver_acc_on_routed": 0.69,
-  "usd_per_1k_images": 0.0436,
+  "usd_per_1k_images": 0.0437,
   "gpu_s_per_1k_images": 0.0
  },
  {
@@ -3770,7 +3860,7 @@
   "ci_hi": -0.002,
   "routed": 200,
   "resolver_acc_on_routed": 0.795,
-  "usd_per_1k_images": 0.0871,
+  "usd_per_1k_images": 0.0889,
   "gpu_s_per_1k_images": 0.0
  },
  {
@@ -3785,7 +3875,7 @@
   "ci_hi": -0.008,
   "routed": 300,
   "resolver_acc_on_routed": 0.83,
-  "usd_per_1k_images": 0.1307,
+  "usd_per_1k_images": 0.1299,
   "gpu_s_per_1k_images": 0.0
  },
  {
@@ -3861,7 +3951,7 @@
   "ci_hi": 0.004,
   "routed": 100,
   "resolver_acc_on_routed": 0.72,
-  "usd_per_1k_images": 0.2098,
+  "usd_per_1k_images": 0.2621,
   "gpu_s_per_1k_images": 0.0
  },
  {
@@ -3876,7 +3966,7 @@
   "ci_hi": -0.001,
   "routed": 200,
   "resolver_acc_on_routed": 0.8,
-  "usd_per_1k_images": 0.4196,
+  "usd_per_1k_images": 0.4785,
   "gpu_s_per_1k_images": 0.0
  },
  {
@@ -3891,7 +3981,7 @@
   "ci_hi": -0.004,
   "routed": 300,
   "resolver_acc_on_routed": 0.8433333333333334,
-  "usd_per_1k_images": 0.6294,
+  "usd_per_1k_images": 0.6451,
   "gpu_s_per_1k_images": 0.0
  },
  {
@@ -3924,7 +4014,7 @@
   "routed": 15,
   "selection": "cross-fit",
   "selected_budget": "0% (mode; 85%)",
-  "usd_per_1k_images": 0.0315,
+  "usd_per_1k_images": 0.0393,
   "gpu_s_per_1k_images": 0.0
  },
  {
@@ -3967,7 +4057,7 @@
   "ci_hi": 0.004,
   "routed": 100,
   "resolver_acc_on_routed": 0.72,
-  "usd_per_1k_images": 0.175,
+  "usd_per_1k_images": 0.1915,
   "gpu_s_per_1k_images": 0.0
  },
  {
@@ -3982,7 +4072,7 @@
   "ci_hi": -0.004,
   "routed": 200,
   "resolver_acc_on_routed": 0.785,
-  "usd_per_1k_images": 0.35,
+  "usd_per_1k_images": 0.3794,
   "gpu_s_per_1k_images": 0.0
  },
  {
@@ -3997,7 +4087,7 @@
   "ci_hi": -0.008,
   "routed": 300,
   "resolver_acc_on_routed": 0.8266666666666667,
-  "usd_per_1k_images": 0.525,
+  "usd_per_1k_images": 0.5384,
   "gpu_s_per_1k_images": 0.0
  },
  {
@@ -4030,7 +4120,7 @@
   "routed": 7,
   "selection": "cross-fit",
   "selected_budget": "0% (mode; 92%)",
-  "usd_per_1k_images": 0.0131,
+  "usd_per_1k_images": 0.0144,
   "gpu_s_per_1k_images": 0.0
  },
  {
@@ -4073,7 +4163,7 @@
   "ci_hi": 0.004,
   "routed": 100,
   "resolver_acc_on_routed": 0.73,
-  "usd_per_1k_images": 0.2162,
+  "usd_per_1k_images": 0.2543,
   "gpu_s_per_1k_images": 0.0
  },
  {
@@ -4088,7 +4178,7 @@
   "ci_hi": 0.003,
   "routed": 200,
   "resolver_acc_on_routed": 0.825,
-  "usd_per_1k_images": 0.4324,
+  "usd_per_1k_images": 0.4929,
   "gpu_s_per_1k_images": 0.0
  },
  {
@@ -4103,7 +4193,7 @@
   "ci_hi": -0.002,
   "routed": 300,
   "resolver_acc_on_routed": 0.85,
-  "usd_per_1k_images": 0.6486,
+  "usd_per_1k_images": 0.6728,
   "gpu_s_per_1k_images": 0.0
  },
  {
@@ -4136,7 +4226,7 @@
   "routed": 10,
   "selection": "cross-fit",
   "selected_budget": "0% (mode; 90%)",
-  "usd_per_1k_images": 0.0216,
+  "usd_per_1k_images": 0.0254,
   "gpu_s_per_1k_images": 0.0
  },
  {
@@ -4180,7 +4270,7 @@
   "routed": 100,
   "resolver_acc_on_routed": 0.58,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 117.8
+  "gpu_s_per_1k_images": 121.7
  },
  {
   "dataset": "stanford_cars",
@@ -4195,7 +4285,7 @@
   "routed": 200,
   "resolver_acc_on_routed": 0.63,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 235.5
+  "gpu_s_per_1k_images": 239.9
  },
  {
   "dataset": "stanford_cars",
@@ -4210,7 +4300,7 @@
   "routed": 300,
   "resolver_acc_on_routed": 0.6566666666666666,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 353.3
+  "gpu_s_per_1k_images": 356.1
  },
  {
   "dataset": "stanford_cars",
@@ -4225,7 +4315,7 @@
   "routed": 400,
   "resolver_acc_on_routed": 0.685,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 471.0
+  "gpu_s_per_1k_images": 479.0
  },
  {
   "dataset": "stanford_cars",
@@ -4286,7 +4376,7 @@
   "routed": 100,
   "resolver_acc_on_routed": 0.34,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 38.1
+  "gpu_s_per_1k_images": 46.4
  },
  {
   "dataset": "stanford_cars",
@@ -4301,7 +4391,7 @@
   "routed": 200,
   "resolver_acc_on_routed": 0.405,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 76.2
+  "gpu_s_per_1k_images": 86.2
  },
  {
   "dataset": "stanford_cars",
@@ -4316,7 +4406,7 @@
   "routed": 300,
   "resolver_acc_on_routed": 0.4633333333333333,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 114.2
+  "gpu_s_per_1k_images": 119.9
  },
  {
   "dataset": "stanford_cars",
@@ -4392,7 +4482,7 @@
   "routed": 100,
   "resolver_acc_on_routed": 0.71,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 96.4
+  "gpu_s_per_1k_images": 105.6
  },
  {
   "dataset": "stanford_cars",
@@ -4407,7 +4497,7 @@
   "routed": 200,
   "resolver_acc_on_routed": 0.83,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 192.8
+  "gpu_s_per_1k_images": 203.6
  },
  {
   "dataset": "stanford_cars",
@@ -4422,7 +4512,7 @@
   "routed": 300,
   "resolver_acc_on_routed": 0.8666666666666667,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 289.2
+  "gpu_s_per_1k_images": 293.2
  },
  {
   "dataset": "stanford_cars",
@@ -4498,7 +4588,7 @@
   "routed": 100,
   "resolver_acc_on_routed": 0.57,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 101.2
+  "gpu_s_per_1k_images": 112.3
  },
  {
   "dataset": "stanford_cars",
@@ -4513,7 +4603,7 @@
   "routed": 200,
   "resolver_acc_on_routed": 0.66,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 202.3
+  "gpu_s_per_1k_images": 214.9
  },
  {
   "dataset": "stanford_cars",
@@ -4528,7 +4618,7 @@
   "routed": 300,
   "resolver_acc_on_routed": 0.71,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 303.5
+  "gpu_s_per_1k_images": 309.6
  },
  {
   "dataset": "stanford_cars",
@@ -4604,7 +4694,7 @@
   "routed": 100,
   "resolver_acc_on_routed": 0.59,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 1186.9
+  "gpu_s_per_1k_images": 1134.3
  },
  {
   "dataset": "stanford_cars",
@@ -4619,7 +4709,7 @@
   "routed": 200,
   "resolver_acc_on_routed": 0.66,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 2373.9
+  "gpu_s_per_1k_images": 2294.9
  },
  {
   "dataset": "stanford_cars",
@@ -4634,7 +4724,7 @@
   "routed": 300,
   "resolver_acc_on_routed": 0.6866666666666666,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 3560.8
+  "gpu_s_per_1k_images": 3520.6
  },
  {
   "dataset": "stanford_cars",
@@ -4710,7 +4800,7 @@
   "routed": 100,
   "resolver_acc_on_routed": 0.59,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 78.6
+  "gpu_s_per_1k_images": 79.9
  },
  {
   "dataset": "stanford_cars",
@@ -4725,7 +4815,7 @@
   "routed": 200,
   "resolver_acc_on_routed": 0.67,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 157.2
+  "gpu_s_per_1k_images": 159.4
  },
  {
   "dataset": "stanford_cars",
@@ -4740,7 +4830,7 @@
   "routed": 300,
   "resolver_acc_on_routed": 0.7033333333333334,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 235.9
+  "gpu_s_per_1k_images": 236.8
  },
  {
   "dataset": "stanford_cars",
@@ -4755,7 +4845,7 @@
   "routed": 400,
   "resolver_acc_on_routed": 0.7325,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 314.5
+  "gpu_s_per_1k_images": 317.5
  },
  {
   "dataset": "stanford_cars",
@@ -4920,7 +5010,7 @@
   "routed": 100,
   "resolver_acc_on_routed": 0.69,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 88.3
+  "gpu_s_per_1k_images": 89.1
  },
  {
   "dataset": "stanford_cars",
@@ -4935,7 +5025,7 @@
   "routed": 200,
   "resolver_acc_on_routed": 0.7,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 176.5
+  "gpu_s_per_1k_images": 177.1
  },
  {
   "dataset": "stanford_cars",
@@ -4950,7 +5040,7 @@
   "routed": 300,
   "resolver_acc_on_routed": 0.7233333333333334,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 264.8
+  "gpu_s_per_1k_images": 268.9
  },
  {
   "dataset": "stanford_cars",
@@ -4965,7 +5055,7 @@
   "routed": 400,
   "resolver_acc_on_routed": 0.7425,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 353.1
+  "gpu_s_per_1k_images": 359.8
  },
  {
   "dataset": "stanford_cars",
@@ -4981,7 +5071,7 @@
   "selection": "validation",
   "selected_budget": "20%",
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 176.5
+  "gpu_s_per_1k_images": 177.1
  },
  {
   "dataset": "stanford_cars",
@@ -5024,7 +5114,7 @@
   "routed": 100,
   "resolver_acc_on_routed": 0.72,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 70.6
+  "gpu_s_per_1k_images": 69.4
  },
  {
   "dataset": "stanford_cars",
@@ -5039,7 +5129,7 @@
   "routed": 200,
   "resolver_acc_on_routed": 0.72,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 141.1
+  "gpu_s_per_1k_images": 143.9
  },
  {
   "dataset": "stanford_cars",
@@ -5054,7 +5144,7 @@
   "routed": 300,
   "resolver_acc_on_routed": 0.7366666666666667,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 211.7
+  "gpu_s_per_1k_images": 216.9
  },
  {
   "dataset": "stanford_cars",
@@ -5069,7 +5159,7 @@
   "routed": 400,
   "resolver_acc_on_routed": 0.7625,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 282.2
+  "gpu_s_per_1k_images": 288.7
  },
  {
   "dataset": "stanford_cars",
@@ -5085,7 +5175,7 @@
   "selection": "validation",
   "selected_budget": "20%",
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 141.1
+  "gpu_s_per_1k_images": 143.9
  },
  {
   "dataset": "stanford_cars",
@@ -5234,7 +5324,7 @@
   "routed": 100,
   "resolver_acc_on_routed": 0.63,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 39.0
+  "gpu_s_per_1k_images": 38.8
  },
  {
   "dataset": "oxford_pets",
@@ -5249,7 +5339,7 @@
   "routed": 200,
   "resolver_acc_on_routed": 0.685,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 77.9
+  "gpu_s_per_1k_images": 79.2
  },
  {
   "dataset": "oxford_pets",
@@ -5264,7 +5354,7 @@
   "routed": 300,
   "resolver_acc_on_routed": 0.7166666666666667,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 116.9
+  "gpu_s_per_1k_images": 115.9
  },
  {
   "dataset": "oxford_pets",
@@ -5279,7 +5369,7 @@
   "routed": 400,
   "resolver_acc_on_routed": 0.745,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 155.8
+  "gpu_s_per_1k_images": 153.5
  },
  {
   "dataset": "oxford_pets",
@@ -5297,7 +5387,7 @@
   "selection": "cross-fit",
   "selected_budget": "0% (mode; 98%)",
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 1.0
+  "gpu_s_per_1k_images": 0.97
  },
  {
   "dataset": "oxford_pets",
@@ -5340,7 +5430,7 @@
   "routed": 100,
   "resolver_acc_on_routed": 0.57,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 25.3
+  "gpu_s_per_1k_images": 26.7
  },
  {
   "dataset": "oxford_pets",
@@ -5355,7 +5445,7 @@
   "routed": 200,
   "resolver_acc_on_routed": 0.65,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 50.5
+  "gpu_s_per_1k_images": 53.4
  },
  {
   "dataset": "oxford_pets",
@@ -5370,7 +5460,7 @@
   "routed": 300,
   "resolver_acc_on_routed": 0.6966666666666667,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 75.8
+  "gpu_s_per_1k_images": 77.6
  },
  {
   "dataset": "oxford_pets",
@@ -5385,7 +5475,7 @@
   "routed": 400,
   "resolver_acc_on_routed": 0.7475,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 101.1
+  "gpu_s_per_1k_images": 102.0
  },
  {
   "dataset": "oxford_pets",
@@ -5550,7 +5640,7 @@
   "routed": 100,
   "resolver_acc_on_routed": 0.56,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 25.4
+  "gpu_s_per_1k_images": 27.1
  },
  {
   "dataset": "oxford_pets",
@@ -5565,7 +5655,7 @@
   "routed": 200,
   "resolver_acc_on_routed": 0.615,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 50.8
+  "gpu_s_per_1k_images": 53.0
  },
  {
   "dataset": "oxford_pets",
@@ -5580,7 +5670,7 @@
   "routed": 300,
   "resolver_acc_on_routed": 0.6833333333333333,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 76.2
+  "gpu_s_per_1k_images": 78.4
  },
  {
   "dataset": "oxford_pets",
@@ -5595,7 +5685,7 @@
   "routed": 400,
   "resolver_acc_on_routed": 0.7375,
   "usd_per_1k_images": 0.0,
-  "gpu_s_per_1k_images": 101.6
+  "gpu_s_per_1k_images": 103.1
  },
  {
   "dataset": "oxford_pets",
@@ -5759,7 +5849,7 @@
   "ci_hi": 0.009,
   "routed": 100,
   "resolver_acc_on_routed": 0.43,
-  "usd_per_1k_images": 0.5145,
+  "usd_per_1k_images": 0.5341,
   "gpu_s_per_1k_images": 0.0
  },
  {
@@ -5774,7 +5864,7 @@
   "ci_hi": -0.005,
   "routed": 200,
   "resolver_acc_on_routed": 0.4,
-  "usd_per_1k_images": 1.029,
+  "usd_per_1k_images": 1.0972,
   "gpu_s_per_1k_images": 0.0
  },
  {
@@ -5789,7 +5879,7 @@
   "ci_hi": -0.02,
   "routed": 300,
   "resolver_acc_on_routed": 0.44666666666666666,
-  "usd_per_1k_images": 1.5435,
+  "usd_per_1k_images": 1.5813,
   "gpu_s_per_1k_images": 0.0
  },
  {
@@ -5822,7 +5912,7 @@
   "routed": 32,
   "selection": "cross-fit",
   "selected_budget": "0% (mode; 68%)",
-  "usd_per_1k_images": 0.1672,
+  "usd_per_1k_images": 0.1736,
   "gpu_s_per_1k_images": 0.0
  },
  {

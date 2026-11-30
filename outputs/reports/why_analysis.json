@@ -6,17 +6,17 @@
    "DINOv2": {
     "encoder_accuracy": 0.763,
     "p_vlm_right_given_enc_wrong": 0.2911392405063291,
-    "phi": 0.08550517068170321
+    "phi": 0.08550517068170291
    },
    "DINOv3": {
     "encoder_accuracy": 0.841,
     "p_vlm_right_given_enc_wrong": 0.29559748427672955,
-    "phi": 0.06268194767655863
+    "phi": 0.06268194767655873
    },
    "SigLIP2": {
     "encoder_accuracy": 0.854,
     "p_vlm_right_given_enc_wrong": 0.273972602739726,
-    "phi": 0.0781783180800421
+    "phi": 0.07817831808004193
    }
   },
   "class_corr": {
@@ -54,6 +54,18 @@
     0.67,
     0.79,
     0.71,
+    0.73,
+    0.74,
+    0.75,
+    0.84,
+    0.95,
+    0.99
+   ],
+   "gemini25_flash_t16k": [
+    0.52,
+    0.67,
+    0.78,
+    0.71,
     null,
     null,
     null,
@@ -61,11 +73,11 @@
     null,
     null
    ],
-   "gemini25_flash_t16k": [
-    0.49,
-    0.59,
-    0.79,
-    0.69,
+   "gemini31_pro_high": [
+    0.72,
+    0.89,
+    0.87,
+    0.83,
     null,
     null,
     null,
@@ -76,10 +88,10 @@
   },
   "thinking": {
    "n": 400,
-   "wrong_to_right": 31,
-   "right_to_wrong": 46,
-   "think_tokens_when_right": 659.1953125,
-   "think_tokens_when_wrong": 1627.9444444444443
+   "wrong_to_right": 34,
+   "right_to_wrong": 37,
+   "think_tokens_when_right": 733.3059701492538,
+   "think_tokens_when_wrong": 1565.5454545454545
   }
  },
  "cub200": {
@@ -89,17 +101,17 @@
    "DINOv2": {
     "encoder_accuracy": 0.892,
     "p_vlm_right_given_enc_wrong": 0.21296296296296297,
-    "phi": 0.16379389652218587
+    "phi": 0.16379389652218615
    },
    "DINOv3": {
     "encoder_accuracy": 0.897,
     "p_vlm_right_given_enc_wrong": 0.21359223300970873,
-    "phi": 0.15908211904756586
+    "phi": 0.15908211904756508
    },
    "SigLIP2": {
     "encoder_accuracy": 0.88,
     "p_vlm_right_given_enc_wrong": 0.19166666666666668,
-    "phi": 0.18964459723419716
+    "phi": 0.18964459723419594
    }
   },
   "class_corr": {
@@ -137,6 +149,18 @@
     0.61,
     0.74,
     0.83,
+    0.82,
+    0.92,
+    0.92,
+    0.96,
+    0.95,
+    0.96
+   ],
+   "gemini25_flash_t16k": [
+    0.46,
+    0.63,
+    0.74,
+    0.87,
     null,
     null,
     null,
@@ -144,11 +168,11 @@
     null,
     null
    ],
-   "gemini25_flash_t16k": [
-    0.45,
-    0.62,
-    0.76,
-    0.87,
+   "gemini31_pro_high": [
+    0.58,
+    0.67,
+    0.85,
+    0.88,
     null,
     null,
     null,
@@ -159,10 +183,10 @@
   },
   "thinking": {
    "n": 400,
-   "wrong_to_right": 39,
-   "right_to_wrong": 35,
-   "think_tokens_when_right": 791.6259259259259,
-   "think_tokens_when_wrong": 1254.6846153846154
+   "wrong_to_right": 40,
+   "right_to_wrong": 36,
+   "think_tokens_when_right": 779.6370370370371,
+   "think_tokens_when_wrong": 1279.5846153846153
   }
  },
  "stanford_cars": {
@@ -172,17 +196,17 @@
    "DINOv2": {
     "encoder_accuracy": 0.883,
     "p_vlm_right_given_enc_wrong": 0.5213675213675214,
-    "phi": 0.1327236786353599
+    "phi": 0.13272367863536025
    },
    "DINOv3": {
     "encoder_accuracy": 0.938,
     "p_vlm_right_given_enc_wrong": 0.4032258064516129,
-    "phi": 0.15941496949986184
+    "phi": 0.1594149694998624
    },
    "SigLIP2": {
     "encoder_accuracy": 0.966,
     "p_vlm_right_given_enc_wrong": 0.29411764705882354,
-    "phi": 0.1605874662563205
+    "phi": 0.16058746625632053
    }
   },
   "class_corr": {
@@ -228,10 +252,22 @@
     null
    ],
    "gemini25_flash_t16k": [
-    0.71,
-    0.87,
-    0.92,
-    0.96,
+    0.72,
+    0.88,
+    0.93,
+    0.97,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "gemini31_pro_high": [
+    null,
+    null,
+    null,
+    null,
     null,
     null,
     null,
@@ -243,9 +279,9 @@
   "thinking": {
    "n": 400,
    "wrong_to_right": 16,
-   "right_to_wrong": 14,
-   "think_tokens_when_right": 556.8728323699422,
-   "think_tokens_when_wrong": 1210.2962962962963
+   "right_to_wrong": 10,
+   "think_tokens_when_right": 591.0285714285715,
+   "think_tokens_when_wrong": 1023.48
   }
  },
  "oxford_pets": {
@@ -255,17 +291,17 @@
    "DINOv2": {
     "encoder_accuracy": 0.956,
     "p_vlm_right_given_enc_wrong": 0.38636363636363635,
-    "phi": 0.31184972351412255
+    "phi": 0.3118497235141223
    },
    "DINOv3": {
     "encoder_accuracy": 0.965,
     "p_vlm_right_given_enc_wrong": 0.37142857142857144,
-    "phi": 0.28534692427495467
+    "phi": 0.2853469242749546
    },
    "SigLIP2": {
     "encoder_accuracy": 0.961,
     "p_vlm_right_given_enc_wrong": 0.5641025641025641,
-    "phi": 0.18565790889708875
+    "phi": 0.18565790889708883
    }
   },
   "class_corr": {
@@ -311,6 +347,18 @@
     null
    ],
    "gemini25_flash_t16k": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "gemini31_pro_high": [
     null,
     null,
     null,

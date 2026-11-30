@@ -70,14 +70,16 @@ def main() -> None:
                 pos = {str(i): n for n, i in enumerate(e["ids"])}
                 resolvers["ensemble:" + ens.split("-lp")[0]] = {
                     "pred": np.array([int(e["probs"][pos[i]].argmax()) for i in ids]),
-                    "answered": np.ones(len(ids), bool), "usd": 0.0, "gpu_s": 0.0, "val": None}
+                    "answered": np.ones(len(ids), bool), "usd": np.zeros(len(ids)), "gpu_s": np.zeros(len(ids)),
+                    "val": None}
             ocr_path = stage0_path("ocr-tfidf-lp-s42", name, "test")
             if ocr_path.is_file():   # FineGrainOCR: average of the encoder's and the OCR reader's probabilities
                 o = load_arrays(ocr_path)
                 pos = {str(i): n for n, i in enumerate(o["ids"])}
                 resolvers["ocr-average:ocr-tfidf"] = {
                     "pred": np.array([int((probs[n] + o["probs"][pos[i]]).argmax()) for n, i in enumerate(ids)]),
-                    "answered": np.ones(len(ids), bool), "usd": 0.0, "gpu_s": 0.0, "val": None}
+                    "answered": np.ones(len(ids), bool), "usd": np.zeros(len(ids)), "gpu_s": np.zeros(len(ids)),
+                    "val": None}
             for res, r in resolvers.items():
                 rows += _cell(name, stage0, res, r, y, enc, conf, s0_val)
             print(f"{name:<14} {stage0:<30} {len(resolvers)} resolvers", flush=True)
@@ -100,9 +102,12 @@ def _resolvers(name: str, stage0: str, ids: list[str], models: dict) -> dict:
             answered = np.array([i in answers for i in ids])
             calls = [answers[i] for i in ids if i in answers]
             price = PRICES.get(spec.get("hf_id", ""))
-            usd = (float(np.mean([r["input_tokens"] * price[0] + (r["output_tokens"] + r.get("reasoning_tokens", 0))
-                                  * price[1] for r in calls])) / 1e6 if price else 0.0)
-            gpu_s = 0.0 if price else float(np.mean([r.get("latency_s", 0.0) for r in calls]))
+            # per-image cost of each answered image (0 where unanswered): a budget is charged for exactly the
+            # images it routes, not for the average answer in the file (files can cover more than one budget)
+            usd = np.array([(answers[i]["input_tokens"] * price[0] + (answers[i]["output_tokens"]
+                             + answers[i].get("reasoning_tokens", 0)) * price[1]) / 1e6
+                            if price and i in answers else 0.0 for i in ids])
+            gpu_s = np.array([answers[i].get("latency_s", 0.0) if not price and i in answers else 0.0 for i in ids])
             val_file = folder / f.name.replace("test_", "val_", 1)
             out[vlm_dir.name + (":" + variant.lstrip("+") if variant else "")] = {
                 "pred": pred, "answered": answered, "usd": usd, "gpu_s": gpu_s,
@@ -125,7 +130,7 @@ def _cell(name, stage0, res, r, y, enc, conf, s0_val) -> list[dict]:
         hyb, routed = _hybrid(enc, conf, r["pred"], b)
         rows.append({**base, "budget": f"{int(100 * b)}%", **_stats(hyb == y, enc == y),
                      "routed": int(routed.sum()), "resolver_acc_on_routed": _acc(r["pred"], y, routed),
-                     **_cost(r, routed.sum())})
+                     **_cost(r, routed)})
     if len(feasible) > 1:
         sel = _select(r, y, enc, conf, feasible, s0_val)
         rows.append({**base, "budget": "selected", **sel})
@@ -160,10 +165,10 @@ def _select(r, y, enc, conf, feasible, s0_val) -> dict:
         b = max(feasible, key=lambda b: ((_hybrid(venc, vconf, vp, b)[0] == vy).mean(), -b))
         hyb, routed = _hybrid(enc, conf, r["pred"], b)
         return {**_stats(hyb == y, enc == y), "routed": int(routed.sum()), "selection": "validation",
-                "selected_budget": f"{int(100 * b)}%", **_cost(r, routed.sum())}
+                "selected_budget": f"{int(100 * b)}%", **_cost(r, routed)}
     rng = np.random.default_rng(0)
     gains = np.zeros(len(y))
-    chosen, routed_n = [], []
+    chosen, routed_n, costs = [], [], []
     for _ in range(N_REPEAT):
         fold = np.zeros(len(y), int)
         for c in np.unique(y):
@@ -177,6 +182,7 @@ def _select(r, y, enc, conf, feasible, s0_val) -> dict:
             gains[m] += (hyb[m] == y[m]).astype(float) - (enc[m] == y[m])
             chosen.append(b)
             routed_n.append(routed.sum())
+            costs.append(_cost(r, routed))
     gains /= N_REPEAT
     boot = [gains[rng.integers(0, len(y), len(y))].mean() for _ in range(N_BOOT)]
     mode = max(set(chosen), key=chosen.count)
@@ -200,7 +206,7 @@ def _select(r, y, enc, conf, feasible, s0_val) -> dict:
             "ci_lo_nested": float(np.percentile(nested, 2.5)), "ci_hi_nested": float(np.percentile(nested, 97.5)),
             "routed": int(np.mean(routed_n)), "selection": "cross-fit",
             "selected_budget": f"{int(100 * mode)}% (mode; {100 * chosen.count(mode) / len(chosen):.0f}%)",
-            **_cost(r, np.mean(routed_n))}
+            **{k: round(float(np.mean([c[k] for c in costs])), 4) for k in costs[0]}}
 
 
 def _stratified_group_folds(ix: np.ndarray, y: np.ndarray, rng) -> np.ndarray:
@@ -227,9 +233,11 @@ def _acc(pred, y, mask):
     return float((pred[mask] == y[mask]).mean()) if mask.any() else None
 
 
-def _cost(r, n_routed) -> dict:
-    return {"usd_per_1k_images": round(r["usd"] * float(n_routed), 4),
-            "gpu_s_per_1k_images": round(r["gpu_s"] * float(n_routed), 1)}
+def _cost(r, routed) -> dict:
+    """Cost per 1,000 images of the images routed (a boolean mask over the evaluation subset)."""
+    scale = 1000 / len(routed)
+    return {"usd_per_1k_images": round(float(np.sum(np.asarray(r["usd"])[routed])) * scale, 4),
+            "gpu_s_per_1k_images": round(float(np.sum(np.asarray(r["gpu_s"])[routed])) * scale, 1)}
 
 
 def _write(rows: list[dict]) -> None:

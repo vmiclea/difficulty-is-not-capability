@@ -23,7 +23,7 @@ Usage:
 """
 
 import argparse
-from concurrent.futures import ThreadPoolExecutor
+from concurrent.futures import ThreadPoolExecutor, as_completed
 
 import numpy as np
 from PIL import Image
@@ -174,8 +174,10 @@ def main() -> None:
             # Rows are appended as they finish, so an interruption loses at most the in-flight requests.
             workers = args.workers if vlm.spec.get("backend") else 1
             with ThreadPoolExecutor(max_workers=workers) as pool:
-                for row in tqdm(pool.map(answer_one, todo), total=len(todo), desc=f"{args.vlm}/{name}/{split}"):
-                    append_jsonl(path, row)
+                futures = [pool.submit(answer_one, i) for i in todo]
+                # as_completed: one slow request no longer holds back the rows finished after it
+                for future in tqdm(as_completed(futures), total=len(todo), desc=f"{args.vlm}/{name}/{split}"):
+                    append_jsonl(path, future.result())
 
             templates = {"minimal": (PROMPT, REFERENCE_PREFIX),
                          "poc": (POC_PROMPT, REFERENCE_PREFIX), "anon": (ANON_PROMPT,)}[args.prompt_style]

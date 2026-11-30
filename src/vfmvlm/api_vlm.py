@@ -9,6 +9,7 @@ account or `gcloud auth application-default login`); the project comes from GOOG
 
 import io
 import os
+import sys
 import time
 
 from PIL import Image
@@ -35,9 +36,10 @@ class GeminiVLM:
         project = os.environ.get("GOOGLE_CLOUD_PROJECT") or self.spec.get("project")
         if not project:
             raise RuntimeError(f"{self.key}: set GOOGLE_CLOUD_PROJECT (or `project` in models.yaml)")
-        # A request occasionally hangs without returning; the timeout turns it into a retryable error.
+        # A request occasionally hangs without returning; the timeout turns it into a retryable error. It is long
+        # because high-thinking requests on hard images can take minutes (a shorter one aborted and re-sent them).
         self.client = genai.Client(vertexai=True, project=project, location=self.spec.get("location", "global"),
-                                   http_options=genai.types.HttpOptions(timeout=120_000))
+                                   http_options=genai.types.HttpOptions(timeout=600_000))
         return self
 
     def unload(self) -> None:
@@ -73,13 +75,14 @@ class GeminiVLM:
             reasoning_tokens=int(usage.thoughts_token_count or 0),
         )
 
-    def _call(self, parts, config, attempts: int = 6):
+    def _call(self, parts, config, attempts: int = 12):
         for attempt in range(attempts):
             try:
                 return self.client.models.generate_content(model=self.spec["hf_id"], contents=parts, config=config)
             except Exception as error:   # the SDK raises several error types; retry only transient ones
                 if attempt == attempts - 1 or not any(code in str(error) for code in RETRYABLE):
                     raise
+                print(f"{self.key}: retry {attempt + 1} after {str(error)[:160]}", file=sys.stderr, flush=True)
                 time.sleep(min(60, 2 ** attempt * 2))
         raise AssertionError("unreachable")
 

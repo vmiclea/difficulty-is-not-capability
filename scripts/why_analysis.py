@@ -30,7 +30,8 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--vlm", default="qwen3vl_8b")
     parser.add_argument("--stage0", default=ENCODERS["SigLIP2"])
-    parser.add_argument("--resolvers", nargs="+", default=["qwen3vl_8b", "gemini25_flash_t0", "gemini25_flash_t16k"])
+    parser.add_argument("--resolvers", nargs="+",
+                        default=["qwen3vl_8b", "gemini25_flash_t0", "gemini25_flash_t16k", "gemini31_pro_high"])
     args = parser.parse_args()
     report = {}
     for name in DATASETS:

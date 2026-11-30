@@ -467,9 +467,9 @@ def fig4_frontier():
     for ax in axes:
         _pareto(ax)
         ax.set_xscale("log")
-        ax.set_xlim(0.006, 6)
-        ax.set_xticks([0.01, 0.1, 1])
-        ax.set_xticklabels(["0.01", "0.1", "1"])
+        ax.set_xlim(0.006, 14)   # Gemini 3.1 Pro deferral at 40% costs about $9 per 1,000 images
+        ax.set_xticks([0.01, 0.1, 1, 10])
+        ax.set_xticklabels(["0.01", "0.1", "1", "10"])
         ax.minorticks_off()
         ax.set_xlabel("total cost (USD / 1k inputs)")
         _grid(ax)

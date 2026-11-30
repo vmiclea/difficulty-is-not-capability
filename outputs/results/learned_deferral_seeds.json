@@ -1,8 +1,8 @@
 {
  "seeds": 5,
- "cells": 208,
+ "cells": 228,
  "median_range_pts": 0.7,
  "max_range_pts": 2.3,
- "significance_changes": 75,
+ "significance_changes": 80,
  "significant_sign_flips": 0
 }

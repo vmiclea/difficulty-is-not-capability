@@ -19,22 +19,23 @@ END_EDGE = "#c97b35"
 
 # name: (centre x, centre y, width, height, text, style)
 NODES = {
-    "base": (0.50, 0.915, 0.42, 0.10, "Measure the strongest cheap reference\n(specialist or cheap fusion, with its cost)", "q"),
-    "vlm": (0.50, 0.745, 0.42, 0.12, "Does any VLM-assisted policy improve utility\nover the strongest cheap reference?", "q"),
-    "keep": (0.14, 0.565, 0.25, 0.10, "Keep the specialist /\ncheap fusion", "keep"),
-    "unc": (0.62, 0.565, 0.42, 0.12, "Does the specialist's uncertainty predict\nwhere the VLM improves (vs random routing)?", "q2"),
-    "split": (0.40, 0.355, 0.30, 0.12, "Decompose along the capability:\nrole split or query rewrite,\ncompared with random routing", "test"),
-    "defer": (0.84, 0.355, 0.28, 0.12, "Budgeted deferral;\nlearned routing only if it\nbeats no fusion out of fold", "test"),
-    "end": (0.61, 0.135, 0.55, 0.12, "Compare total cost and task score on held-out data;\nadd thinking only where its marginal utility is positive", "end"),
+    "base": (0.50, 0.93, 0.42, 0.085, "Measure the strongest cheap reference\n(specialist or cheap fusion, with its cost)", "q"),
+    "vlm": (0.50, 0.79, 0.42, 0.10, "Does any VLM-assisted policy improve utility\nover the strongest cheap reference?", "q"),
+    "keep": (0.14, 0.63, 0.25, 0.085, "Keep the specialist /\ncheap fusion", "keep"),
+    "unc": (0.62, 0.63, 0.42, 0.10, "Does the specialist's uncertainty predict\nwhere the VLM improves (vs random routing)?", "q2"),
+    "split": (0.40, 0.455, 0.30, 0.11, "Candidate to evaluate: role split\nor query rewrite along the\ncapability, vs random routing", "test"),
+    "defer": (0.84, 0.455, 0.28, 0.11, "Candidate to evaluate: budgeted\ndeferral; learned routing only if\nit beats no fusion out of fold", "test"),
+    "info": (0.61, 0.28, 0.55, 0.10, "Evaluate information transfer: does passing the specialist's\nranking, confidence or box reduce harmful overrides?", "test"),
+    "end": (0.61, 0.12, 0.55, 0.10, "Compare total cost and task score on held-out data, including no fusion;\nadd thinking only where its marginal utility is positive", "end"),
 }
 EDGES = [("base", "vlm", None), ("vlm", "keep", "No"), ("vlm", "unc", "Yes"), ("unc", "split", "No"),
-         ("unc", "defer", "Yes"), ("split", "end", None), ("defer", "end", None)]
+         ("unc", "defer", "Yes"), ("split", "info", None), ("defer", "info", None), ("info", "end", None)]
 
 
 def main() -> None:
-    fig, ax = plt.subplots(figsize=(7.2, 3.9))
+    fig, ax = plt.subplots(figsize=(7.2, 4.4))
     ax.set_xlim(0, 1)
-    ax.set_ylim(0.04, 0.98)
+    ax.set_ylim(0.05, 0.985)
     ax.axis("off")
     for x, y, w, h, text, style in NODES.values():
         ax.add_patch(FancyBboxPatch((x - w / 2, y - h / 2), w, h, boxstyle="round,pad=0.004,rounding_size=0.012",

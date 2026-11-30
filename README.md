@@ -69,7 +69,7 @@ In a fresh virtual environment installed only from this repository (`pip install
 - **Level 1**, offline: all 16 result tables in `outputs/results/` are regenerated identically.
 - **Level 2**, with the public benchmarks downloaded into an empty cache (plus the D³ annotations and the
   recognition datasets supplied through the environment variables above): the results of all other tasks
-  (`cells.csv`, 875 rows), the planner baselines and the price-sensitivity analysis are regenerated identically, and
+  (`cells.csv`, 877 rows), the planner baselines and the price-sensitivity analysis are regenerated identically, and
   `make_figures.py` reproduces the article's accuracy–cost frontier and correction/breakage figures pixel for pixel.
 
 Some article figures are designed versions of script output (the four-axes overview, the results map, the deferral

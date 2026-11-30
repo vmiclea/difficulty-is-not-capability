@@ -1,10 +1,17 @@
 dataset,stage0,resolver,router,budget,pool,encoder_acc,confidence_acc,learned_acc,oracle_acc,learned_minus_confidence,ci_lo,ci_hi,note
-cub200,siglip2_so400m16@384-lp-s42,gemini25_flash_t0,binary,10%,40% least-confident,0.88,0.874,0.888,0.916,0.014,0.002,0.026,
-cub200,siglip2_so400m16@384-lp-s42,gemini25_flash_t0,binary,20%,40% least-confident,0.88,0.869,0.885,0.916,0.016,0.003,0.029,
-cub200,siglip2_so400m16@384-lp-s42,gemini25_flash_t0,binary,30%,40% least-confident,0.88,0.86,0.872,0.916,0.012,0.001,0.023,
-cub200,siglip2_so400m16@384-lp-s42,gemini25_flash_t0,binary,40%,40% least-confident,0.88,0.85,0.85,0.916,0.0,0.0,0.0,
-cub200,siglip2_so400m16@384-lp-s42,gemini25_flash_t0,binary-abstain vs encoder,14.1% (learned),40% least-confident,0.88,0.88,0.892,0.916,0.012,0.0,0.024,
-cub200,siglip2_so400m16@384-lp-s42,gemini25_flash_t0,binary-abstain vs confidence@same-rate,14.1% (learned),40% least-confident,0.88,0.874,0.892,0.916,0.018,0.006,0.03,
+cub200,siglip2_so400m16@384-lp-s42,gemini25_flash_t0,binary,10%,all,0.88,0.874,0.888,0.916,0.014,0.001,0.026,
+cub200,siglip2_so400m16@384-lp-s42,gemini25_flash_t0,binary,20%,all,0.88,0.869,0.885,0.916,0.016,0.003,0.029,
+cub200,siglip2_so400m16@384-lp-s42,gemini25_flash_t0,binary,30%,all,0.88,0.86,0.884,0.916,0.024,0.009,0.039,
+cub200,siglip2_so400m16@384-lp-s42,gemini25_flash_t0,binary,40%,all,0.88,0.85,0.88,0.916,0.03,0.014,0.045,
+cub200,siglip2_so400m16@384-lp-s42,gemini25_flash_t0,binary-abstain vs encoder,31.4% (learned),all,0.88,0.88,0.883,0.916,0.003,-0.01,0.016,
+cub200,siglip2_so400m16@384-lp-s42,gemini25_flash_t0,binary-abstain vs confidence@same-rate,31.4% (learned),all,0.88,0.859,0.883,0.916,0.024,0.009,0.039,
+cub200,siglip2_so400m16@384-lp-s42,gemini25_flash_t0,multi-expert λ=0.0,7% VLM calls,all,0.88,0.892,0.903,0.931,0.011,0.0,0.022,ensemble chosen 59%; fixed = ensemble + confidence→VLM
+cub200,siglip2_so400m16@384-lp-s42,gemini25_flash_t0,multi-expert λ=0.02,6% VLM calls,all,0.88,0.897,0.904,0.931,0.007,-0.003,0.017,ensemble chosen 59%; fixed = ensemble + confidence→VLM
+cub200,siglip2_so400m16@384-lp-s42,gemini25_flash_t0,multi-expert λ=0.05,5% VLM calls,all,0.88,0.897,0.903,0.931,0.006,-0.003,0.016,ensemble chosen 60%; fixed = ensemble + confidence→VLM
+cub200,siglip2_so400m16@384-lp-s42,gemini25_flash_t0,multi-expert λ=0.1,3% VLM calls,all,0.88,0.901,0.898,0.931,-0.003,-0.012,0.006,ensemble chosen 60%; fixed = ensemble + confidence→VLM
+cub200,siglip2_so400m16@384-lp-s42,gemini25_flash_t0,multi-expert λ=0.2,2% VLM calls,all,0.88,0.903,0.898,0.931,-0.005,-0.012,0.002,ensemble chosen 61%; fixed = ensemble + confidence→VLM
+cub200,siglip2_so400m16@384-lp-s42,gemini25_flash_t0,multi-expert λ=0.3,1% VLM calls,all,0.88,0.903,0.894,0.931,-0.009,-0.016,-0.002,ensemble chosen 62%; fixed = ensemble + confidence→VLM
+cub200,siglip2_so400m16@384-lp-s42,gemini25_flash_t0,multi-expert λ=0.5,0% VLM calls,all,0.88,0.903,0.896,0.931,-0.007,-0.013,-0.001,ensemble chosen 62%; fixed = ensemble + confidence→VLM
 cub200,siglip2_so400m16@384-lp-s42,gemini25_flash_t16k,binary,10%,40% least-confident,0.88,0.872,0.89,0.918,0.018,0.005,0.031,
 cub200,siglip2_so400m16@384-lp-s42,gemini25_flash_t16k,binary,20%,40% least-confident,0.88,0.869,0.878,0.918,0.009,-0.004,0.022,
 cub200,siglip2_so400m16@384-lp-s42,gemini25_flash_t16k,binary,30%,40% least-confident,0.88,0.86,0.872,0.918,0.012,0.001,0.023,
@@ -23,9 +30,12 @@ cub200,siglip2_so400m16@384-lp-s42,gemini25_flash_t4k,binary,30%,40% least-confi
 cub200,siglip2_so400m16@384-lp-s42,gemini25_flash_t4k,binary,40%,40% least-confident,0.88,0.835,0.835,0.914,0.0,0.0,0.0,
 cub200,siglip2_so400m16@384-lp-s42,gemini25_flash_t4k,binary-abstain vs encoder,13.7% (learned),40% least-confident,0.88,0.88,0.881,0.914,0.001,-0.012,0.014,
 cub200,siglip2_so400m16@384-lp-s42,gemini25_flash_t4k,binary-abstain vs confidence@same-rate,13.7% (learned),40% least-confident,0.88,0.87,0.881,0.914,0.011,-0.003,0.025,
-cub200,siglip2_so400m16@384-lp-s42,gemini31_pro_high,binary,10%,40% least-confident,0.88,0.884,0.884,0.896,0.0,0.0,0.0,
-cub200,siglip2_so400m16@384-lp-s42,gemini31_pro_high,binary-abstain vs encoder,5.1% (learned),40% least-confident,0.88,0.88,0.888,0.896,0.008,0.001,0.016,
-cub200,siglip2_so400m16@384-lp-s42,gemini31_pro_high,binary-abstain vs confidence@same-rate,5.1% (learned),40% least-confident,0.88,0.883,0.888,0.896,0.005,0.0,0.011,
+cub200,siglip2_so400m16@384-lp-s42,gemini31_pro_high,binary,10%,40% least-confident,0.88,0.884,0.895,0.926,0.011,-0.002,0.024,
+cub200,siglip2_so400m16@384-lp-s42,gemini31_pro_high,binary,20%,40% least-confident,0.88,0.885,0.895,0.926,0.01,-0.003,0.023,
+cub200,siglip2_so400m16@384-lp-s42,gemini31_pro_high,binary,30%,40% least-confident,0.88,0.887,0.89,0.926,0.003,-0.007,0.013,
+cub200,siglip2_so400m16@384-lp-s42,gemini31_pro_high,binary,40%,40% least-confident,0.88,0.882,0.882,0.926,0.0,0.0,0.0,
+cub200,siglip2_so400m16@384-lp-s42,gemini31_pro_high,binary-abstain vs encoder,17.6% (learned),40% least-confident,0.88,0.88,0.898,0.926,0.018,0.005,0.032,
+cub200,siglip2_so400m16@384-lp-s42,gemini31_pro_high,binary-abstain vs confidence@same-rate,17.6% (learned),40% least-confident,0.88,0.885,0.898,0.926,0.013,0.001,0.026,
 cub200,siglip2_so400m16@384-lp-s42,gemma4_12b,binary,10%,all,0.88,0.855,0.872,0.912,0.017,0.002,0.032,
 cub200,siglip2_so400m16@384-lp-s42,gemma4_12b,binary,20%,all,0.88,0.825,0.853,0.912,0.028,0.009,0.048,
 cub200,siglip2_so400m16@384-lp-s42,gemma4_12b,binary,30%,all,0.88,0.787,0.831,0.912,0.044,0.019,0.068,
@@ -65,12 +75,19 @@ cub200,dinov2_vitb14@518-lp-s42,qwen3vl_8b,multi-expert λ=0.1,2% VLM calls,all,
 cub200,dinov2_vitb14@518-lp-s42,qwen3vl_8b,multi-expert λ=0.2,1% VLM calls,all,0.892,0.899,0.895,0.935,-0.004,-0.013,0.005,ensemble chosen 55%; fixed = ensemble + confidence→VLM
 cub200,dinov2_vitb14@518-lp-s42,qwen3vl_8b,multi-expert λ=0.3,1% VLM calls,all,0.892,0.899,0.895,0.935,-0.004,-0.013,0.005,ensemble chosen 55%; fixed = ensemble + confidence→VLM
 cub200,dinov2_vitb14@518-lp-s42,qwen3vl_8b,multi-expert λ=0.5,0% VLM calls,all,0.892,0.898,0.897,0.935,-0.001,-0.009,0.007,ensemble chosen 56%; fixed = ensemble + confidence→VLM
-fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini25_flash_t0,binary,10%,40% least-confident,0.854,0.869,0.861,0.915,-0.008,-0.02,0.004,
-fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini25_flash_t0,binary,20%,40% least-confident,0.854,0.869,0.858,0.915,-0.011,-0.024,0.002,
-fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini25_flash_t0,binary,30%,40% least-confident,0.854,0.863,0.862,0.915,-0.001,-0.012,0.01,
-fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini25_flash_t0,binary,40%,40% least-confident,0.854,0.851,0.851,0.915,0.0,0.0,0.0,
-fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini25_flash_t0,binary-abstain vs encoder,19.9% (learned),40% least-confident,0.854,0.854,0.859,0.915,0.005,-0.011,0.02,
-fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini25_flash_t0,binary-abstain vs confidence@same-rate,19.9% (learned),40% least-confident,0.854,0.87,0.859,0.915,-0.011,-0.024,0.002,
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini25_flash_t0,binary,10%,all,0.854,0.869,0.861,0.921,-0.008,-0.021,0.004,
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini25_flash_t0,binary,20%,all,0.854,0.869,0.86,0.921,-0.009,-0.023,0.005,
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini25_flash_t0,binary,30%,all,0.854,0.863,0.853,0.921,-0.01,-0.025,0.005,
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini25_flash_t0,binary,40%,all,0.854,0.851,0.842,0.921,-0.009,-0.027,0.008,
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini25_flash_t0,binary-abstain vs encoder,31.5% (learned),all,0.854,0.854,0.848,0.921,-0.006,-0.023,0.011,
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini25_flash_t0,binary-abstain vs confidence@same-rate,31.5% (learned),all,0.854,0.859,0.848,0.921,-0.011,-0.027,0.005,
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini25_flash_t0,multi-expert λ=0.0,12% VLM calls,all,0.854,0.871,0.869,0.944,-0.002,-0.017,0.013,ensemble chosen 40%; fixed = ensemble + confidence→VLM
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini25_flash_t0,multi-expert λ=0.02,10% VLM calls,all,0.854,0.874,0.871,0.944,-0.003,-0.018,0.011,ensemble chosen 41%; fixed = ensemble + confidence→VLM
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini25_flash_t0,multi-expert λ=0.05,8% VLM calls,all,0.854,0.875,0.872,0.944,-0.003,-0.016,0.01,ensemble chosen 42%; fixed = ensemble + confidence→VLM
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini25_flash_t0,multi-expert λ=0.1,6% VLM calls,all,0.854,0.87,0.869,0.944,-0.001,-0.014,0.012,ensemble chosen 44%; fixed = ensemble + confidence→VLM
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini25_flash_t0,multi-expert λ=0.2,4% VLM calls,all,0.854,0.868,0.872,0.944,0.004,-0.008,0.016,ensemble chosen 44%; fixed = ensemble + confidence→VLM
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini25_flash_t0,multi-expert λ=0.3,2% VLM calls,all,0.854,0.87,0.869,0.944,-0.001,-0.012,0.009,ensemble chosen 45%; fixed = ensemble + confidence→VLM
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini25_flash_t0,multi-expert λ=0.5,0% VLM calls,all,0.854,0.872,0.864,0.944,-0.008,-0.017,0.0,ensemble chosen 46%; fixed = ensemble + confidence→VLM
 fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini25_flash_t16k,binary,10%,40% least-confident,0.854,0.867,0.868,0.915,0.001,-0.012,0.013,
 fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini25_flash_t16k,binary,20%,40% least-confident,0.854,0.867,0.871,0.915,0.004,-0.01,0.017,
 fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini25_flash_t16k,binary,30%,40% least-confident,0.854,0.86,0.866,0.915,0.006,-0.006,0.018,
@@ -89,9 +106,12 @@ fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini25_flash_t4k,binary,30%,40% leas
 fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini25_flash_t4k,binary,40%,40% least-confident,0.854,0.851,0.851,0.924,0.0,0.0,0.0,
 fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini25_flash_t4k,binary-abstain vs encoder,19.7% (learned),40% least-confident,0.854,0.854,0.872,0.924,0.018,0.001,0.036,
 fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini25_flash_t4k,binary-abstain vs confidence@same-rate,19.7% (learned),40% least-confident,0.854,0.873,0.872,0.924,-0.001,-0.015,0.012,
-fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini31_pro_high,binary,10%,40% least-confident,0.854,0.887,0.883,0.895,-0.004,-0.01,0.001,
-fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini31_pro_high,binary-abstain vs encoder,9.2% (learned),40% least-confident,0.854,0.854,0.882,0.895,0.028,0.016,0.04,
-fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini31_pro_high,binary-abstain vs confidence@same-rate,9.2% (learned),40% least-confident,0.854,0.886,0.882,0.895,-0.004,-0.011,0.003,
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini31_pro_high,binary,10%,40% least-confident,0.854,0.887,0.887,0.945,0.0,-0.012,0.011,
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini31_pro_high,binary,20%,40% least-confident,0.854,0.909,0.906,0.945,-0.003,-0.015,0.009,
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini31_pro_high,binary,30%,40% least-confident,0.854,0.911,0.91,0.945,-0.001,-0.012,0.01,
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini31_pro_high,binary,40%,40% least-confident,0.854,0.911,0.911,0.945,0.0,0.0,0.0,
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini31_pro_high,binary-abstain vs encoder,27.6% (learned),40% least-confident,0.854,0.854,0.911,0.945,0.057,0.039,0.076,
+fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemini31_pro_high,binary-abstain vs confidence@same-rate,27.6% (learned),40% least-confident,0.854,0.909,0.911,0.945,0.002,-0.01,0.013,
 fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemma4_12b,binary,10%,all,0.854,0.855,0.836,0.909,-0.019,-0.032,-0.007,
 fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemma4_12b,binary,20%,all,0.854,0.838,0.817,0.909,-0.021,-0.038,-0.004,
 fgvc_aircraft,siglip2_so400m16@384-lp-s42,gemma4_12b,binary,30%,all,0.854,0.798,0.796,0.909,-0.002,-0.024,0.02,

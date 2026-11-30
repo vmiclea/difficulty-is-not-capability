@@ -83,7 +83,8 @@ def main() -> None:
 
 
 NICE = {"fgvc_aircraft": "Aircraft", "cub200": "CUB", "stanford_cars": "Cars", "oxford_pets": "Pets",
-        "gemini25_flash_t0": "Gemini 2.5 Flash", "qwen3vl_8b": "Qwen3-VL-8B", "gemma4_12b": "Gemma 4 12B"}
+        "gemini25_flash_t0": "Gemini 2.5 Flash", "gemini31_pro_high": "Gemini 3.1 Pro (high)", "qwen3vl_8b": "Qwen3-VL-8B",
+        "gemma4_12b": "Gemma 4 12B"}
 
 
 def _table(rows: list[dict]) -> None:
@@ -95,9 +96,9 @@ def _table(rows: list[dict]) -> None:
              r"deferred images the specialist gets right. Fixed and broken: shares of all 1{,}000 images (Eq.~"
              r"\eqref{eq:gain}) within the deferred 40\%; net: their difference, with a 95\% bootstrap CI. Oracle gain "
              r"over the available coverage: deferring exactly the images the VLM fixes, among the images it answered "
-             r"---all 1{,}000 for Gemma and Qwen (so the oracle can exceed Fixed, which counts only the deferred 40\%), "
-             r"the deferred 40\% for Gemini (where the two coincide). It needs a budget equal to its own size, at most "
-             r"6.2\% of the images.}",
+             r"---all 1{,}000 for Gemma, Qwen and, on Aircraft and CUB, Gemini 2.5 Flash (so the oracle can exceed "
+             r"Fixed, which counts only the deferred 40\%), the deferred 40\% for Flash on Cars and for Gemini 3.1 Pro "
+             r"(where the two coincide). It needs a budget equal to its own size, at most 9.1\% of the images.}",
              r"\label{tab:decomp}", r"\begin{adjustbox}{max width=\textwidth}",
              r"\begin{tabular}{@{}llrrrrrlr@{}}", r"\toprule",
              r"Dataset & VLM & $\hat d$ & $\hat\kappa$ & $\hat\beta$ & Fixed & Broken & Net [95\% CI] & Oracle (coverage) \\",
