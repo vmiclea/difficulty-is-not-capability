@@ -3,9 +3,20 @@ message: "If you use this code or data, please cite the article."
 title: "Difficulty Is Not Capability: A Systematic Study of Specialist-VLM Fusion under Accuracy-Cost Constraints (code and data)"
 type: software
 license: MIT
-# TODO before the first release: replace with the final author list (family-names, given-names, affiliation, orcid)
 authors:
-  - name: "TODO authors"
+  - family-names: "Miclea"
+    given-names: "Vlad-Cristian"
+    affiliation: "Technical University of Cluj-Napoca"
+  - family-names: "Chetan"
+    given-names: "Anca"
+    affiliation: "Technical University of Cluj-Napoca"
+  - family-names: "Pop"
+    given-names: "Paul"
+  - family-names: "Fulop"
+    given-names: "Patric"
+  - family-names: "Nedevschi"
+    given-names: "Sergiu"
+    affiliation: "Technical University of Cluj-Napoca"
 repository-code: "https://github.com/vmiclea/difficulty-is-not-capability"
 version: "1.0.0"
 date-released: "2026-11-26"
