@@ -1,6 +1,6 @@
 # Difficulty Is Not Capability — code and data
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24792180.svg)](https://doi.org/10.5281/zenodo.24792180)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24792179.svg)](https://doi.org/10.5281/zenodo.24792179)
 
 Code, cached per-item outputs and frozen result tables for the article
 
@@ -8,8 +8,7 @@ Code, cached per-item outputs and frozen result tables for the article
 > Vlad-Cristian Miclea, Anca Chetan, Paul Pop, Patric Fulop, Sergiu Nedevschi
 > (submitted to *Information Fusion*).
 
-Release v1.0.0, the version used in the article, is archived on Zenodo:
-[10.5281/zenodo.24792180](https://doi.org/10.5281/zenodo.24792180). The concept DOI
+Release v1.0.1, the version cited in the article, is archived on Zenodo. The concept DOI
 [10.5281/zenodo.24792179](https://doi.org/10.5281/zenodo.24792179) always resolves to the latest release.
 
 The study compares decision-level fusion policies between cheap visual specialists (frozen encoders with probes,
@@ -74,7 +73,7 @@ answers exactly; the model identifiers and query dates are given in the article.
 In a fresh virtual environment installed only from this repository (`pip install -e .`):
 
 - **Level 1**, offline: all 20 result files it writes to `outputs/results/` are regenerated identically (re-checked on
-  the public v1.0.0 release). It also writes the LaTeX tables of the article to `paper/` (ignored by git).
+  the public v1.0.1 release). It also writes the LaTeX tables of the article to `paper/` (ignored by git).
 - **Level 2**, with the public benchmarks downloaded into an empty cache (plus the D³ annotations and the
   recognition datasets supplied through the environment variables above): the results of all other tasks
   (`cells.csv`, 877 rows), the planner baselines and the price-sensitivity analysis are regenerated identically, and
@@ -98,12 +97,23 @@ the scripts; Supplementary Table S4 lists every setting.
 Code: MIT (`LICENSE`). Derived data in `outputs/`: CC BY 4.0 (`LICENSE-DATA.md`). Benchmark data: the providers'
 licences.
 
+## Changes
+
+- **v1.0.1** (December 2026): in `freeze_classification.py`, the nested bootstrap now keeps the routing threshold of
+  each budget fixed on the full evaluation subset (the policy's definition), so a resample can never route an image
+  the VLM did not answer (previously possible for VLMs run only on the 10 % or 40 % least-confident images, whose
+  missing answers then counted as errors); the cost of a cross-fitted budget is now that of the images actually
+  routed on the held-out halves, not a projection over the whole subset. Only the nested intervals and the cost and
+  call-count columns of the selected-budget rows of `classification_deferral.csv` change; no point estimate, no plain
+  interval and no significance marker in the article changes.
+- **v1.0.0** (December 2026): release accompanying the submission.
+
 ## Citation
 
 Please cite the article (citation to be added on publication) and, for the code and data, the Zenodo archive:
 
 > V.-C. Miclea, A. Chetan, P. Pop, P. Fulop, S. Nedevschi. *Difficulty Is Not Capability: A Systematic Study of
-> Specialist–VLM Fusion under Accuracy–Cost Constraints (code and data)*, v1.0.0, Zenodo, 2026.
-> https://doi.org/10.5281/zenodo.24792180
+> Specialist–VLM Fusion under Accuracy–Cost Constraints (code and data)*, v1.0.1, Zenodo, 2026.
+> https://doi.org/10.5281/zenodo.24792179
 
 Machine-readable metadata: `CITATION.cff`.

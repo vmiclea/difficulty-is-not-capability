@@ -1,5 +1,5 @@
-"""Unified closed-set dataset loading for Dermatology, Stanford Cars, CUB-200-2011, FGVC Aircraft
-and Oxford-IIIT Pets.
+"""Unified closed-set dataset loading for Stanford Cars, CUB-200-2011, FGVC Aircraft and
+Oxford-IIIT Pets.
 
 Every split is returned as a ClassificationDataset that yields PIL images, so each
 VFM and VLM can apply its own native preprocessing to the same pixels.

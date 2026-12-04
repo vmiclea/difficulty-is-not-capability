@@ -19,13 +19,13 @@ authors:
     given-names: "Sergiu"
     affiliation: "Technical University of Cluj-Napoca"
 repository-code: "https://github.com/vmiclea/difficulty-is-not-capability"
-doi: "10.5281/zenodo.24792180"
+doi: "10.5281/zenodo.24792179"
 identifiers:
   - type: doi
     value: "10.5281/zenodo.24792180"
-    description: "Release v1.0.0 (used in the article)"
+    description: "Release v1.0.0 (submission release, superseded by v1.0.1)"
   - type: doi
     value: "10.5281/zenodo.24792179"
     description: "Concept DOI (all versions)"
-version: "1.0.0"
-date-released: "2026-12-03"
+version: "1.0.1"
+date-released: "2026-12-04"

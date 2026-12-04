@@ -10,8 +10,12 @@ Protocol (the same for every cell; see docs/protocol.md):
   * selection   a headline budget is chosen on validation answers when they exist (Qwen); otherwise by 2-fold
                 cross-fitting on the test subset (choose on one half, score the other, swap; 20 repeats; ties →
                 smaller budget), so no test label picks its own budget;
-  * intervals   paired bootstrap over images (5,000 resamples) of hybrid − encoder accuracy;
-  * cost        API resolvers: USD per 1,000 images at list prices (tokens incl. thinking, as logged); local
+  * intervals   paired bootstrap over images (5,000 resamples) of hybrid − encoder accuracy; for the cross-fitted
+                budget also a nested bootstrap (1,000 image resamples x 5 label-stratified two-fold splits) that re-runs
+                the budget selection. The routing thresholds of every budget are fixed on the full evaluation subset
+                (the policy's definition), so a resample never routes an image the resolver did not answer;
+  * cost        cross-fitted rows: the cost of the images actually routed on the held-out halves, per 1,000;
+                API resolvers: USD per 1,000 images at list prices (tokens incl. thinking, as logged); local
                 resolvers (Qwen, Gemma): GPU-seconds per 1,000 images (logged latency); cheap resolvers: ~0.
 Resolvers: every cached VLM answer file for the stage 0 (plain top-3 prompt and its variants: class-aware
 references, anonymised, POC), plus the two-encoder probability ensemble as the cheap specialist.
@@ -115,10 +119,12 @@ def _resolvers(name: str, stage0: str, ids: list[str], models: dict) -> dict:
     return out
 
 
-def _hybrid(enc, conf, pred, budget):
+def _hybrid(enc, conf, pred, budget, thr=None):
+    """Route the least-confident images to the resolver. thr: the confidence threshold of the budget, fixed on the
+    full evaluation subset; by default it is the budget's quantile of `conf` itself."""
     if budget == 0:
         return enc, np.zeros(len(enc), bool)
-    routed = conf <= np.quantile(conf, budget)
+    routed = conf <= (np.quantile(conf, budget) if thr is None else thr)
     return np.where(routed, pred, enc), routed
 
 
@@ -181,14 +187,16 @@ def _select(r, y, enc, conf, feasible, s0_val) -> dict:
             m = fold == f
             gains[m] += (hyb[m] == y[m]).astype(float) - (enc[m] == y[m])
             chosen.append(b)
-            routed_n.append(routed.sum())
-            costs.append(_cost(r, routed))
+            # calls and cost of the images actually routed on the held-out half, per 1,000 images
+            routed_n.append((routed & m).sum() * len(y) / m.sum())
+            costs.append(_cost(r, routed & m, m))
     gains /= N_REPEAT
     boot = [gains[rng.integers(0, len(y), len(y))].mean() for _ in range(N_BOOT)]
     mode = max(set(chosen), key=chosen.count)
     # nested bootstrap: each resample of images re-runs the out-of-fold budget selection (5 label-stratified splits),
     # so the interval also reflects the variability of the selection
     nested = []
+    thr = {b: np.quantile(conf, b) for b in feasible if b > 0}   # fixed on the full subset (answered when routed)
     for _ in range(N_NESTED):
         ix = rng.integers(0, len(y), len(y))
         yy, ee, cc, pp = y[ix], enc[ix], conf[ix], np.asarray(r["pred"])[ix]
@@ -197,9 +205,12 @@ def _select(r, y, enc, conf, feasible, s0_val) -> dict:
         for _ in range(5):
             fold = _stratified_group_folds(ix, y, rng)
             for f in (0, 1):
-                b = max(feasible, key=lambda b: ((_hybrid(ee, cc, pp, b)[0] == yy)[fold != f].mean(), -b))
+                b = max(feasible, key=lambda b: ((_hybrid(ee, cc, pp, b, thr.get(b))[0] == yy)[fold != f].mean(),
+                                                 -b))
                 m = fold == f
-                g[m] += (_hybrid(ee, cc, pp, b)[0][m] == yy[m]).astype(float) - (ee[m] == yy[m])
+                hyb_r, routed_r = _hybrid(ee, cc, pp, b, thr.get(b))
+                assert (pp[routed_r] != -9).all(), "nested bootstrap routed an unanswered image"
+                g[m] += (hyb_r[m] == yy[m]).astype(float) - (ee[m] == yy[m])
         nested.append(g.mean() / 5)
     return {"hybrid_acc": float((enc == y).mean() + gains.mean()), "delta": float(gains.mean()),
             "ci_lo": float(np.percentile(boot, 2.5)), "ci_hi": float(np.percentile(boot, 97.5)),
@@ -233,9 +244,10 @@ def _acc(pred, y, mask):
     return float((pred[mask] == y[mask]).mean()) if mask.any() else None
 
 
-def _cost(r, routed) -> dict:
-    """Cost per 1,000 images of the images routed (a boolean mask over the evaluation subset)."""
-    scale = 1000 / len(routed)
+def _cost(r, routed, pool=None) -> dict:
+    """Cost per 1,000 images of the images routed (a boolean mask over the evaluation subset), among `pool` (default:
+    the whole subset)."""
+    scale = 1000 / (len(routed) if pool is None else pool.sum())
     return {"usd_per_1k_images": round(float(np.sum(np.asarray(r["usd"])[routed])) * scale, 4),
             "gpu_s_per_1k_images": round(float(np.sum(np.asarray(r["gpu_s"])[routed])) * scale, 1)}
 
