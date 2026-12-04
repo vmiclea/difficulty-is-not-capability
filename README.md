@@ -73,7 +73,8 @@ answers exactly; the model identifiers and query dates are given in the article.
 
 In a fresh virtual environment installed only from this repository (`pip install -e .`):
 
-- **Level 1**, offline: all 16 result tables in `outputs/results/` are regenerated identically.
+- **Level 1**, offline: all 20 result files it writes to `outputs/results/` are regenerated identically (re-checked on
+  the public v1.0.0 release). It also writes the LaTeX tables of the article to `paper/` (ignored by git).
 - **Level 2**, with the public benchmarks downloaded into an empty cache (plus the D³ annotations and the
   recognition datasets supplied through the environment variables above): the results of all other tasks
   (`cells.csv`, 877 rows), the planner baselines and the price-sensitivity analysis are regenerated identically, and

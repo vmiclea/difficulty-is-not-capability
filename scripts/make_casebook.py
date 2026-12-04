@@ -579,7 +579,7 @@ def main() -> None:
                      "after": round(st["after"], 1), "fixed": st["fixed"], "broken": st["broken"],
                      "p": st["p"], "test": st["test"], "gain_mass": st["gain_mass"], "loss_mass": st["loss_mass"],
                      "example": pick[k]})
-        p = f"{st['p']:.1g}" if st["p"] >= 1e-4 else f"$<10^{{{int(np.ceil(np.log10(max(st['p'], 1e-300))))}}}$"
+        p = f"{st['p']:.2f}" if st["p"] >= 0.01 else f"{st['p']:.1g}" if st["p"] >= 1e-4 else f"$<10^{{{int(np.ceil(np.log10(max(st['p'], 1e-300))))}}}$"
         p += "$^\\dagger$" if st["test"] != "McNemar" else ""
         mass = (f"$+{st['gain_mass']:.1f}$ / $-{st['loss_mass']:.1f}$" if st["gain_mass"] is not None else "---")
         # change in the primary metric, unrounded: continuous masses where they exist, else exact counts
