@@ -1,9 +1,16 @@
 # Difficulty Is Not Capability — code and data
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24792180.svg)](https://doi.org/10.5281/zenodo.24792180)
+
 Code, cached per-item outputs and frozen result tables for the article
 
 > **Difficulty Is Not Capability: A Systematic Study of Specialist–VLM Fusion under Accuracy–Cost Constraints**
-> (submitted to *Information Fusion*; authors and citation to be added).
+> Vlad-Cristian Miclea, Anca Chetan, Paul Pop, Patric Fulop, Sergiu Nedevschi
+> (submitted to *Information Fusion*).
+
+Release v1.0.0, the version used in the article, is archived on Zenodo:
+[10.5281/zenodo.24792180](https://doi.org/10.5281/zenodo.24792180). The concept DOI
+[10.5281/zenodo.24792179](https://doi.org/10.5281/zenodo.24792179) always resolves to the latest release.
 
 The study compares decision-level fusion policies between cheap visual specialists (frozen encoders with probes,
 OCR, depth, detection and segmentation pipelines) and vision–language models (Qwen3-VL-8B, Gemma 4 12B,
@@ -92,4 +99,10 @@ licences.
 
 ## Citation
 
-See `CITATION.cff`. The article citation will be added on publication.
+Please cite the article (citation to be added on publication) and, for the code and data, the Zenodo archive:
+
+> V.-C. Miclea, A. Chetan, P. Pop, P. Fulop, S. Nedevschi. *Difficulty Is Not Capability: A Systematic Study of
+> Specialist–VLM Fusion under Accuracy–Cost Constraints (code and data)*, v1.0.0, Zenodo, 2026.
+> https://doi.org/10.5281/zenodo.24792180
+
+Machine-readable metadata: `CITATION.cff`.
